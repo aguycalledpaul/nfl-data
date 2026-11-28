@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-11-28T17:16:46Z",
+  "updated": "2026-11-28T23:10:56Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 12
@@ -12369,8 +12369,8 @@
    "spread": {
     "favorite": "Texans",
     "favorite_code": "HOU",
-    "line": 6.5,
-    "display": "HOU -6.5"
+    "line": 7.0,
+    "display": "HOU -7"
    },
    "total": 47.5,
    "overtime": false,
@@ -12621,8 +12621,8 @@
    "spread": {
     "favorite": "Vikings",
     "favorite_code": "MIN",
-    "line": 7.0,
-    "display": "MIN -7"
+    "line": 6.5,
+    "display": "MIN -6.5"
    },
    "total": 41.5,
    "overtime": false,
@@ -12687,7 +12687,7 @@
     "line": 3.0,
     "display": "NE -3"
    },
-   "total": 34.5,
+   "total": 35.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -12813,7 +12813,7 @@
     "line": 1.5,
     "display": "SEA -1.5"
    },
-   "total": 42.5,
+   "total": 41.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -13558,8 +13558,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Broncos",
+    "favorite_code": "DEN",
+    "line": 14.5,
+    "display": "DEN -14.5"
+   },
+   "total": 38.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13742,8 +13747,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Texans",
+    "favorite_code": "HOU",
+    "line": 3.5,
+    "display": "HOU -3.5"
+   },
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
