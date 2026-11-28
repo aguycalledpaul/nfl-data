@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-11-28T08:36:50Z",
+  "updated": "2026-11-28T17:16:46Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 12
@@ -12252,16 +12252,16 @@
     ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "B. Nix",
+      "line": "169 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "C. Schrader",
+      "line": "27 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Waddle",
+      "line": "5 rec, 53 yds"
      }
     }
    },
@@ -12278,16 +12278,16 @@
     ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "M. Rudolph",
+      "line": "142 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "R. Dowdle",
+      "line": "71 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "G. Bernard",
+      "line": "1 rec, 58 yds"
      }
     }
    }
