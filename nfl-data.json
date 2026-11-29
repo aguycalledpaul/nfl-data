@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-11-29T04:52:02Z",
+  "updated": "2026-11-29T13:54:24Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 12
@@ -12309,7 +12309,7 @@
     "line": 9.5,
     "display": "CIN -9.5"
    },
-   "total": 48.5,
+   "total": 47.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -12558,8 +12558,8 @@
    "spread": {
     "favorite": "Jets",
     "favorite_code": "NYJ",
-    "line": 5.5,
-    "display": "NYJ -5.5"
+    "line": 6.0,
+    "display": "NYJ -6"
    },
    "total": 39.5,
    "overtime": false,
@@ -12687,7 +12687,7 @@
     "line": 3.0,
     "display": "NE -3"
    },
-   "total": 35.5,
+   "total": 36.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -12997,10 +12997,10 @@
    "network": "",
    "recap_url": "",
    "spread": {
-    "favorite": "Rams",
-    "favorite_code": "LA",
+    "favorite": "Chiefs",
+    "favorite_code": "KC",
     "line": 1.5,
-    "display": "LA -1.5"
+    "display": "KC -1.5"
    },
    "total": 44.5,
    "overtime": false,
