@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-11-28T23:10:56Z",
+  "updated": "2026-11-29T04:52:02Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 12
@@ -12369,8 +12369,8 @@
    "spread": {
     "favorite": "Texans",
     "favorite_code": "HOU",
-    "line": 7.0,
-    "display": "HOU -7"
+    "line": 6.5,
+    "display": "HOU -6.5"
    },
    "total": 47.5,
    "overtime": false,
@@ -12432,8 +12432,8 @@
    "spread": {
     "favorite": "Giants",
     "favorite_code": "NYG",
-    "line": 5.5,
-    "display": "NYG -5.5"
+    "line": 4.5,
+    "display": "NYG -4.5"
    },
    "total": 41.5,
    "overtime": false,
@@ -12495,8 +12495,8 @@
    "spread": {
     "favorite": "Jaguars",
     "favorite_code": "JAX",
-    "line": 14.0,
-    "display": "JAX -14"
+    "line": 13.5,
+    "display": "JAX -13.5"
    },
    "total": 48.5,
    "overtime": false,
@@ -12873,8 +12873,8 @@
    "spread": {
     "favorite": "Browns",
     "favorite_code": "CLE",
-    "line": 4.5,
-    "display": "CLE -4.5"
+    "line": 6.0,
+    "display": "CLE -6"
    },
    "total": 38.5,
    "overtime": false,
