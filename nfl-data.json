@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-11-29T21:31:35Z",
+  "updated": "2026-11-30T03:03:34Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 12
@@ -30,7 +30,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 10,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      0,
      7,
@@ -56,7 +56,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 13,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      0,
      0,
@@ -103,7 +103,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 27,
-    "record": "9-1",
+    "record": "10-1",
     "linescore": [
      3,
      7,
@@ -762,7 +762,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 26,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      7,
      6,
@@ -788,7 +788,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 14,
-    "record": "1-9",
+    "record": "1-10",
     "linescore": [
      7,
      0,
@@ -981,7 +981,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 22,
-    "record": "4-5-1",
+    "record": "5-5-1",
     "linescore": [
      3,
      6,
@@ -1591,7 +1591,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 20,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      7,
      3,
@@ -1958,7 +1958,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 14,
-    "record": "1-9",
+    "record": "1-10",
     "linescore": [
      0,
      7,
@@ -2005,7 +2005,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 31,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      7,
      0,
@@ -2031,7 +2031,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 7,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      0,
      7,
@@ -2078,7 +2078,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 20,
-    "record": "4-5-1",
+    "record": "5-5-1",
     "linescore": [
      0,
      10,
@@ -2177,7 +2177,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 35,
-    "record": "9-1",
+    "record": "10-1",
     "linescore": [
      7,
      7,
@@ -2445,7 +2445,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 16,
-    "record": "1-9",
+    "record": "1-10",
     "linescore": [
      10,
      0,
@@ -2737,7 +2737,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 6,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      0,
      3,
@@ -3029,7 +3029,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 31,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      0,
      10,
@@ -3055,7 +3055,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 33,
-    "record": "4-5-1",
+    "record": "5-5-1",
     "linescore": [
      7,
      10,
@@ -3102,7 +3102,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 30,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      0,
      6,
@@ -3128,7 +3128,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 36,
-    "record": "9-1",
+    "record": "10-1",
     "linescore": [
      7,
      10,
@@ -3639,7 +3639,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 13,
-    "record": "4-5-1",
+    "record": "5-5-1",
     "linescore": [
      6,
      0,
@@ -3759,7 +3759,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 29,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      7,
      7,
@@ -4051,7 +4051,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 24,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      14,
      3,
@@ -4416,7 +4416,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 23,
-    "record": "1-9",
+    "record": "1-10",
     "linescore": [
      3,
      3,
@@ -4442,7 +4442,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 30,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      7,
      13,
@@ -4515,7 +4515,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 24,
-    "record": "9-1",
+    "record": "10-1",
     "linescore": [
      0,
      3,
@@ -5026,7 +5026,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 45,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      14,
      7,
@@ -5391,7 +5391,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 27,
-    "record": "4-5-1",
+    "record": "5-5-1",
     "linescore": [
      6,
      6,
@@ -5464,7 +5464,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 17,
-    "record": "1-9",
+    "record": "1-10",
     "linescore": [
      0,
      3,
@@ -5537,7 +5537,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 21,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      7,
      0,
@@ -5584,7 +5584,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 32,
-    "record": "9-1",
+    "record": "10-1",
     "linescore": [
      7,
      14,
@@ -5610,7 +5610,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 29,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      7,
      6,
@@ -5807,7 +5807,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 14,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      3,
      0,
@@ -6200,7 +6200,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 26,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      7,
      10,
@@ -6468,7 +6468,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 18,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      3,
      6,
@@ -6541,7 +6541,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 6,
-    "record": "1-9",
+    "record": "1-10",
     "linescore": [
      3,
      0,
@@ -6760,7 +6760,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 17,
-    "record": "4-5-1",
+    "record": "5-5-1",
     "linescore": [
      3,
      0,
@@ -6786,7 +6786,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 23,
-    "record": "9-1",
+    "record": "10-1",
     "linescore": [
      13,
      7,
@@ -6833,7 +6833,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 24,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      0,
      14,
@@ -6979,7 +6979,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 20,
-    "record": "9-1",
+    "record": "10-1",
     "linescore": [
      7,
      7,
@@ -7518,7 +7518,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 16,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      0,
      6,
@@ -7737,7 +7737,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 20,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      0,
      10,
@@ -8078,7 +8078,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 33,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      0,
      3,
@@ -8518,7 +8518,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 9,
-    "record": "1-9",
+    "record": "1-10",
     "linescore": [
      3,
      6,
@@ -8664,7 +8664,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 24,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      3,
      0,
@@ -8763,7 +8763,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 27,
-    "record": "4-5-1",
+    "record": "5-5-1",
     "linescore": [
      3,
      10,
@@ -8836,7 +8836,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 17,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      0,
      9,
@@ -9495,7 +9495,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 13,
-    "record": "4-5-1",
+    "record": "5-5-1",
     "linescore": [
      3,
      7,
@@ -9568,7 +9568,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 22,
-    "record": "1-9",
+    "record": "1-10",
     "linescore": [
      3,
      6,
@@ -9641,7 +9641,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 27,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      0,
      14,
@@ -9688,7 +9688,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 3,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      3,
      0,
@@ -9714,7 +9714,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 17,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      0,
      14,
@@ -9787,7 +9787,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 38,
-    "record": "9-1",
+    "record": "10-1",
     "linescore": [
      14,
      7,
@@ -9980,7 +9980,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 24,
-    "record": "4-5-1",
+    "record": "5-5-1",
     "linescore": [
      0,
      10,
@@ -10053,7 +10053,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 10,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      3,
      0,
@@ -10663,7 +10663,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 6,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      6,
      0,
@@ -10710,7 +10710,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 21,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      7,
      0,
@@ -10783,7 +10783,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 46,
-    "record": "9-1",
+    "record": "10-1",
     "linescore": [
      7,
      10,
@@ -10929,7 +10929,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 23,
-    "record": "1-9",
+    "record": "1-10",
     "linescore": [
      10,
      7,
@@ -11440,7 +11440,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 7,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      0,
      7,
@@ -11612,7 +11612,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 24,
-    "record": "1-9",
+    "record": "1-10",
     "linescore": [
      3,
      7,
@@ -11831,7 +11831,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 35,
-    "record": "9-1",
+    "record": "10-1",
     "linescore": [
      7,
      21,
@@ -11904,7 +11904,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 22,
-    "record": "4-5-1",
+    "record": "5-5-1",
     "linescore": [
      0,
      7,
@@ -12317,19 +12317,24 @@
     "name": "Saints",
     "score": 9,
     "record": "3-8",
-    "linescore": null,
+    "linescore": [
+     0,
+     0,
+     3,
+     6
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "T. Shough",
+      "line": "238 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "T. Etienne",
+      "line": "47 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "C. Olave",
+      "line": "7 rec, 129 yds"
      }
     }
    },
@@ -12338,19 +12343,24 @@
     "name": "Bengals",
     "score": 19,
     "record": "8-3",
-    "linescore": null,
+    "linescore": [
+     6,
+     3,
+     3,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Burrow",
+      "line": "141 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "S. Perine",
+      "line": "64 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "A. Iosivas",
+      "line": "2 rec, 51 yds"
      }
     }
    }
@@ -12363,7 +12373,7 @@
    "kickoff": "2026-11-29T13:00:00-05:00",
    "weekday": "Sunday",
    "venue": "Reliant Stadium",
-   "roof": null,
+   "roof": "closed",
    "network": "",
    "recap_url": "",
    "spread": {
@@ -12380,19 +12390,25 @@
     "name": "Ravens",
     "score": 23,
     "record": "4-8",
-    "linescore": null,
+    "linescore": [
+     7,
+     6,
+     7,
+     3,
+     0
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Brissett",
+      "line": "251 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "D. Henry",
+      "line": "83 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "Z. Flowers",
+      "line": "5 rec, 110 yds"
      }
     }
    },
@@ -12401,19 +12417,25 @@
     "name": "Texans",
     "score": 26,
     "record": "5-6",
-    "linescore": null,
+    "linescore": [
+     3,
+     3,
+     7,
+     10,
+     3
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "C. Stroud",
+      "line": "346 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "D. Montgomery",
+      "line": "35 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "N. Collins",
+      "line": "6 rec, 102 yds"
      }
     }
    }
@@ -12443,19 +12465,24 @@
     "name": "Giants",
     "score": 34,
     "record": "7-3-1",
-    "linescore": null,
+    "linescore": [
+     6,
+     14,
+     0,
+     14
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. McCarthy",
+      "line": "268 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "C. Skattebo",
+      "line": "53 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "M. Fields",
+      "line": "4 rec, 140 yds"
      }
     }
    },
@@ -12464,19 +12491,24 @@
     "name": "Colts",
     "score": 30,
     "record": "3-9",
-    "linescore": null,
+    "linescore": [
+     7,
+     16,
+     0,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "A. Richardson",
+      "line": "198 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "J. Taylor",
+      "line": "133 yds, 2 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "T. Warren",
+      "line": "6 rec, 63 yds"
      }
     }
    }
@@ -12506,19 +12538,24 @@
     "name": "Titans",
     "score": 20,
     "record": "1-10",
-    "linescore": null,
+    "linescore": [
+     7,
+     3,
+     10,
+     0
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "C. Ward",
+      "line": "253 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "T. Pollard",
+      "line": "75 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "C. Tate",
+      "line": "8 rec, 141 yds"
      }
     }
    },
@@ -12527,19 +12564,24 @@
     "name": "Jaguars",
     "score": 37,
     "record": "8-3",
-    "linescore": null,
+    "linescore": [
+     7,
+     21,
+     3,
+     6
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "T. Lawrence",
+      "line": "258 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "A. Abdullah",
+      "line": "43 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Meyers",
+      "line": "6 rec, 60 yds"
      }
     }
    }
@@ -12569,19 +12611,24 @@
     "name": "Jets",
     "score": 23,
     "record": "4-8",
-    "linescore": null,
+    "linescore": [
+     3,
+     14,
+     0,
+     6
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "G. Smith",
+      "line": "243 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "B. Allen",
+      "line": "54 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "G. Wilson",
+      "line": "4 rec, 94 yds"
      }
     }
    },
@@ -12590,19 +12637,24 @@
     "name": "Dolphins",
     "score": 12,
     "record": "1-10",
-    "linescore": null,
+    "linescore": [
+     0,
+     3,
+     3,
+     6
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "K. McCord",
+      "line": "218 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "O. II",
+      "line": "65 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "C. Douglas",
+      "line": "3 rec, 49 yds"
      }
     }
    }
@@ -12632,19 +12684,24 @@
     "name": "Falcons",
     "score": 14,
     "record": "3-8",
-    "linescore": null,
+    "linescore": [
+     0,
+     7,
+     7,
+     0
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "M. Jr.",
+      "line": "175 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "B. Robinson",
+      "line": "151 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "D. London",
+      "line": "6 rec, 108 yds"
      }
     }
    },
@@ -12653,19 +12710,24 @@
     "name": "Vikings",
     "score": 28,
     "record": "8-3",
-    "linescore": null,
+    "linescore": [
+     14,
+     0,
+     0,
+     14
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "K. Cousins",
+      "line": "186 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "J. Mason",
+      "line": "58 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Jefferson",
+      "line": "8 rec, 74 yds"
      }
     }
    }
@@ -12674,7 +12736,7 @@
    "game_id": "2026_12_NE_LAC",
    "season": 2026,
    "week": 12,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-11-29T16:05:00-05:00",
    "weekday": "Sunday",
    "venue": "SoFi Stadium",
@@ -12693,9 +12755,14 @@
    "away": {
     "code": "NE",
     "name": "Patriots",
-    "score": null,
-    "record": "5-5",
-    "linescore": null,
+    "score": 35,
+    "record": "6-5",
+    "linescore": [
+     0,
+     21,
+     7,
+     7
+    ],
     "leaders": {
      "passing": {
       "player": "",
@@ -12714,9 +12781,14 @@
    "home": {
     "code": "LAC",
     "name": "Chargers",
-    "score": null,
-    "record": "1-9",
-    "linescore": null,
+    "score": 10,
+    "record": "1-10",
+    "linescore": [
+     7,
+     0,
+     3,
+     0
+    ],
     "leaders": {
      "passing": {
       "player": "",
@@ -12737,11 +12809,11 @@
    "game_id": "2026_12_WAS_ARI",
    "season": 2026,
    "week": 12,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-11-29T16:25:00-05:00",
    "weekday": "Sunday",
    "venue": "State Farm Stadium",
-   "roof": null,
+   "roof": "open",
    "network": "",
    "recap_url": "",
    "spread": {
@@ -12756,9 +12828,14 @@
    "away": {
     "code": "WAS",
     "name": "Commanders",
-    "score": null,
-    "record": "4-5-1",
-    "linescore": null,
+    "score": 27,
+    "record": "5-5-1",
+    "linescore": [
+     0,
+     7,
+     3,
+     17
+    ],
     "leaders": {
      "passing": {
       "player": "",
@@ -12777,9 +12854,14 @@
    "home": {
     "code": "ARI",
     "name": "Cardinals",
-    "score": null,
-    "record": "3-8",
-    "linescore": null,
+    "score": 17,
+    "record": "3-9",
+    "linescore": [
+     0,
+     7,
+     0,
+     10
+    ],
     "leaders": {
      "passing": {
       "player": "",
@@ -12800,7 +12882,7 @@
    "game_id": "2026_12_SEA_SF",
    "season": 2026,
    "week": 12,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-11-29T16:25:00-05:00",
    "weekday": "Sunday",
    "venue": "Levi's Stadium",
@@ -12819,9 +12901,14 @@
    "away": {
     "code": "SEA",
     "name": "Seahawks",
-    "score": null,
-    "record": "6-4",
-    "linescore": null,
+    "score": 17,
+    "record": "6-5",
+    "linescore": [
+     0,
+     17,
+     0,
+     0
+    ],
     "leaders": {
      "passing": {
       "player": "",
@@ -12840,9 +12927,14 @@
    "home": {
     "code": "SF",
     "name": "49ers",
-    "score": null,
-    "record": "9-1",
-    "linescore": null,
+    "score": 20,
+    "record": "10-1",
+    "linescore": [
+     3,
+     0,
+     7,
+     10
+    ],
     "leaders": {
      "passing": {
       "player": "",
@@ -12873,8 +12965,8 @@
    "spread": {
     "favorite": "Browns",
     "favorite_code": "CLE",
-    "line": 6.0,
-    "display": "CLE -6"
+    "line": 6.5,
+    "display": "CLE -6.5"
    },
    "total": 37.5,
    "overtime": false,
@@ -12936,8 +13028,8 @@
    "spread": {
     "favorite": "Buccaneers",
     "favorite_code": "TB",
-    "line": 3.0,
-    "display": "TB -3"
+    "line": 3.5,
+    "display": "TB -3.5"
    },
    "total": 43.5,
    "overtime": false,
@@ -13059,8 +13151,13 @@
    "roof": null,
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Lions",
+    "favorite_code": "DET",
+    "line": 4.5,
+    "display": "DET -4.5"
+   },
+   "total": 51.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13117,8 +13214,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Bears",
+    "favorite_code": "CHI",
+    "line": 3.5,
+    "display": "CHI -3.5"
+   },
+   "total": 49.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13233,8 +13335,13 @@
    "roof": "dome",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Packers",
+    "favorite_code": "GB",
+    "line": 6.5,
+    "display": "GB -6.5"
+   },
+   "total": 45.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13291,15 +13398,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "49ers",
+    "favorite_code": "SF",
+    "line": 6.0,
+    "display": "SF -6"
+   },
+   "total": 45.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "SF",
     "name": "49ers",
     "score": null,
-    "record": "9-1",
+    "record": "10-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -13349,15 +13461,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Buccaneers",
+    "favorite_code": "TB",
+    "line": 6.5,
+    "display": "TB -6.5"
+   },
+   "total": 40.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "LAC",
     "name": "Chargers",
     "score": null,
-    "record": "1-9",
+    "record": "1-10",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -13407,15 +13524,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Commanders",
+    "favorite_code": "WAS",
+    "line": 6.0,
+    "display": "WAS -6"
+   },
+   "total": 48.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "WAS",
     "name": "Commanders",
     "score": null,
-    "record": "4-5-1",
+    "record": "5-5-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -13465,8 +13587,13 @@
    "roof": null,
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Eagles",
+    "favorite_code": "PHI",
+    "line": 3.5,
+    "display": "PHI -3.5"
+   },
+   "total": 38.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13494,7 +13621,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": null,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -13523,8 +13650,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Broncos",
+    "favorite_code": "DEN",
+    "line": 14.5,
+    "display": "DEN -14.5"
+   },
+   "total": 37.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13581,8 +13713,13 @@
    "roof": "dome",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Vikings",
+    "favorite_code": "MIN",
+    "line": 5.5,
+    "display": "MIN -5.5"
+   },
+   "total": 43.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13639,8 +13776,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Bills",
+    "favorite_code": "BUF",
+    "line": 10.5,
+    "display": "BUF -10.5"
+   },
+   "total": 44.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -13668,7 +13810,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": null,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -13697,8 +13839,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Texans",
+    "favorite_code": "HOU",
+    "line": 3.0,
+    "display": "HOU -3"
+   },
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13755,8 +13902,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Seahawks",
+    "favorite_code": "SEA",
+    "line": 6.5,
+    "display": "SEA -6.5"
+   },
+   "total": 51.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13784,7 +13936,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": null,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -13842,7 +13994,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": null,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14306,7 +14458,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": null,
-    "record": "4-5-1",
+    "record": "5-5-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14343,7 +14495,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": null,
-    "record": "1-9",
+    "record": "1-10",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14480,7 +14632,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": null,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14538,7 +14690,7 @@
     "code": "SF",
     "name": "49ers",
     "score": null,
-    "record": "9-1",
+    "record": "10-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14691,7 +14843,7 @@
     "code": "SF",
     "name": "49ers",
     "score": null,
-    "record": "9-1",
+    "record": "10-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14712,7 +14864,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": null,
-    "record": "1-9",
+    "record": "1-10",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14749,7 +14901,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": null,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15292,7 +15444,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": null,
-    "record": "4-5-1",
+    "record": "5-5-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15350,7 +15502,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": null,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15561,7 +15713,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": null,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15814,7 +15966,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": null,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16025,7 +16177,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": null,
-    "record": "1-9",
+    "record": "1-10",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16083,7 +16235,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": null,
-    "record": "4-5-1",
+    "record": "5-5-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16141,7 +16293,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": null,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16199,7 +16351,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": null,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16373,7 +16525,7 @@
     "code": "SF",
     "name": "49ers",
     "score": null,
-    "record": "9-1",
+    "record": "10-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16663,7 +16815,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": null,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16837,7 +16989,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": null,
-    "record": "4-5-1",
+    "record": "5-5-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16916,7 +17068,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": null,
-    "record": "1-9",
+    "record": "1-10",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17032,7 +17184,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": null,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17264,7 +17416,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": null,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17380,7 +17532,7 @@
     "code": "SF",
     "name": "49ers",
     "score": null,
-    "record": "9-1",
+    "record": "10-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17475,7 +17627,7 @@
     "code": "SF",
     "name": "49ers",
     "score": null,
-    "record": "9-1",
+    "record": "10-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17496,7 +17648,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": null,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17765,7 +17917,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": null,
-    "record": "1-9",
+    "record": "1-10",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18055,7 +18207,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": null,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18192,7 +18344,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": null,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18366,7 +18518,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": null,
-    "record": "4-5-1",
+    "record": "5-5-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18392,18 +18544,18 @@
    "conference": "NFC",
    "division": "NFC West",
    "wins": 6,
-   "losses": 4,
+   "losses": 5,
    "ties": 0,
-   "pct": 0.6,
-   "pf": 223,
-   "pa": 175,
-   "net": 48,
+   "pct": 0.545,
+   "pf": 240,
+   "pa": 195,
+   "net": 45,
    "home": "4-2",
-   "road": "2-2",
-   "div": "2-1",
-   "conf": "2-3",
-   "streak": "W2",
-   "record": "6-4",
+   "road": "2-3",
+   "div": "2-2",
+   "conf": "2-4",
+   "streak": "L1",
+   "record": "6-5",
    "rank_div": 3
   },
   {
@@ -18411,19 +18563,19 @@
    "name": "Patriots",
    "conference": "AFC",
    "division": "AFC East",
-   "wins": 5,
+   "wins": 6,
    "losses": 5,
    "ties": 0,
-   "pct": 0.5,
-   "pf": 221,
-   "pa": 242,
-   "net": -21,
+   "pct": 0.545,
+   "pf": 256,
+   "pa": 252,
+   "net": 4,
    "home": "3-1",
-   "road": "2-4",
+   "road": "3-4",
    "div": "3-0",
-   "conf": "5-1",
-   "streak": "L2",
-   "record": "5-5",
+   "conf": "6-1",
+   "streak": "W1",
+   "record": "6-5",
    "rank_div": 2
   },
   {
@@ -18451,19 +18603,19 @@
    "name": "49ers",
    "conference": "NFC",
    "division": "NFC West",
-   "wins": 9,
+   "wins": 10,
    "losses": 1,
    "ties": 0,
-   "pct": 0.9,
-   "pf": 316,
-   "pa": 206,
-   "net": 110,
-   "home": "6-0",
+   "pct": 0.909,
+   "pf": 336,
+   "pa": 223,
+   "net": 113,
+   "home": "7-0",
    "road": "3-1",
-   "div": "3-0",
-   "conf": "6-1",
-   "streak": "W3",
-   "record": "9-1",
+   "div": "4-0",
+   "conf": "7-1",
+   "streak": "W4",
+   "record": "10-1",
    "rank_div": 1
   },
   {
@@ -18792,18 +18944,18 @@
    "conference": "AFC",
    "division": "AFC West",
    "wins": 1,
-   "losses": 9,
+   "losses": 10,
    "ties": 0,
-   "pct": 0.1,
-   "pf": 168,
-   "pa": 266,
-   "net": -98,
-   "home": "0-5",
+   "pct": 0.091,
+   "pf": 178,
+   "pa": 301,
+   "net": -123,
+   "home": "0-6",
    "road": "1-4",
    "div": "0-3",
-   "conf": "1-6",
-   "streak": "L1",
-   "record": "1-9",
+   "conf": "1-7",
+   "streak": "L2",
+   "record": "1-10",
    "rank_div": 4
   },
   {
@@ -18812,18 +18964,18 @@
    "conference": "NFC",
    "division": "NFC West",
    "wins": 3,
-   "losses": 8,
+   "losses": 9,
    "ties": 0,
-   "pct": 0.273,
-   "pf": 191,
-   "pa": 323,
-   "net": -132,
-   "home": "0-4",
+   "pct": 0.25,
+   "pf": 208,
+   "pa": 350,
+   "net": -142,
+   "home": "0-5",
    "road": "3-4",
    "div": "1-4",
-   "conf": "2-6",
-   "streak": "L3",
-   "record": "3-8",
+   "conf": "2-7",
+   "streak": "L4",
+   "record": "3-9",
    "rank_div": 4
   },
   {
@@ -18931,19 +19083,19 @@
    "name": "Commanders",
    "conference": "NFC",
    "division": "NFC East",
-   "wins": 4,
+   "wins": 5,
    "losses": 5,
    "ties": 1,
-   "pct": 0.45,
-   "pf": 218,
-   "pa": 243,
-   "net": -25,
+   "pct": 0.5,
+   "pf": 245,
+   "pa": 260,
+   "net": -15,
    "home": "3-2-1",
-   "road": "1-3",
+   "road": "2-3",
    "div": "2-2-1",
-   "conf": "3-4-1",
-   "streak": "W2",
-   "record": "4-5-1",
+   "conf": "4-4-1",
+   "streak": "W3",
+   "record": "5-5-1",
    "rank_div": 2
   },
   {
