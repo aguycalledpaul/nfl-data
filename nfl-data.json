@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-11-30T03:03:34Z",
+  "updated": "2026-11-30T14:45:36Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 12
@@ -543,7 +543,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 10,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      0,
      0,
@@ -861,7 +861,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 27,
-    "record": "4-7",
+    "record": "5-7",
     "linescore": [
      7,
      10,
@@ -1713,7 +1713,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 23,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      3,
      3,
@@ -1932,7 +1932,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 26,
-    "record": "4-7",
+    "record": "5-7",
     "linescore": [
      0,
      10,
@@ -2544,7 +2544,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 21,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      0,
      10,
@@ -3321,7 +3321,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 35,
-    "record": "4-7",
+    "record": "5-7",
     "linescore": [
      3,
      13,
@@ -3566,7 +3566,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 27,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      0,
      21,
@@ -4369,7 +4369,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 27,
-    "record": "4-7",
+    "record": "5-7",
     "linescore": [
      7,
      6,
@@ -5000,7 +5000,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 17,
-    "record": "4-7",
+    "record": "5-7",
     "linescore": [
      7,
      0,
@@ -5146,7 +5146,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 12,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      3,
      3,
@@ -6054,7 +6054,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 13,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      0,
      0,
@@ -6640,7 +6640,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 30,
-    "record": "4-7",
+    "record": "5-7",
     "linescore": [
      7,
      6,
@@ -7419,7 +7419,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 27,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      7,
      10,
@@ -7664,7 +7664,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 21,
-    "record": "4-7",
+    "record": "5-7",
     "linescore": [
      3,
      3,
@@ -8299,7 +8299,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 38,
-    "record": "4-7",
+    "record": "5-7",
     "linescore": [
      7,
      7,
@@ -8372,7 +8372,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 6,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      0,
      6,
@@ -9321,7 +9321,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 22,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      0,
      3,
@@ -9761,7 +9761,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 17,
-    "record": "4-7",
+    "record": "5-7",
     "linescore": [
      0,
      10,
@@ -10225,7 +10225,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 27,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": [
      0,
      10,
@@ -10736,7 +10736,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 13,
-    "record": "4-7",
+    "record": "5-7",
     "linescore": [
      7,
      3,
@@ -11659,7 +11659,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 24,
-    "record": "4-7",
+    "record": "5-7",
     "linescore": [
      0,
      10,
@@ -12765,16 +12765,16 @@
     ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "T. DeVito",
+      "line": "188 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "R. Stevenson",
+      "line": "109 yds, 3 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "E. Raridon",
+      "line": "3 rec, 69 yds"
      }
     }
    },
@@ -12791,16 +12791,16 @@
     ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "D. Uiagalelei",
+      "line": "180 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "O. Hampton",
+      "line": "100 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "T. Harris",
+      "line": "6 rec, 57 yds"
      }
     }
    }
@@ -12838,16 +12838,16 @@
     ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Daniels",
+      "line": "160 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "A. Ekeler",
+      "line": "30 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "S. Diggs",
+      "line": "7 rec, 66 yds"
      }
     }
    },
@@ -12864,16 +12864,16 @@
     ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "K. Slovis",
+      "line": "98 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "T. Allgeier",
+      "line": "83 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "T. McBride",
+      "line": "6 rec, 67 yds"
      }
     }
    }
@@ -12911,16 +12911,16 @@
     ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "S. Darnold",
+      "line": "211 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "Z. Charbonnet",
+      "line": "58 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Smith-Njigba",
+      "line": "7 rec, 138 yds"
      }
     }
    },
@@ -12937,16 +12937,16 @@
     ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "M. Jones",
+      "line": "225 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "C. McCaffrey",
+      "line": "55 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "D. Sr.",
+      "line": "6 rec, 87 yds"
      }
     }
    }
@@ -12955,7 +12955,7 @@
    "game_id": "2026_12_LV_CLE",
    "season": 2026,
    "week": 12,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-11-29T20:20:00-05:00",
    "weekday": "Sunday",
    "venue": "Huntington Bank Field",
@@ -12974,42 +12974,52 @@
    "away": {
     "code": "LV",
     "name": "Raiders",
-    "score": null,
-    "record": "4-7",
-    "linescore": null,
+    "score": 16,
+    "record": "5-7",
+    "linescore": [
+     0,
+     3,
+     7,
+     6
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "F. Mendoza",
+      "line": "174 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "A. Jeanty",
+      "line": "42 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "M. Mayer",
+      "line": "5 rec, 73 yds"
      }
     }
    },
    "home": {
     "code": "CLE",
     "name": "Browns",
-    "score": null,
-    "record": "6-4",
-    "linescore": null,
+    "score": 13,
+    "record": "6-5",
+    "linescore": [
+     0,
+     10,
+     3,
+     0
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "D. Watson",
+      "line": "270 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "Q. Judkins",
+      "line": "42 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Jeudy",
+      "line": "5 rec, 70 yds"
      }
     }
    }
@@ -13277,8 +13287,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Bengals",
+    "favorite_code": "CIN",
+    "line": 8.5,
+    "display": "CIN -8.5"
+   },
+   "total": 42.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -13306,7 +13321,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": null,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -13401,8 +13416,8 @@
    "spread": {
     "favorite": "49ers",
     "favorite_code": "SF",
-    "line": 6.0,
-    "display": "SF -6"
+    "line": 5.5,
+    "display": "SF -5.5"
    },
    "total": 45.5,
    "overtime": false,
@@ -13527,10 +13542,10 @@
    "spread": {
     "favorite": "Commanders",
     "favorite_code": "WAS",
-    "line": 6.0,
-    "display": "WAS -6"
+    "line": 5.5,
+    "display": "WAS -5.5"
    },
-   "total": 48.5,
+   "total": 49.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13653,10 +13668,10 @@
    "spread": {
     "favorite": "Broncos",
     "favorite_code": "DEN",
-    "line": 14.5,
-    "display": "DEN -14.5"
+    "line": 15.5,
+    "display": "DEN -15.5"
    },
-   "total": 37.5,
+   "total": 36.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13719,7 +13734,7 @@
     "line": 5.5,
     "display": "MIN -5.5"
    },
-   "total": 43.5,
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13779,10 +13794,10 @@
    "spread": {
     "favorite": "Bills",
     "favorite_code": "BUF",
-    "line": 10.5,
-    "display": "BUF -10.5"
+    "line": 10.0,
+    "display": "BUF -10"
    },
-   "total": 44.5,
+   "total": 43.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -14168,7 +14183,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": null,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14516,7 +14531,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": null,
-    "record": "4-7",
+    "record": "5-7",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15191,7 +15206,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": null,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15618,7 +15633,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": null,
-    "record": "4-7",
+    "record": "5-7",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16061,7 +16076,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": null,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16488,7 +16503,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": null,
-    "record": "4-7",
+    "record": "5-7",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16894,7 +16909,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": null,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17395,7 +17410,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": null,
-    "record": "4-7",
+    "record": "5-7",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17859,7 +17874,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": null,
-    "record": "6-4",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18149,7 +18164,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": null,
-    "record": "4-7",
+    "record": "5-7",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18844,18 +18859,18 @@
    "conference": "AFC",
    "division": "AFC North",
    "wins": 6,
-   "losses": 4,
+   "losses": 5,
    "ties": 0,
-   "pct": 0.6,
-   "pf": 188,
-   "pa": 220,
-   "net": -32,
-   "home": "4-0",
+   "pct": 0.545,
+   "pf": 201,
+   "pa": 236,
+   "net": -35,
+   "home": "4-1",
    "road": "2-4",
    "div": "2-1",
-   "conf": "4-3",
-   "streak": "W1",
-   "record": "6-4",
+   "conf": "4-4",
+   "streak": "L1",
+   "record": "6-5",
    "rank_div": 3
   },
   {
@@ -18983,19 +18998,19 @@
    "name": "Raiders",
    "conference": "AFC",
    "division": "AFC West",
-   "wins": 4,
+   "wins": 5,
    "losses": 7,
    "ties": 0,
-   "pct": 0.364,
-   "pf": 275,
-   "pa": 327,
-   "net": -52,
+   "pct": 0.417,
+   "pf": 291,
+   "pa": 340,
+   "net": -49,
    "home": "1-4",
-   "road": "3-3",
+   "road": "4-3",
    "div": "1-2",
-   "conf": "3-4",
-   "streak": "L3",
-   "record": "4-7",
+   "conf": "4-4",
+   "streak": "W1",
+   "record": "5-7",
    "rank_div": 3
   },
   {
