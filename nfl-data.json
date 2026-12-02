@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-11-30T14:45:36Z",
+  "updated": "2026-12-02T05:58:00Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 12
@@ -202,7 +202,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 37,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      7,
      17,
@@ -249,7 +249,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 27,
-    "record": "3-7",
+    "record": "3-8",
     "linescore": [
      3,
      7,
@@ -1273,7 +1273,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 34,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      10,
      10,
@@ -1739,7 +1739,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 19,
-    "record": "3-7",
+    "record": "3-8",
     "linescore": [
      6,
      3,
@@ -2518,7 +2518,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 18,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      0,
      3,
@@ -3201,7 +3201,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 16,
-    "record": "3-7",
+    "record": "3-8",
     "linescore": [
      7,
      3,
@@ -4223,7 +4223,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 14,
-    "record": "3-7",
+    "record": "3-8",
     "linescore": [
      0,
      7,
@@ -4588,7 +4588,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 32,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      7,
      9,
@@ -4708,7 +4708,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 24,
-    "record": "3-7",
+    "record": "3-8",
     "linescore": [
      0,
      7,
@@ -6320,7 +6320,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 25,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      3,
      7,
@@ -6420,7 +6420,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 19,
-    "record": "3-7",
+    "record": "3-8",
     "linescore": [
      3,
      10,
@@ -7125,7 +7125,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 43,
-    "record": "3-7",
+    "record": "3-8",
     "linescore": [
      7,
      26,
@@ -7151,7 +7151,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 13,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      0,
      6,
@@ -7857,7 +7857,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 19,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      3,
      7,
@@ -8471,7 +8471,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 16,
-    "record": "3-7",
+    "record": "3-8",
     "linescore": [
      6,
      3,
@@ -9055,7 +9055,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 21,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      0,
      7,
@@ -9834,7 +9834,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 24,
-    "record": "3-7",
+    "record": "3-8",
     "linescore": [
      0,
      6,
@@ -10418,7 +10418,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 20,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      0,
      7,
@@ -11174,7 +11174,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 35,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": [
      7,
      15,
@@ -11367,7 +11367,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 21,
-    "record": "3-7",
+    "record": "3-8",
     "linescore": [
      0,
      7,
@@ -13028,7 +13028,7 @@
    "game_id": "2026_12_CAR_TB",
    "season": 2026,
    "week": 12,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-11-30T20:15:00-05:00",
    "weekday": "Monday",
    "venue": "Raymond James Stadium",
@@ -13047,42 +13047,52 @@
    "away": {
     "code": "CAR",
     "name": "Panthers",
-    "score": null,
-    "record": "5-5",
-    "linescore": null,
+    "score": 38,
+    "record": "6-5",
+    "linescore": [
+     3,
+     14,
+     14,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "B. Young",
+      "line": "304 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "C. Hubbard",
+      "line": "198 yds, 3 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Coker",
+      "line": "6 rec, 162 yds"
      }
     }
    },
    "home": {
     "code": "TB",
     "name": "Buccaneers",
-    "score": null,
-    "record": "3-7",
-    "linescore": null,
+    "score": 20,
+    "record": "3-8",
+    "linescore": [
+     0,
+     7,
+     13,
+     0
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "B. Mayfield",
+      "line": "323 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "B. Irving",
+      "line": "144 yds, 2 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "E. Egbuka",
+      "line": "7 rec, 74 yds"
      }
     }
    }
@@ -13101,10 +13111,10 @@
    "spread": {
     "favorite": "Chiefs",
     "favorite_code": "KC",
-    "line": 1.5,
-    "display": "KC -1.5"
+    "line": 2.5,
+    "display": "KC -2.5"
    },
-   "total": 43.5,
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13164,10 +13174,10 @@
    "spread": {
     "favorite": "Lions",
     "favorite_code": "DET",
-    "line": 4.5,
-    "display": "DET -4.5"
+    "line": 5.5,
+    "display": "DET -5.5"
    },
-   "total": 51.5,
+   "total": 54.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13230,7 +13240,7 @@
     "line": 3.5,
     "display": "CHI -3.5"
    },
-   "total": 49.5,
+   "total": 46.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13290,8 +13300,8 @@
    "spread": {
     "favorite": "Bengals",
     "favorite_code": "CIN",
-    "line": 8.5,
-    "display": "CIN -8.5"
+    "line": 6.5,
+    "display": "CIN -6.5"
    },
    "total": 42.5,
    "overtime": false,
@@ -13356,7 +13366,7 @@
     "line": 6.5,
     "display": "GB -6.5"
    },
-   "total": 45.5,
+   "total": 43.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13416,8 +13426,8 @@
    "spread": {
     "favorite": "49ers",
     "favorite_code": "SF",
-    "line": 5.5,
-    "display": "SF -5.5"
+    "line": 6.5,
+    "display": "SF -6.5"
    },
    "total": 45.5,
    "overtime": false,
@@ -13479,8 +13489,8 @@
    "spread": {
     "favorite": "Buccaneers",
     "favorite_code": "TB",
-    "line": 6.5,
-    "display": "TB -6.5"
+    "line": 7.0,
+    "display": "TB -7"
    },
    "total": 40.5,
    "overtime": false,
@@ -13510,7 +13520,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": null,
-    "record": "3-7",
+    "record": "3-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -13542,10 +13552,10 @@
    "spread": {
     "favorite": "Commanders",
     "favorite_code": "WAS",
-    "line": 5.5,
-    "display": "WAS -5.5"
+    "line": 4.5,
+    "display": "WAS -4.5"
    },
-   "total": 49.5,
+   "total": 45.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13605,8 +13615,8 @@
    "spread": {
     "favorite": "Eagles",
     "favorite_code": "PHI",
-    "line": 3.5,
-    "display": "PHI -3.5"
+    "line": 4.5,
+    "display": "PHI -4.5"
    },
    "total": 38.5,
    "overtime": false,
@@ -13668,8 +13678,8 @@
    "spread": {
     "favorite": "Broncos",
     "favorite_code": "DEN",
-    "line": 15.5,
-    "display": "DEN -15.5"
+    "line": 16.5,
+    "display": "DEN -16.5"
    },
    "total": 36.5,
    "overtime": false,
@@ -13731,17 +13741,17 @@
    "spread": {
     "favorite": "Vikings",
     "favorite_code": "MIN",
-    "line": 5.5,
-    "display": "MIN -5.5"
+    "line": 6.5,
+    "display": "MIN -6.5"
    },
-   "total": 42.5,
+   "total": 43.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "CAR",
     "name": "Panthers",
     "score": null,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -13794,10 +13804,10 @@
    "spread": {
     "favorite": "Bills",
     "favorite_code": "BUF",
-    "line": 10.0,
-    "display": "BUF -10"
+    "line": 9.5,
+    "display": "BUF -9.5"
    },
-   "total": 43.5,
+   "total": 42.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -13857,10 +13867,10 @@
    "spread": {
     "favorite": "Texans",
     "favorite_code": "HOU",
-    "line": 3.0,
-    "display": "HOU -3"
+    "line": 2.5,
+    "display": "HOU -2.5"
    },
-   "total": 41.5,
+   "total": 39.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13980,8 +13990,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Vikings",
+    "favorite_code": "MIN",
+    "line": 6.0,
+    "display": "MIN -6"
+   },
+   "total": 39.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14038,15 +14053,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Ravens",
+    "favorite_code": "BAL",
+    "line": 1.5,
+    "display": "BAL -1.5"
+   },
+   "total": 43.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "TB",
     "name": "Buccaneers",
     "score": null,
-    "record": "3-7",
+    "record": "3-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14096,8 +14116,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Panthers",
+    "favorite_code": "CAR",
+    "line": 6.5,
+    "display": "CAR -6.5"
+   },
+   "total": 44.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -14125,7 +14150,70 @@
     "code": "CAR",
     "name": "Panthers",
     "score": null,
-    "record": "5-5",
+    "record": "6-5",
+    "linescore": null,
+    "leaders": {
+     "passing": {
+      "player": "",
+      "line": ""
+     },
+     "rushing": {
+      "player": "",
+      "line": ""
+     },
+     "receiving": {
+      "player": "",
+      "line": ""
+     }
+    }
+   }
+  },
+  {
+   "game_id": "2026_14_KC_CIN",
+   "season": 2026,
+   "week": 14,
+   "status": "scheduled",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "weekday": "Sunday",
+   "venue": "Paycor Stadium",
+   "roof": "outdoors",
+   "network": "",
+   "recap_url": "",
+   "spread": {
+    "favorite": "Bengals",
+    "favorite_code": "CIN",
+    "line": 1.5,
+    "display": "CIN -1.5"
+   },
+   "total": 49.5,
+   "overtime": false,
+   "div_game": false,
+   "away": {
+    "code": "KC",
+    "name": "Chiefs",
+    "score": null,
+    "record": "8-3",
+    "linescore": null,
+    "leaders": {
+     "passing": {
+      "player": "",
+      "line": ""
+     },
+     "rushing": {
+      "player": "",
+      "line": ""
+     },
+     "receiving": {
+      "player": "",
+      "line": ""
+     }
+    }
+   },
+   "home": {
+    "code": "CIN",
+    "name": "Bengals",
+    "score": null,
+    "record": "8-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14154,8 +14242,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Browns",
+    "favorite_code": "CLE",
+    "line": 1.5,
+    "display": "CLE -1.5"
+   },
+   "total": 40.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14212,8 +14305,13 @@
    "roof": "dome",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Lions",
+    "favorite_code": "DET",
+    "line": 12.5,
+    "display": "DET -12.5"
+   },
+   "total": 54.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14270,8 +14368,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Bears",
+    "favorite_code": "CHI",
+    "line": 15.5,
+    "display": "CHI -15.5"
+   },
+   "total": 44.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14328,8 +14431,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Broncos",
+    "favorite_code": "DEN",
+    "line": 3.5,
+    "display": "DEN -3.5"
+   },
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14386,8 +14494,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Eagles",
+    "favorite_code": "PHI",
+    "line": 3.5,
+    "display": "PHI -3.5"
+   },
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14444,8 +14557,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Texans",
+    "favorite_code": "HOU",
+    "line": 2.5,
+    "display": "HOU -2.5"
+   },
+   "total": 46.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14502,8 +14620,13 @@
    "roof": "dome",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Raiders",
+    "favorite_code": "LV",
+    "line": 3.0,
+    "display": "LV -3"
+   },
+   "total": 42.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -14550,64 +14673,6 @@
    }
   },
   {
-   "game_id": "2026_14_KC_CIN",
-   "season": 2026,
-   "week": 14,
-   "status": "scheduled",
-   "kickoff": "2026-12-13T16:25:00-05:00",
-   "weekday": "Sunday",
-   "venue": "Paycor Stadium",
-   "roof": "outdoors",
-   "network": "",
-   "recap_url": "",
-   "spread": null,
-   "total": null,
-   "overtime": false,
-   "div_game": false,
-   "away": {
-    "code": "KC",
-    "name": "Chiefs",
-    "score": null,
-    "record": "8-3",
-    "linescore": null,
-    "leaders": {
-     "passing": {
-      "player": "",
-      "line": ""
-     },
-     "rushing": {
-      "player": "",
-      "line": ""
-     },
-     "receiving": {
-      "player": "",
-      "line": ""
-     }
-    }
-   },
-   "home": {
-    "code": "CIN",
-    "name": "Bengals",
-    "score": null,
-    "record": "8-3",
-    "linescore": null,
-    "leaders": {
-     "passing": {
-      "player": "",
-      "line": ""
-     },
-     "rushing": {
-      "player": "",
-      "line": ""
-     },
-     "receiving": {
-      "player": "",
-      "line": ""
-     }
-    }
-   }
-  },
-  {
    "game_id": "2026_14_NYG_SEA",
    "season": 2026,
    "week": 14,
@@ -14618,8 +14683,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Seahawks",
+    "favorite_code": "SEA",
+    "line": 7.0,
+    "display": "SEA -7"
+   },
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14676,8 +14746,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "49ers",
+    "favorite_code": "SF",
+    "line": 3.5,
+    "display": "SF -3.5"
+   },
+   "total": 46.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -14734,8 +14809,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Bills",
+    "favorite_code": "BUF",
+    "line": 3.0,
+    "display": "BUF -3"
+   },
+   "total": 46.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14792,8 +14872,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Jaguars",
+    "favorite_code": "JAX",
+    "line": 7.0,
+    "display": "JAX -7"
+   },
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15053,7 +15138,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": null,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15343,7 +15428,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": null,
-    "record": "3-7",
+    "record": "3-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16018,7 +16103,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": null,
-    "record": "3-7",
+    "record": "3-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16424,7 +16509,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": null,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16851,7 +16936,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": null,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17315,7 +17400,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": null,
-    "record": "3-7",
+    "record": "3-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17837,7 +17922,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": null,
-    "record": "5-5",
+    "record": "6-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18396,7 +18481,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": null,
-    "record": "3-7",
+    "record": "3-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18638,19 +18723,19 @@
    "name": "Panthers",
    "conference": "NFC",
    "division": "NFC South",
-   "wins": 5,
+   "wins": 6,
    "losses": 5,
    "ties": 0,
-   "pct": 0.5,
-   "pf": 254,
-   "pa": 269,
-   "net": -15,
+   "pct": 0.545,
+   "pf": 292,
+   "pa": 289,
+   "net": 3,
    "home": "2-3",
-   "road": "3-2",
-   "div": "2-1",
-   "conf": "4-3",
-   "streak": "W2",
-   "record": "5-5",
+   "road": "4-2",
+   "div": "3-1",
+   "conf": "5-3",
+   "streak": "W3",
+   "record": "6-5",
    "rank_div": 1
   },
   {
@@ -18699,18 +18784,18 @@
    "conference": "NFC",
    "division": "NFC South",
    "wins": 3,
-   "losses": 7,
+   "losses": 8,
    "ties": 0,
-   "pct": 0.3,
-   "pf": 223,
-   "pa": 209,
-   "net": 14,
-   "home": "1-4",
+   "pct": 0.273,
+   "pf": 243,
+   "pa": 247,
+   "net": -4,
+   "home": "1-5",
    "road": "2-3",
-   "div": "2-0",
-   "conf": "3-4",
-   "streak": "L2",
-   "record": "3-7",
+   "div": "2-1",
+   "conf": "3-5",
+   "streak": "L3",
+   "record": "3-8",
    "rank_div": 2
   },
   {
