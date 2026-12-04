@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-04T12:18:11Z",
+  "updated": "2026-12-04T21:17:52Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 13
@@ -13184,10 +13184,10 @@
    "spread": {
     "favorite": "Lions",
     "favorite_code": "DET",
-    "line": 5.5,
-    "display": "DET -5.5"
+    "line": 6.5,
+    "display": "DET -6.5"
    },
-   "total": 54.5,
+   "total": 53.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13313,7 +13313,7 @@
     "line": 7.0,
     "display": "CIN -7"
    },
-   "total": 42.5,
+   "total": 41.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -13436,8 +13436,8 @@
    "spread": {
     "favorite": "49ers",
     "favorite_code": "SF",
-    "line": 6.5,
-    "display": "SF -6.5"
+    "line": 7.0,
+    "display": "SF -7"
    },
    "total": 46.5,
    "overtime": false,
@@ -13628,7 +13628,7 @@
     "line": 4.5,
     "display": "PHI -4.5"
    },
-   "total": 38.5,
+   "total": 37.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14006,7 +14006,7 @@
     "line": 6.0,
     "display": "MIN -6"
    },
-   "total": 39.5,
+   "total": 38.5,
    "overtime": false,
    "div_game": false,
    "away": {
