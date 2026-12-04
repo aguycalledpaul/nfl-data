@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-02T05:58:00Z",
+  "updated": "2026-12-04T12:18:11Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
-  "current_week": 12
+  "current_week": 13
  },
  "games": [
   {
@@ -129,7 +129,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 7,
-    "record": "7-4",
+    "record": "7-5",
     "linescore": [
      0,
      7,
@@ -1153,7 +1153,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 31,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      7,
      7,
@@ -2251,7 +2251,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 33,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      10,
      7,
@@ -2325,7 +2325,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 28,
-    "record": "7-4",
+    "record": "7-5",
     "linescore": [
      7,
      7,
@@ -2810,7 +2810,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 24,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      7,
      7,
@@ -3394,7 +3394,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 26,
-    "record": "7-4",
+    "record": "7-5",
     "linescore": [
      7,
      9,
@@ -4124,7 +4124,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 24,
-    "record": "7-4",
+    "record": "7-5",
     "linescore": [
      3,
      7,
@@ -4343,7 +4343,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 30,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      7,
      3,
@@ -5759,7 +5759,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 34,
-    "record": "7-4",
+    "record": "7-5",
     "linescore": [
      0,
      7,
@@ -6494,7 +6494,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 16,
-    "record": "7-4",
+    "record": "7-5",
     "linescore": [
      3,
      6,
@@ -6567,7 +6567,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 22,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      9,
      10,
@@ -7638,7 +7638,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 35,
-    "record": "7-4",
+    "record": "7-5",
     "linescore": [
      7,
      21,
@@ -7711,7 +7711,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 3,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      0,
      0,
@@ -8544,7 +8544,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 24,
-    "record": "7-4",
+    "record": "7-5",
     "linescore": [
      3,
      7,
@@ -8591,7 +8591,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 24,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      7,
      10,
@@ -9201,7 +9201,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 35,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      0,
      14,
@@ -9469,7 +9469,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 20,
-    "record": "7-4",
+    "record": "7-5",
     "linescore": [
      3,
      3,
@@ -10126,7 +10126,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 35,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      7,
      7,
@@ -10637,7 +10637,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 34,
-    "record": "7-4",
+    "record": "7-5",
     "linescore": [
      3,
      14,
@@ -11466,7 +11466,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 34,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      14,
      13,
@@ -11977,7 +11977,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 26,
-    "record": "7-4",
+    "record": "7-5",
     "linescore": [
      6,
      7,
@@ -12170,7 +12170,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 10,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      0,
      3,
@@ -13101,7 +13101,7 @@
    "game_id": "2026_13_KC_LA",
    "season": 2026,
    "week": 13,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-03T20:15:00-05:00",
    "weekday": "Thursday",
    "venue": "SoFi Stadium",
@@ -13109,53 +13109,63 @@
    "network": "",
    "recap_url": "",
    "spread": {
-    "favorite": "Chiefs",
-    "favorite_code": "KC",
-    "line": 2.5,
-    "display": "KC -2.5"
+    "favorite": "Rams",
+    "favorite_code": "LA",
+    "line": 1.5,
+    "display": "LA -1.5"
    },
-   "total": 42.5,
+   "total": 43.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "KC",
     "name": "Chiefs",
-    "score": null,
-    "record": "8-3",
-    "linescore": null,
+    "score": 17,
+    "record": "9-3",
+    "linescore": [
+     0,
+     9,
+     0,
+     8
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "P. Mahomes",
+      "line": "315 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "K. III",
+      "line": "60 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Downs",
+      "line": "8 rec, 86 yds"
      }
     }
    },
    "home": {
     "code": "LA",
     "name": "Rams",
-    "score": null,
-    "record": "7-4",
-    "linescore": null,
+    "score": 10,
+    "record": "7-5",
+    "linescore": [
+     0,
+     7,
+     3,
+     0
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "M. Stafford",
+      "line": "126 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "B. Corum",
+      "line": "107 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "T. Higbee",
+      "line": "2 rec, 33 yds"
      }
     }
    }
@@ -13237,10 +13247,10 @@
    "spread": {
     "favorite": "Bears",
     "favorite_code": "CHI",
-    "line": 3.5,
-    "display": "CHI -3.5"
+    "line": 3.0,
+    "display": "CHI -3"
    },
-   "total": 46.5,
+   "total": 44.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13300,8 +13310,8 @@
    "spread": {
     "favorite": "Bengals",
     "favorite_code": "CIN",
-    "line": 6.5,
-    "display": "CIN -6.5"
+    "line": 7.0,
+    "display": "CIN -7"
    },
    "total": 42.5,
    "overtime": false,
@@ -13363,8 +13373,8 @@
    "spread": {
     "favorite": "Packers",
     "favorite_code": "GB",
-    "line": 6.5,
-    "display": "GB -6.5"
+    "line": 5.5,
+    "display": "GB -5.5"
    },
    "total": 43.5,
    "overtime": false,
@@ -13429,7 +13439,7 @@
     "line": 6.5,
     "display": "SF -6.5"
    },
-   "total": 45.5,
+   "total": 46.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13489,10 +13499,10 @@
    "spread": {
     "favorite": "Buccaneers",
     "favorite_code": "TB",
-    "line": 7.0,
-    "display": "TB -7"
+    "line": 6.0,
+    "display": "TB -6"
    },
-   "total": 40.5,
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13552,10 +13562,10 @@
    "spread": {
     "favorite": "Commanders",
     "favorite_code": "WAS",
-    "line": 4.5,
-    "display": "WAS -4.5"
+    "line": 3.5,
+    "display": "WAS -3.5"
    },
-   "total": 45.5,
+   "total": 43.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13741,10 +13751,10 @@
    "spread": {
     "favorite": "Vikings",
     "favorite_code": "MIN",
-    "line": 6.5,
-    "display": "MIN -6.5"
+    "line": 7.0,
+    "display": "MIN -7"
    },
-   "total": 43.5,
+   "total": 44.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13804,10 +13814,10 @@
    "spread": {
     "favorite": "Bills",
     "favorite_code": "BUF",
-    "line": 9.5,
-    "display": "BUF -9.5"
+    "line": 8.5,
+    "display": "BUF -8.5"
    },
-   "total": 42.5,
+   "total": 44.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -13870,7 +13880,7 @@
     "line": 2.5,
     "display": "HOU -2.5"
    },
-   "total": 39.5,
+   "total": 37.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14180,19 +14190,19 @@
    "network": "",
    "recap_url": "",
    "spread": {
-    "favorite": "Bengals",
-    "favorite_code": "CIN",
+    "favorite": "Chiefs",
+    "favorite_code": "KC",
     "line": 1.5,
-    "display": "CIN -1.5"
+    "display": "KC -1.5"
    },
-   "total": 49.5,
+   "total": 48.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "KC",
     "name": "Chiefs",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14311,7 +14321,7 @@
     "line": 12.5,
     "display": "DET -12.5"
    },
-   "total": 54.5,
+   "total": 55.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14759,7 +14769,7 @@
     "code": "LA",
     "name": "Rams",
     "score": null,
-    "record": "7-4",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15660,7 +15670,7 @@
     "code": "LA",
     "name": "Rams",
     "score": null,
-    "record": "7-4",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15834,7 +15844,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16045,7 +16055,7 @@
     "code": "LA",
     "name": "Rams",
     "score": null,
-    "record": "7-4",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16646,7 +16656,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17147,7 +17157,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17379,7 +17389,7 @@
     "code": "LA",
     "name": "Rams",
     "score": null,
-    "record": "7-4",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18270,7 +18280,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18328,7 +18338,7 @@
     "code": "LA",
     "name": "Rams",
     "score": null,
-    "record": "7-4",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18684,18 +18694,18 @@
    "conference": "NFC",
    "division": "NFC West",
    "wins": 7,
-   "losses": 4,
+   "losses": 5,
    "ties": 0,
-   "pct": 0.636,
-   "pf": 274,
-   "pa": 200,
-   "net": 74,
-   "home": "3-3",
+   "pct": 0.583,
+   "pf": 284,
+   "pa": 217,
+   "net": 67,
+   "home": "3-4",
    "road": "4-1",
    "div": "1-2",
    "conf": "5-2",
-   "streak": "W5",
-   "record": "7-4",
+   "streak": "L1",
+   "record": "7-5",
    "rank_div": 2
   },
   {
@@ -19243,19 +19253,19 @@
    "name": "Chiefs",
    "conference": "AFC",
    "division": "AFC West",
-   "wins": 8,
+   "wins": 9,
    "losses": 3,
    "ties": 0,
-   "pct": 0.727,
-   "pf": 281,
-   "pa": 176,
-   "net": 105,
+   "pct": 0.75,
+   "pf": 298,
+   "pa": 186,
+   "net": 112,
    "home": "5-0",
-   "road": "3-3",
+   "road": "4-3",
    "div": "3-1",
    "conf": "6-2",
-   "streak": "L1",
-   "record": "8-3",
+   "streak": "W1",
+   "record": "9-3",
    "rank_div": 1
   },
   {
