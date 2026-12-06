@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-06T02:54:39Z",
+  "updated": "2026-12-06T11:14:36Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 13
@@ -13250,7 +13250,7 @@
     "line": 3.0,
     "display": "CHI -3"
    },
-   "total": 43.5,
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13313,7 +13313,7 @@
     "line": 7.0,
     "display": "CIN -7"
    },
-   "total": 40.5,
+   "total": 39.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -13373,8 +13373,8 @@
    "spread": {
     "favorite": "Packers",
     "favorite_code": "GB",
-    "line": 5.5,
-    "display": "GB -5.5"
+    "line": 6.0,
+    "display": "GB -6"
    },
    "total": 43.5,
    "overtime": false,
@@ -13688,8 +13688,8 @@
    "spread": {
     "favorite": "Broncos",
     "favorite_code": "DEN",
-    "line": 16.5,
-    "display": "DEN -16.5"
+    "line": 17.5,
+    "display": "DEN -17.5"
    },
    "total": 36.5,
    "overtime": false,
@@ -13877,8 +13877,8 @@
    "spread": {
     "favorite": "Texans",
     "favorite_code": "HOU",
-    "line": 1.5,
-    "display": "HOU -1.5"
+    "line": 2.5,
+    "display": "HOU -2.5"
    },
    "total": 36.5,
    "overtime": false,
@@ -13937,13 +13937,8 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Seahawks",
-    "favorite_code": "SEA",
-    "line": 7.0,
-    "display": "SEA -7"
-   },
-   "total": 51.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": false,
    "away": {
