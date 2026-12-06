@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-05T21:03:33Z",
+  "updated": "2026-12-06T02:54:39Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 13
@@ -13436,10 +13436,10 @@
    "spread": {
     "favorite": "49ers",
     "favorite_code": "SF",
-    "line": 7.0,
-    "display": "SF -7"
+    "line": 7.5,
+    "display": "SF -7.5"
    },
-   "total": 46.5,
+   "total": 47.5,
    "overtime": false,
    "div_game": false,
    "away": {
