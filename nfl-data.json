@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-06T11:14:36Z",
+  "updated": "2026-12-06T19:43:49Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 13
@@ -13187,7 +13187,7 @@
     "line": 6.5,
     "display": "DET -6.5"
    },
-   "total": 53.5,
+   "total": 54.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13373,10 +13373,10 @@
    "spread": {
     "favorite": "Packers",
     "favorite_code": "GB",
-    "line": 6.0,
-    "display": "GB -6"
+    "line": 6.5,
+    "display": "GB -6.5"
    },
-   "total": 43.5,
+   "total": 44.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13436,8 +13436,8 @@
    "spread": {
     "favorite": "49ers",
     "favorite_code": "SF",
-    "line": 7.5,
-    "display": "SF -7.5"
+    "line": 7.0,
+    "display": "SF -7"
    },
    "total": 47.5,
    "overtime": false,
@@ -13565,7 +13565,7 @@
     "line": 3.5,
     "display": "WAS -3.5"
    },
-   "total": 42.5,
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13628,7 +13628,7 @@
     "line": 3.5,
     "display": "PHI -3.5"
    },
-   "total": 37.5,
+   "total": 38.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13688,8 +13688,8 @@
    "spread": {
     "favorite": "Broncos",
     "favorite_code": "DEN",
-    "line": 17.5,
-    "display": "DEN -17.5"
+    "line": 16.5,
+    "display": "DEN -16.5"
    },
    "total": 36.5,
    "overtime": false,
@@ -13751,8 +13751,8 @@
    "spread": {
     "favorite": "Vikings",
     "favorite_code": "MIN",
-    "line": 7.0,
-    "display": "MIN -7"
+    "line": 6.5,
+    "display": "MIN -6.5"
    },
    "total": 44.5,
    "overtime": false,
@@ -13937,8 +13937,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Seahawks",
+    "favorite_code": "SEA",
+    "line": 7.0,
+    "display": "SEA -7"
+   },
+   "total": 51.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -13995,13 +14000,8 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Vikings",
-    "favorite_code": "MIN",
-    "line": 6.0,
-    "display": "MIN -6"
-   },
-   "total": 38.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14058,13 +14058,8 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Ravens",
-    "favorite_code": "BAL",
-    "line": 1.5,
-    "display": "BAL -1.5"
-   },
-   "total": 43.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14121,13 +14116,8 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Panthers",
-    "favorite_code": "CAR",
-    "line": 6.5,
-    "display": "CAR -6.5"
-   },
-   "total": 44.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -14184,13 +14174,8 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Chiefs",
-    "favorite_code": "KC",
-    "line": 1.5,
-    "display": "KC -1.5"
-   },
-   "total": 48.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14247,13 +14232,8 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Browns",
-    "favorite_code": "CLE",
-    "line": 1.5,
-    "display": "CLE -1.5"
-   },
-   "total": 40.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14310,13 +14290,8 @@
    "roof": "dome",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Lions",
-    "favorite_code": "DET",
-    "line": 12.5,
-    "display": "DET -12.5"
-   },
-   "total": 55.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14373,13 +14348,8 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Bears",
-    "favorite_code": "CHI",
-    "line": 15.5,
-    "display": "CHI -15.5"
-   },
-   "total": 44.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14436,13 +14406,8 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Broncos",
-    "favorite_code": "DEN",
-    "line": 3.5,
-    "display": "DEN -3.5"
-   },
-   "total": 42.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14499,13 +14464,8 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Eagles",
-    "favorite_code": "PHI",
-    "line": 3.5,
-    "display": "PHI -3.5"
-   },
-   "total": 42.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14562,13 +14522,8 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Texans",
-    "favorite_code": "HOU",
-    "line": 2.5,
-    "display": "HOU -2.5"
-   },
-   "total": 46.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14625,13 +14580,8 @@
    "roof": "dome",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Raiders",
-    "favorite_code": "LV",
-    "line": 3.0,
-    "display": "LV -3"
-   },
-   "total": 42.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -14688,13 +14638,8 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Seahawks",
-    "favorite_code": "SEA",
-    "line": 7.0,
-    "display": "SEA -7"
-   },
-   "total": 41.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14751,13 +14696,8 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "49ers",
-    "favorite_code": "SF",
-    "line": 3.5,
-    "display": "SF -3.5"
-   },
-   "total": 46.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -14814,13 +14754,8 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Bills",
-    "favorite_code": "BUF",
-    "line": 3.0,
-    "display": "BUF -3"
-   },
-   "total": 46.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14877,13 +14812,8 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Jaguars",
-    "favorite_code": "JAX",
-    "line": 7.0,
-    "display": "JAX -7"
-   },
-   "total": 42.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": false,
    "away": {
