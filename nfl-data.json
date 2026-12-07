@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-07T01:39:49Z",
+  "updated": "2026-12-07T10:49:52Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 13
@@ -423,7 +423,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 31,
-    "record": "5-6",
+    "record": "5-7",
     "linescore": [
      7,
      14,
@@ -642,7 +642,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 20,
-    "record": "7-4",
+    "record": "8-4",
     "linescore": [
      3,
      10,
@@ -1518,7 +1518,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 6,
-    "record": "5-6",
+    "record": "5-7",
     "linescore": [
      0,
      3,
@@ -1565,7 +1565,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 3,
-    "record": "7-4",
+    "record": "8-4",
     "linescore": [
      0,
      3,
@@ -2664,7 +2664,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 17,
-    "record": "5-6",
+    "record": "5-7",
     "linescore": [
      0,
      7,
@@ -2982,7 +2982,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 30,
-    "record": "7-4",
+    "record": "8-4",
     "linescore": [
      14,
      3,
@@ -3540,7 +3540,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 24,
-    "record": "7-4",
+    "record": "8-4",
     "linescore": [
      7,
      3,
@@ -4004,7 +4004,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 30,
-    "record": "5-6",
+    "record": "5-7",
     "linescore": [
      10,
      6,
@@ -5245,7 +5245,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 34,
-    "record": "7-4",
+    "record": "8-4",
     "linescore": [
      7,
      10,
@@ -5292,7 +5292,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 26,
-    "record": "5-6",
+    "record": "5-7",
     "linescore": [
      3,
      9,
@@ -5882,7 +5882,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 34,
-    "record": "5-6",
+    "record": "5-7",
     "linescore": [
      7,
      10,
@@ -6393,7 +6393,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 26,
-    "record": "7-4",
+    "record": "8-4",
     "linescore": [
      0,
      3,
@@ -6906,7 +6906,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 16,
-    "record": "7-4",
+    "record": "8-4",
     "linescore": [
      3,
      10,
@@ -7225,7 +7225,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 21,
-    "record": "5-6",
+    "record": "5-7",
     "linescore": [
      3,
      11,
@@ -8398,7 +8398,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 27,
-    "record": "7-4",
+    "record": "8-4",
     "linescore": [
      7,
      13,
@@ -9542,7 +9542,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 44,
-    "record": "5-6",
+    "record": "5-7",
     "linescore": [
      10,
      14,
@@ -10199,7 +10199,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 24,
-    "record": "5-6",
+    "record": "5-7",
     "linescore": [
      10,
      7,
@@ -10856,7 +10856,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 18,
-    "record": "7-4",
+    "record": "8-4",
     "linescore": [
      0,
      3,
@@ -11028,7 +11028,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 26,
-    "record": "5-6",
+    "record": "5-7",
     "linescore": [
      7,
      10,
@@ -11513,7 +11513,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 16,
-    "record": "7-4",
+    "record": "8-4",
     "linescore": [
      0,
      3,
@@ -12269,7 +12269,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 27,
-    "record": "7-4",
+    "record": "8-4",
     "linescore": [
      14,
      10,
@@ -12416,7 +12416,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 26,
-    "record": "5-6",
+    "record": "5-7",
     "linescore": [
      3,
      3,
@@ -13977,7 +13977,7 @@
    "game_id": "2026_13_HOU_PIT",
    "season": 2026,
    "week": 13,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-06T20:20:00-05:00",
    "weekday": "Sunday",
    "venue": "Acrisure Stadium",
@@ -13996,42 +13996,52 @@
    "away": {
     "code": "HOU",
     "name": "Texans",
-    "score": null,
-    "record": "5-6",
-    "linescore": null,
+    "score": 10,
+    "record": "5-7",
+    "linescore": [
+     0,
+     3,
+     7,
+     0
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "C. Stroud",
+      "line": "238 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "W. Marks",
+      "line": "45 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "X. Hutchinson",
+      "line": "4 rec, 83 yds"
      }
     }
    },
    "home": {
     "code": "PIT",
     "name": "Steelers",
-    "score": null,
-    "record": "7-4",
-    "linescore": null,
+    "score": 13,
+    "record": "8-4",
+    "linescore": [
+     0,
+     7,
+     3,
+     3
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "M. Rudolph",
+      "line": "286 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "J. Warren",
+      "line": "63 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "D. Metcalf",
+      "line": "4 rec, 59 yds"
      }
     }
    }
@@ -14050,8 +14060,8 @@
    "spread": {
     "favorite": "Seahawks",
     "favorite_code": "SEA",
-    "line": 7.0,
-    "display": "SEA -7"
+    "line": 6.5,
+    "display": "SEA -6.5"
    },
    "total": 51.5,
    "overtime": false,
@@ -14176,10 +14186,10 @@
    "spread": {
     "favorite": "Ravens",
     "favorite_code": "BAL",
-    "line": 1.5,
-    "display": "BAL -1.5"
+    "line": 2.5,
+    "display": "BAL -2.5"
    },
-   "total": 44.5,
+   "total": 43.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14239,8 +14249,8 @@
    "spread": {
     "favorite": "Panthers",
     "favorite_code": "CAR",
-    "line": 6.5,
-    "display": "CAR -6.5"
+    "line": 5.5,
+    "display": "CAR -5.5"
    },
    "total": 45.5,
    "overtime": false,
@@ -14305,7 +14315,7 @@
     "line": 1.5,
     "display": "KC -1.5"
    },
-   "total": 46.5,
+   "total": 48.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14368,7 +14378,7 @@
     "line": 3.5,
     "display": "CLE -3.5"
    },
-   "total": 37.5,
+   "total": 36.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14428,8 +14438,8 @@
    "spread": {
     "favorite": "Lions",
     "favorite_code": "DET",
-    "line": 9.5,
-    "display": "DET -9.5"
+    "line": 10.0,
+    "display": "DET -10"
    },
    "total": 54.5,
    "overtime": false,
@@ -14491,8 +14501,8 @@
    "spread": {
     "favorite": "Bears",
     "favorite_code": "CHI",
-    "line": 16.5,
-    "display": "CHI -16.5"
+    "line": 17.5,
+    "display": "CHI -17.5"
    },
    "total": 42.5,
    "overtime": false,
@@ -14617,10 +14627,10 @@
    "spread": {
     "favorite": "Eagles",
     "favorite_code": "PHI",
-    "line": 4.5,
-    "display": "PHI -4.5"
+    "line": 3.5,
+    "display": "PHI -3.5"
    },
-   "total": 42.5,
+   "total": 43.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14683,14 +14693,14 @@
     "line": 3.5,
     "display": "HOU -3.5"
    },
-   "total": 43.5,
+   "total": 44.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "HOU",
     "name": "Texans",
     "score": null,
-    "record": "5-6",
+    "record": "5-7",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14746,7 +14756,7 @@
     "line": 3.5,
     "display": "LV -3.5"
    },
-   "total": 42.5,
+   "total": 43.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -14809,7 +14819,7 @@
     "line": 7.0,
     "display": "SEA -7"
    },
-   "total": 41.5,
+   "total": 40.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14869,8 +14879,8 @@
    "spread": {
     "favorite": "49ers",
     "favorite_code": "SF",
-    "line": 3.5,
-    "display": "SF -3.5"
+    "line": 4.5,
+    "display": "SF -4.5"
    },
    "total": 47.5,
    "overtime": false,
@@ -14995,17 +15005,17 @@
    "spread": {
     "favorite": "Jaguars",
     "favorite_code": "JAX",
-    "line": 6.5,
-    "display": "JAX -6.5"
+    "line": 6.0,
+    "display": "JAX -6"
    },
-   "total": 41.5,
+   "total": 40.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "PIT",
     "name": "Steelers",
     "score": null,
-    "record": "7-4",
+    "record": "8-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15374,7 +15384,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": null,
-    "record": "5-6",
+    "record": "5-7",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15490,7 +15500,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": null,
-    "record": "7-4",
+    "record": "8-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15991,7 +16001,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": null,
-    "record": "5-6",
+    "record": "5-7",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16650,7 +16660,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": null,
-    "record": "7-4",
+    "record": "8-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17557,7 +17567,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": null,
-    "record": "7-4",
+    "record": "8-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17789,7 +17799,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": null,
-    "record": "5-6",
+    "record": "5-7",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17905,7 +17915,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": null,
-    "record": "7-4",
+    "record": "8-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18274,7 +18284,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": null,
-    "record": "5-6",
+    "record": "5-7",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18964,18 +18974,18 @@
    "conference": "AFC",
    "division": "AFC South",
    "wins": 5,
-   "losses": 6,
+   "losses": 7,
    "ties": 0,
-   "pct": 0.455,
-   "pf": 285,
-   "pa": 245,
-   "net": 40,
+   "pct": 0.417,
+   "pf": 295,
+   "pa": 258,
+   "net": 37,
    "home": "2-4",
-   "road": "3-2",
+   "road": "3-3",
    "div": "3-1",
-   "conf": "5-4",
-   "streak": "W2",
-   "record": "5-6",
+   "conf": "5-5",
+   "streak": "L1",
+   "record": "5-7",
    "rank_div": 2
   },
   {
@@ -19083,19 +19093,19 @@
    "name": "Steelers",
    "conference": "AFC",
    "division": "AFC North",
-   "wins": 7,
+   "wins": 8,
    "losses": 4,
    "ties": 0,
-   "pct": 0.636,
-   "pf": 241,
-   "pa": 206,
-   "net": 35,
-   "home": "5-0",
+   "pct": 0.667,
+   "pf": 254,
+   "pa": 216,
+   "net": 38,
+   "home": "6-0",
    "road": "2-4",
    "div": "2-2",
-   "conf": "4-3",
-   "streak": "W1",
-   "record": "7-4",
+   "conf": "5-3",
+   "streak": "W2",
+   "record": "8-4",
    "rank_div": 2
   },
   {
