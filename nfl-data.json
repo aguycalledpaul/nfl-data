@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-06T19:43:49Z",
+  "updated": "2026-12-07T01:39:49Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 13
@@ -30,7 +30,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 10,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      7,
@@ -103,7 +103,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 27,
-    "record": "10-1",
+    "record": "11-1",
     "linescore": [
      3,
      7,
@@ -176,7 +176,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 59,
-    "record": "9-2",
+    "record": "10-2",
     "linescore": [
      14,
      17,
@@ -202,7 +202,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 37,
-    "record": "6-5",
+    "record": "6-6",
     "linescore": [
      7,
      17,
@@ -249,7 +249,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 27,
-    "record": "3-8",
+    "record": "4-8",
     "linescore": [
      3,
      7,
@@ -275,7 +275,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 33,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      14,
      10,
@@ -322,7 +322,7 @@
     "code": "NO",
     "name": "Saints",
     "score": 30,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      0,
      0,
@@ -349,7 +349,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 31,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      7,
      0,
@@ -397,7 +397,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 36,
-    "record": "10-1",
+    "record": "10-2",
     "linescore": [
      3,
      21,
@@ -543,7 +543,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 10,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      0,
@@ -569,7 +569,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 34,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      14,
      10,
@@ -616,7 +616,7 @@
     "code": "ATL",
     "name": "Falcons",
     "score": 13,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      7,
      0,
@@ -715,7 +715,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 10,
-    "record": "1-10",
+    "record": "2-10",
     "linescore": [
      3,
      0,
@@ -762,7 +762,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 26,
-    "record": "3-9",
+    "record": "4-9",
     "linescore": [
      7,
      6,
@@ -788,7 +788,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 14,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      7,
      0,
@@ -835,7 +835,7 @@
     "code": "MIA",
     "name": "Dolphins",
     "score": 13,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      0,
      6,
@@ -908,7 +908,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 22,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      9,
      10,
@@ -934,7 +934,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 39,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      3,
      7,
@@ -981,7 +981,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 22,
-    "record": "5-5-1",
+    "record": "5-6-1",
     "linescore": [
      3,
      6,
@@ -1007,7 +1007,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 24,
-    "record": "4-7",
+    "record": "4-8",
     "linescore": [
      0,
      14,
@@ -1080,7 +1080,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 28,
-    "record": "7-3-1",
+    "record": "7-4-1",
     "linescore": [
      7,
      7,
@@ -1127,7 +1127,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 10,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      7,
      0,
@@ -1200,7 +1200,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 31,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      0,
      10,
@@ -1226,7 +1226,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 41,
-    "record": "10-1",
+    "record": "10-2",
     "linescore": [
      14,
      13,
@@ -1273,7 +1273,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 34,
-    "record": "6-5",
+    "record": "6-6",
     "linescore": [
      10,
      10,
@@ -1299,7 +1299,7 @@
     "code": "ATL",
     "name": "Falcons",
     "score": 3,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      0,
      3,
@@ -1346,7 +1346,7 @@
     "code": "NO",
     "name": "Saints",
     "score": 24,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      0,
      6,
@@ -1419,7 +1419,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 9,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      3,
      3,
@@ -1445,7 +1445,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 3,
-    "record": "9-2",
+    "record": "10-2",
     "linescore": [
      3,
      0,
@@ -1492,7 +1492,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 20,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      0,
      7,
@@ -1591,7 +1591,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 20,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      7,
      3,
@@ -1638,7 +1638,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 20,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      7,
@@ -1713,7 +1713,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 23,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      3,
      3,
@@ -1739,7 +1739,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 19,
-    "record": "3-8",
+    "record": "4-8",
     "linescore": [
      6,
      3,
@@ -1786,7 +1786,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 24,
-    "record": "4-7",
+    "record": "4-8",
     "linescore": [
      0,
      14,
@@ -1812,7 +1812,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 20,
-    "record": "1-10",
+    "record": "2-10",
     "linescore": [
      7,
      3,
@@ -1859,7 +1859,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 13,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      0,
      10,
@@ -1885,7 +1885,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 20,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      0,
      3,
@@ -1958,7 +1958,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 14,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      0,
      7,
@@ -2031,7 +2031,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 7,
-    "record": "3-9",
+    "record": "4-9",
     "linescore": [
      0,
      7,
@@ -2078,7 +2078,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 20,
-    "record": "5-5-1",
+    "record": "5-6-1",
     "linescore": [
      0,
      10,
@@ -2151,7 +2151,7 @@
     "code": "MIA",
     "name": "Dolphins",
     "score": 13,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      0,
      6,
@@ -2177,7 +2177,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 35,
-    "record": "10-1",
+    "record": "11-1",
     "linescore": [
      7,
      7,
@@ -2299,7 +2299,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 6,
-    "record": "7-3-1",
+    "record": "7-4-1",
     "linescore": [
      0,
      3,
@@ -2372,7 +2372,7 @@
     "code": "ATL",
     "name": "Falcons",
     "score": 35,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      7,
      10,
@@ -2398,7 +2398,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 14,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      7,
      0,
@@ -2445,7 +2445,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 16,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      10,
      0,
@@ -2471,7 +2471,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 24,
-    "record": "10-1",
+    "record": "10-2",
     "linescore": [
      0,
      10,
@@ -2518,7 +2518,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 18,
-    "record": "6-5",
+    "record": "6-6",
     "linescore": [
      0,
      3,
@@ -2544,7 +2544,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 21,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      10,
@@ -2617,7 +2617,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 31,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      0,
      10,
@@ -2737,7 +2737,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 6,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      3,
@@ -2763,7 +2763,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 35,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      0,
      14,
@@ -2836,7 +2836,7 @@
     "code": "MIA",
     "name": "Dolphins",
     "score": 10,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      7,
      0,
@@ -2883,7 +2883,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 7,
-    "record": "1-10",
+    "record": "2-10",
     "linescore": [
      0,
      0,
@@ -2909,7 +2909,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 12,
-    "record": "7-3-1",
+    "record": "7-4-1",
     "linescore": [
      3,
      6,
@@ -2956,7 +2956,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 27,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      7,
      10,
@@ -3055,7 +3055,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 33,
-    "record": "5-5-1",
+    "record": "5-6-1",
     "linescore": [
      7,
      10,
@@ -3102,7 +3102,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 30,
-    "record": "3-9",
+    "record": "4-9",
     "linescore": [
      0,
      6,
@@ -3128,7 +3128,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 36,
-    "record": "10-1",
+    "record": "11-1",
     "linescore": [
      7,
      10,
@@ -3175,7 +3175,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 23,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      10,
      7,
@@ -3201,7 +3201,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 16,
-    "record": "3-8",
+    "record": "4-8",
     "linescore": [
      7,
      3,
@@ -3347,7 +3347,7 @@
     "code": "NO",
     "name": "Saints",
     "score": 27,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      6,
      7,
@@ -3420,7 +3420,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 30,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      0,
      0,
@@ -3467,7 +3467,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 7,
-    "record": "4-7",
+    "record": "4-8",
     "linescore": [
      0,
      7,
@@ -3493,7 +3493,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 27,
-    "record": "9-2",
+    "record": "10-2",
     "linescore": [
      7,
      3,
@@ -3566,7 +3566,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 27,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      21,
@@ -3639,7 +3639,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 13,
-    "record": "5-5-1",
+    "record": "5-6-1",
     "linescore": [
      6,
      0,
@@ -3686,7 +3686,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 18,
-    "record": "1-10",
+    "record": "2-10",
     "linescore": [
      7,
      0,
@@ -3759,7 +3759,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 29,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      7,
      7,
@@ -3785,7 +3785,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 26,
-    "record": "10-1",
+    "record": "10-2",
     "linescore": [
      0,
      17,
@@ -3858,7 +3858,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 23,
-    "record": "9-2",
+    "record": "10-2",
     "linescore": [
      7,
      6,
@@ -3905,7 +3905,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 22,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      3,
      10,
@@ -3931,7 +3931,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 17,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      0,
      3,
@@ -4051,7 +4051,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 24,
-    "record": "3-9",
+    "record": "4-9",
     "linescore": [
      14,
      3,
@@ -4077,7 +4077,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 36,
-    "record": "7-3-1",
+    "record": "7-4-1",
     "linescore": [
      3,
      16,
@@ -4150,7 +4150,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 20,
-    "record": "4-7",
+    "record": "4-8",
     "linescore": [
      3,
      17,
@@ -4197,7 +4197,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 17,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      10,
@@ -4223,7 +4223,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 14,
-    "record": "3-8",
+    "record": "4-8",
     "linescore": [
      0,
      7,
@@ -4270,7 +4270,7 @@
     "code": "MIA",
     "name": "Dolphins",
     "score": 10,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      0,
      0,
@@ -4296,7 +4296,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 15,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      3,
      6,
@@ -4416,7 +4416,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 23,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      3,
      3,
@@ -4489,7 +4489,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 14,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      3,
      0,
@@ -4515,7 +4515,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 24,
-    "record": "10-1",
+    "record": "11-1",
     "linescore": [
      0,
      3,
@@ -4562,7 +4562,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 26,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      3,
      13,
@@ -4588,7 +4588,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 32,
-    "record": "6-5",
+    "record": "6-6",
     "linescore": [
      7,
      9,
@@ -4635,7 +4635,7 @@
     "code": "ATL",
     "name": "Falcons",
     "score": 45,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      14,
      10,
@@ -4661,7 +4661,7 @@
     "code": "NO",
     "name": "Saints",
     "score": 24,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      0,
      7,
@@ -4708,7 +4708,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 24,
-    "record": "3-8",
+    "record": "4-8",
     "linescore": [
      0,
      7,
@@ -4781,7 +4781,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 17,
-    "record": "4-7",
+    "record": "4-8",
     "linescore": [
      0,
      14,
@@ -4807,7 +4807,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 19,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      7,
      0,
@@ -4854,7 +4854,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 7,
-    "record": "9-2",
+    "record": "10-2",
     "linescore": [
      0,
      7,
@@ -4880,7 +4880,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 31,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      7,
      7,
@@ -4927,7 +4927,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 31,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      7,
      14,
@@ -4953,7 +4953,7 @@
     "code": "MIA",
     "name": "Dolphins",
     "score": 24,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      7,
      0,
@@ -5026,7 +5026,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 45,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      14,
      7,
@@ -5073,7 +5073,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 23,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      3,
      3,
@@ -5099,7 +5099,7 @@
     "code": "NO",
     "name": "Saints",
     "score": 13,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      0,
      7,
@@ -5146,7 +5146,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 12,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      3,
      3,
@@ -5318,7 +5318,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 3,
-    "record": "1-10",
+    "record": "2-10",
     "linescore": [
      3,
      0,
@@ -5365,7 +5365,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 27,
-    "record": "7-3-1",
+    "record": "7-4-1",
     "linescore": [
      3,
      0,
@@ -5391,7 +5391,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 27,
-    "record": "5-5-1",
+    "record": "5-6-1",
     "linescore": [
      6,
      6,
@@ -5438,7 +5438,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 23,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      7,
      3,
@@ -5464,7 +5464,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 17,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      0,
      3,
@@ -5511,7 +5511,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 45,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      0,
      24,
@@ -5537,7 +5537,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 21,
-    "record": "3-9",
+    "record": "4-9",
     "linescore": [
      7,
      0,
@@ -5584,7 +5584,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 32,
-    "record": "10-1",
+    "record": "11-1",
     "linescore": [
      7,
      14,
@@ -5684,7 +5684,7 @@
     "code": "ATL",
     "name": "Falcons",
     "score": 23,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      7,
      7,
@@ -5732,7 +5732,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 37,
-    "record": "10-1",
+    "record": "10-2",
     "linescore": [
      6,
      7,
@@ -5834,7 +5834,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 17,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      0,
      14,
@@ -5908,7 +5908,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 31,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      0,
      14,
@@ -5955,7 +5955,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 31,
-    "record": "9-2",
+    "record": "10-2",
     "linescore": [
      14,
      7,
@@ -5981,7 +5981,7 @@
     "code": "ATL",
     "name": "Falcons",
     "score": 23,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      0,
      7,
@@ -6054,7 +6054,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 13,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      0,
@@ -6101,7 +6101,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 26,
-    "record": "1-10",
+    "record": "2-10",
     "linescore": [
      0,
      0,
@@ -6200,7 +6200,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 26,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      7,
      10,
@@ -6247,7 +6247,7 @@
     "code": "NO",
     "name": "Saints",
     "score": 34,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      0,
      10,
@@ -6273,7 +6273,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 27,
-    "record": "7-3-1",
+    "record": "7-4-1",
     "linescore": [
      7,
      3,
@@ -6320,7 +6320,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 25,
-    "record": "6-5",
+    "record": "6-6",
     "linescore": [
      3,
      7,
@@ -6346,7 +6346,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 14,
-    "record": "4-7",
+    "record": "4-8",
     "linescore": [
      0,
      7,
@@ -6420,7 +6420,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 19,
-    "record": "3-8",
+    "record": "4-8",
     "linescore": [
      3,
      10,
@@ -6468,7 +6468,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 18,
-    "record": "3-9",
+    "record": "4-9",
     "linescore": [
      3,
      6,
@@ -6541,7 +6541,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 6,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      3,
      0,
@@ -6614,7 +6614,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 33,
-    "record": "10-1",
+    "record": "10-2",
     "linescore": [
      3,
      10,
@@ -6713,7 +6713,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 23,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      7,
      10,
@@ -6760,7 +6760,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 17,
-    "record": "5-5-1",
+    "record": "5-6-1",
     "linescore": [
      3,
      0,
@@ -6786,7 +6786,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 23,
-    "record": "10-1",
+    "record": "11-1",
     "linescore": [
      13,
      7,
@@ -6833,7 +6833,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 24,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      14,
@@ -6859,7 +6859,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 30,
-    "record": "9-2",
+    "record": "10-2",
     "linescore": [
      10,
      10,
@@ -6932,7 +6932,7 @@
     "code": "NO",
     "name": "Saints",
     "score": 10,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      0,
      10,
@@ -6979,7 +6979,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 20,
-    "record": "10-1",
+    "record": "11-1",
     "linescore": [
      7,
      7,
@@ -7005,7 +7005,7 @@
     "code": "ATL",
     "name": "Falcons",
     "score": 29,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      3,
      9,
@@ -7052,7 +7052,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 35,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      0,
      0,
@@ -7125,7 +7125,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 43,
-    "record": "3-8",
+    "record": "4-8",
     "linescore": [
      7,
      26,
@@ -7151,7 +7151,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 13,
-    "record": "6-5",
+    "record": "6-6",
     "linescore": [
      0,
      6,
@@ -7198,7 +7198,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 27,
-    "record": "7-3-1",
+    "record": "7-4-1",
     "linescore": [
      7,
      7,
@@ -7299,7 +7299,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 16,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      0,
      6,
@@ -7346,7 +7346,7 @@
     "code": "MIA",
     "name": "Dolphins",
     "score": 28,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      14,
      7,
@@ -7419,7 +7419,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 27,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      7,
      10,
@@ -7445,7 +7445,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 24,
-    "record": "1-10",
+    "record": "2-10",
     "linescore": [
      14,
      0,
@@ -7492,7 +7492,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 30,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      6,
      7,
@@ -7518,7 +7518,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 16,
-    "record": "3-9",
+    "record": "4-9",
     "linescore": [
      0,
      6,
@@ -7565,7 +7565,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 17,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      7,
      0,
@@ -7591,7 +7591,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 20,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      7,
      3,
@@ -7810,7 +7810,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 21,
-    "record": "4-7",
+    "record": "4-8",
     "linescore": [
      7,
      7,
@@ -7857,7 +7857,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 19,
-    "record": "6-5",
+    "record": "6-6",
     "linescore": [
      3,
      7,
@@ -7883,7 +7883,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 27,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      6,
      14,
@@ -7956,7 +7956,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 36,
-    "record": "10-1",
+    "record": "10-2",
     "linescore": [
      10,
      6,
@@ -8003,7 +8003,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 36,
-    "record": "1-10",
+    "record": "2-10",
     "linescore": [
      13,
      0,
@@ -8030,7 +8030,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 43,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      0,
      14,
@@ -8078,7 +8078,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 33,
-    "record": "3-9",
+    "record": "4-9",
     "linescore": [
      0,
      3,
@@ -8153,7 +8153,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 15,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      0,
      7,
@@ -8179,7 +8179,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 19,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      3,
      3,
@@ -8252,7 +8252,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 42,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      7,
      21,
@@ -8372,7 +8372,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 6,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      6,
@@ -8445,7 +8445,7 @@
     "code": "ATL",
     "name": "Falcons",
     "score": 0,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      0,
      0,
@@ -8471,7 +8471,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 16,
-    "record": "3-8",
+    "record": "4-8",
     "linescore": [
      6,
      3,
@@ -8518,7 +8518,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 9,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      3,
      6,
@@ -8617,7 +8617,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 28,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      3,
      10,
@@ -8664,7 +8664,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 24,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      3,
      0,
@@ -8690,7 +8690,7 @@
     "code": "MIA",
     "name": "Dolphins",
     "score": 19,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      3,
      10,
@@ -8737,7 +8737,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 10,
-    "record": "4-7",
+    "record": "4-8",
     "linescore": [
      10,
      0,
@@ -8763,7 +8763,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 27,
-    "record": "5-5-1",
+    "record": "5-6-1",
     "linescore": [
      3,
      10,
@@ -8810,7 +8810,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 34,
-    "record": "9-2",
+    "record": "10-2",
     "linescore": [
      7,
      6,
@@ -8883,7 +8883,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 33,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      10,
      7,
@@ -8956,7 +8956,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 34,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      7,
      17,
@@ -8982,7 +8982,7 @@
     "code": "ATL",
     "name": "Falcons",
     "score": 17,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      10,
      0,
@@ -9029,7 +9029,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 26,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      10,
      3,
@@ -9055,7 +9055,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 21,
-    "record": "6-5",
+    "record": "6-6",
     "linescore": [
      0,
      7,
@@ -9248,7 +9248,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 19,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      3,
      3,
@@ -9274,7 +9274,7 @@
     "code": "MIA",
     "name": "Dolphins",
     "score": 9,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      3,
      0,
@@ -9321,7 +9321,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 22,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      3,
@@ -9348,7 +9348,7 @@
     "code": "NO",
     "name": "Saints",
     "score": 23,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      3,
      0,
@@ -9396,7 +9396,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 19,
-    "record": "7-3-1",
+    "record": "7-4-1",
     "linescore": [
      6,
      0,
@@ -9422,7 +9422,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 11,
-    "record": "4-7",
+    "record": "4-8",
     "linescore": [
      8,
      0,
@@ -9495,7 +9495,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 13,
-    "record": "5-5-1",
+    "record": "5-6-1",
     "linescore": [
      3,
      7,
@@ -9568,7 +9568,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 22,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      3,
      6,
@@ -9615,7 +9615,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 45,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      14,
      10,
@@ -9641,7 +9641,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 27,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      14,
@@ -9688,7 +9688,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 3,
-    "record": "3-9",
+    "record": "4-9",
     "linescore": [
      3,
      0,
@@ -9787,7 +9787,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 38,
-    "record": "10-1",
+    "record": "11-1",
     "linescore": [
      14,
      7,
@@ -9834,7 +9834,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 24,
-    "record": "3-8",
+    "record": "4-8",
     "linescore": [
      0,
      6,
@@ -9860,7 +9860,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 27,
-    "record": "9-2",
+    "record": "10-2",
     "linescore": [
      14,
      3,
@@ -9907,7 +9907,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 23,
-    "record": "10-1",
+    "record": "10-2",
     "linescore": [
      3,
      7,
@@ -9933,7 +9933,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 6,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      0,
      6,
@@ -9980,7 +9980,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 24,
-    "record": "5-5-1",
+    "record": "5-6-1",
     "linescore": [
      0,
      10,
@@ -10006,7 +10006,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 21,
-    "record": "7-3-1",
+    "record": "7-4-1",
     "linescore": [
      0,
      7,
@@ -10053,7 +10053,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 10,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      3,
      0,
@@ -10079,7 +10079,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 35,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      7,
      14,
@@ -10152,7 +10152,7 @@
     "code": "ATL",
     "name": "Falcons",
     "score": 13,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      0,
      3,
@@ -10225,7 +10225,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 27,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      10,
@@ -10272,7 +10272,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 30,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      10,
      7,
@@ -10298,7 +10298,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 10,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      0,
@@ -10345,7 +10345,7 @@
     "code": "MIA",
     "name": "Dolphins",
     "score": 22,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      0,
      7,
@@ -10418,7 +10418,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 20,
-    "record": "6-5",
+    "record": "6-6",
     "linescore": [
      0,
      7,
@@ -10444,7 +10444,7 @@
     "code": "NO",
     "name": "Saints",
     "score": 17,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      0,
      0,
@@ -10491,7 +10491,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 31,
-    "record": "10-1",
+    "record": "10-2",
     "linescore": [
      7,
      3,
@@ -10564,7 +10564,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 40,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      7,
      9,
@@ -10590,7 +10590,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 23,
-    "record": "1-10",
+    "record": "2-10",
     "linescore": [
      3,
      7,
@@ -10663,7 +10663,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 6,
-    "record": "3-9",
+    "record": "4-9",
     "linescore": [
      6,
      0,
@@ -10783,7 +10783,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 46,
-    "record": "10-1",
+    "record": "11-1",
     "linescore": [
      7,
      10,
@@ -10882,7 +10882,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 38,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      3,
      21,
@@ -10929,7 +10929,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 23,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      10,
      7,
@@ -11075,7 +11075,7 @@
     "code": "MIA",
     "name": "Dolphins",
     "score": 9,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      0,
      6,
@@ -11101,7 +11101,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 26,
-    "record": "10-1",
+    "record": "10-2",
     "linescore": [
      6,
      14,
@@ -11174,7 +11174,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 35,
-    "record": "6-5",
+    "record": "6-6",
     "linescore": [
      7,
      15,
@@ -11221,7 +11221,7 @@
     "code": "NO",
     "name": "Saints",
     "score": 13,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      0,
      10,
@@ -11247,7 +11247,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 21,
-    "record": "9-2",
+    "record": "10-2",
     "linescore": [
      3,
      13,
@@ -11294,7 +11294,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 30,
-    "record": "1-10",
+    "record": "2-10",
     "linescore": [
      3,
      6,
@@ -11367,7 +11367,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 21,
-    "record": "3-8",
+    "record": "4-8",
     "linescore": [
      0,
      7,
@@ -11393,7 +11393,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 31,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      0,
      10,
@@ -11440,7 +11440,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 7,
-    "record": "3-9",
+    "record": "4-9",
     "linescore": [
      0,
      7,
@@ -11539,7 +11539,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 19,
-    "record": "4-7",
+    "record": "4-8",
     "linescore": [
      13,
      0,
@@ -11612,7 +11612,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 24,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      3,
      7,
@@ -11685,7 +11685,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 38,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      3,
      14,
@@ -11732,7 +11732,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 18,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      3,
      3,
@@ -11758,7 +11758,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 23,
-    "record": "7-3-1",
+    "record": "7-4-1",
     "linescore": [
      10,
      10,
@@ -11805,7 +11805,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 10,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      7,
      3,
@@ -11831,7 +11831,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 35,
-    "record": "10-1",
+    "record": "11-1",
     "linescore": [
      7,
      21,
@@ -11878,7 +11878,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 20,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      0,
      10,
@@ -11904,7 +11904,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 22,
-    "record": "5-5-1",
+    "record": "5-6-1",
     "linescore": [
      0,
      7,
@@ -11951,7 +11951,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 13,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      3,
      10,
@@ -12024,7 +12024,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 39,
-    "record": "9-2",
+    "record": "10-2",
     "linescore": [
      0,
      10,
@@ -12050,7 +12050,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 35,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      3,
      16,
@@ -12097,7 +12097,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 39,
-    "record": "4-7",
+    "record": "4-8",
     "linescore": [
      0,
      10,
@@ -12196,7 +12196,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 13,
-    "record": "10-1",
+    "record": "10-2",
     "linescore": [
      0,
      7,
@@ -12243,7 +12243,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 5,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      0,
      5,
@@ -12316,7 +12316,7 @@
     "code": "NO",
     "name": "Saints",
     "score": 9,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      0,
      0,
@@ -12342,7 +12342,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 19,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      6,
      3,
@@ -12464,7 +12464,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 34,
-    "record": "7-3-1",
+    "record": "7-4-1",
     "linescore": [
      6,
      14,
@@ -12537,7 +12537,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 20,
-    "record": "1-10",
+    "record": "2-10",
     "linescore": [
      7,
      3,
@@ -12563,7 +12563,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 37,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": [
      7,
      21,
@@ -12636,7 +12636,7 @@
     "code": "MIA",
     "name": "Dolphins",
     "score": 12,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      0,
      3,
@@ -12683,7 +12683,7 @@
     "code": "ATL",
     "name": "Falcons",
     "score": 14,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": [
      0,
      7,
@@ -12709,7 +12709,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 28,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": [
      14,
      0,
@@ -12756,7 +12756,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 35,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      21,
@@ -12782,7 +12782,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 10,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": [
      7,
      0,
@@ -12829,7 +12829,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 27,
-    "record": "5-5-1",
+    "record": "5-6-1",
     "linescore": [
      0,
      7,
@@ -12855,7 +12855,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": 17,
-    "record": "3-9",
+    "record": "4-9",
     "linescore": [
      0,
      7,
@@ -12928,7 +12928,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 20,
-    "record": "10-1",
+    "record": "11-1",
     "linescore": [
      3,
      0,
@@ -13001,7 +13001,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": 13,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      10,
@@ -13048,7 +13048,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": 38,
-    "record": "6-5",
+    "record": "6-6",
     "linescore": [
      3,
      14,
@@ -13074,7 +13074,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": 20,
-    "record": "3-8",
+    "record": "4-8",
     "linescore": [
      0,
      7,
@@ -13174,11 +13174,11 @@
    "game_id": "2026_13_DET_ATL",
    "season": 2026,
    "week": 13,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-06T13:00:00-05:00",
    "weekday": "Sunday",
    "venue": "Mercedes-Benz Stadium",
-   "roof": null,
+   "roof": "closed",
    "network": "",
    "recap_url": "",
    "spread": {
@@ -13193,42 +13193,52 @@
    "away": {
     "code": "DET",
     "name": "Lions",
-    "score": null,
-    "record": "8-3",
-    "linescore": null,
+    "score": 20,
+    "record": "9-3",
+    "linescore": [
+     7,
+     0,
+     7,
+     6
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Goff",
+      "line": "258 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "S. Vaki",
+      "line": "50 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Gibbs",
+      "line": "5 rec, 91 yds"
      }
     }
    },
    "home": {
     "code": "ATL",
     "name": "Falcons",
-    "score": null,
-    "record": "3-8",
-    "linescore": null,
+    "score": 12,
+    "record": "3-9",
+    "linescore": [
+     2,
+     0,
+     0,
+     10
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "A. Dalton",
+      "line": "253 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "B. Robinson",
+      "line": "18 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "D. London",
+      "line": "8 rec, 88 yds"
      }
     }
    }
@@ -13237,7 +13247,7 @@
    "game_id": "2026_13_JAX_CHI",
    "season": 2026,
    "week": 13,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-06T13:00:00-05:00",
    "weekday": "Sunday",
    "venue": "Soldier Field",
@@ -13256,42 +13266,52 @@
    "away": {
     "code": "JAX",
     "name": "Jaguars",
-    "score": null,
-    "record": "8-3",
-    "linescore": null,
+    "score": 9,
+    "record": "8-4",
+    "linescore": [
+     6,
+     3,
+     0,
+     0
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "T. Lawrence",
+      "line": "149 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "A. Abdullah",
+      "line": "51 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Meyers",
+      "line": "9 rec, 83 yds"
      }
     }
    },
    "home": {
     "code": "CHI",
     "name": "Bears",
-    "score": null,
-    "record": "9-2",
-    "linescore": null,
+    "score": 27,
+    "record": "10-2",
+    "linescore": [
+     0,
+     10,
+     7,
+     10
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "C. Williams",
+      "line": "234 yds, 3 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "K. Monangai",
+      "line": "55 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "R. Odunze",
+      "line": "5 rec, 129 yds"
      }
     }
    }
@@ -13300,7 +13320,7 @@
    "game_id": "2026_13_CIN_CLE",
    "season": 2026,
    "week": 13,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-06T13:00:00-05:00",
    "weekday": "Sunday",
    "venue": "Huntington Bank Field",
@@ -13319,42 +13339,52 @@
    "away": {
     "code": "CIN",
     "name": "Bengals",
-    "score": null,
-    "record": "8-3",
-    "linescore": null,
+    "score": 10,
+    "record": "8-4",
+    "linescore": [
+     7,
+     3,
+     0,
+     0
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Burrow",
+      "line": "306 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "C. Brown",
+      "line": "26 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Chase",
+      "line": "12 rec, 172 yds"
      }
     }
    },
    "home": {
     "code": "CLE",
     "name": "Browns",
-    "score": null,
-    "record": "6-5",
-    "linescore": null,
+    "score": 27,
+    "record": "7-5",
+    "linescore": [
+     14,
+     0,
+     10,
+     3
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "S. Sanders",
+      "line": "209 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "S. Sanders",
+      "line": "75 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "K. Concepcion",
+      "line": "3 rec, 84 yds"
      }
     }
    }
@@ -13363,7 +13393,7 @@
    "game_id": "2026_13_GB_NO",
    "season": 2026,
    "week": 13,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-06T13:00:00-05:00",
    "weekday": "Sunday",
    "venue": "Caesars Superdome",
@@ -13382,42 +13412,52 @@
    "away": {
     "code": "GB",
     "name": "Packers",
-    "score": null,
-    "record": "6-5",
-    "linescore": null,
+    "score": 33,
+    "record": "7-5",
+    "linescore": [
+     7,
+     3,
+     17,
+     6
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Love",
+      "line": "344 yds, 3 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "J. Jacobs",
+      "line": "69 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "M. Golden",
+      "line": "6 rec, 136 yds"
      }
     }
    },
    "home": {
     "code": "NO",
     "name": "Saints",
-    "score": null,
-    "record": "3-8",
-    "linescore": null,
+    "score": 20,
+    "record": "3-9",
+    "linescore": [
+     7,
+     3,
+     3,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "S. Rattler",
+      "line": "114 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "T. Etienne",
+      "line": "118 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Tyson",
+      "line": "2 rec, 38 yds"
      }
     }
    }
@@ -13426,7 +13466,7 @@
    "game_id": "2026_13_SF_NYG",
    "season": 2026,
    "week": 13,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-06T13:00:00-05:00",
    "weekday": "Sunday",
    "venue": "MetLife Stadium",
@@ -13445,42 +13485,52 @@
    "away": {
     "code": "SF",
     "name": "49ers",
-    "score": null,
-    "record": "10-1",
-    "linescore": null,
+    "score": 33,
+    "record": "11-1",
+    "linescore": [
+     6,
+     14,
+     3,
+     10
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "B. Purdy",
+      "line": "308 yds, 4 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "C. McCaffrey",
+      "line": "95 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "K. Allen",
+      "line": "7 rec, 99 yds"
      }
     }
    },
    "home": {
     "code": "NYG",
     "name": "Giants",
-    "score": null,
-    "record": "7-3-1",
-    "linescore": null,
+    "score": 23,
+    "record": "7-4-1",
+    "linescore": [
+     10,
+     6,
+     0,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. McCarthy",
+      "line": "238 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "D. Singletary",
+      "line": "21 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "D. Mooney",
+      "line": "3 rec, 106 yds"
      }
     }
    }
@@ -13489,7 +13539,7 @@
    "game_id": "2026_13_LAC_TB",
    "season": 2026,
    "week": 13,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-06T13:00:00-05:00",
    "weekday": "Sunday",
    "venue": "Raymond James Stadium",
@@ -13508,42 +13558,52 @@
    "away": {
     "code": "LAC",
     "name": "Chargers",
-    "score": null,
-    "record": "1-10",
-    "linescore": null,
+    "score": 12,
+    "record": "1-11",
+    "linescore": [
+     3,
+     0,
+     3,
+     6
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Herbert",
+      "line": "189 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "O. Hampton",
+      "line": "49 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "L. McConkey",
+      "line": "6 rec, 112 yds"
      }
     }
    },
    "home": {
     "code": "TB",
     "name": "Buccaneers",
-    "score": null,
-    "record": "3-8",
-    "linescore": null,
+    "score": 20,
+    "record": "4-8",
+    "linescore": [
+     3,
+     10,
+     0,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "B. Mayfield",
+      "line": "234 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "B. Irving",
+      "line": "85 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "C. Otton",
+      "line": "4 rec, 58 yds"
      }
     }
    }
@@ -13552,7 +13612,7 @@
    "game_id": "2026_13_WAS_TEN",
    "season": 2026,
    "week": 13,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-06T13:00:00-05:00",
    "weekday": "Sunday",
    "venue": "Nissan Stadium",
@@ -13571,42 +13631,52 @@
    "away": {
     "code": "WAS",
     "name": "Commanders",
-    "score": null,
-    "record": "5-5-1",
-    "linescore": null,
+    "score": 20,
+    "record": "5-6-1",
+    "linescore": [
+     0,
+     3,
+     7,
+     10
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "M. Mariota",
+      "line": "240 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "M. Mariota",
+      "line": "59 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "T. Burks",
+      "line": "2 rec, 76 yds"
      }
     }
    },
    "home": {
     "code": "TEN",
     "name": "Titans",
-    "score": null,
-    "record": "1-10",
-    "linescore": null,
+    "score": 27,
+    "record": "2-10",
+    "linescore": [
+     10,
+     3,
+     7,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "C. Ward",
+      "line": "285 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "T. Pollard",
+      "line": "105 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "C. Tate",
+      "line": "6 rec, 187 yds"
      }
     }
    }
@@ -13615,11 +13685,11 @@
    "game_id": "2026_13_PHI_ARI",
    "season": 2026,
    "week": 13,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-06T16:05:00-05:00",
    "weekday": "Sunday",
    "venue": "State Farm Stadium",
-   "roof": null,
+   "roof": "open",
    "network": "",
    "recap_url": "",
    "spread": {
@@ -13634,42 +13704,52 @@
    "away": {
     "code": "PHI",
     "name": "Eagles",
-    "score": null,
-    "record": "4-7",
-    "linescore": null,
+    "score": 38,
+    "record": "4-8",
+    "linescore": [
+     7,
+     21,
+     7,
+     3
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. III",
+      "line": "155 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "S. Barkley",
+      "line": "100 yds, 2 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "D. Smith",
+      "line": "4 rec, 60 yds"
      }
     }
    },
    "home": {
     "code": "ARI",
     "name": "Cardinals",
-    "score": null,
-    "record": "3-9",
-    "linescore": null,
+    "score": 39,
+    "record": "4-9",
+    "linescore": [
+     14,
+     3,
+     10,
+     12
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "K. Slovis",
+      "line": "309 yds, 3 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "T. Allgeier",
+      "line": "141 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "R. Virgil",
+      "line": "2 rec, 114 yds"
      }
     }
    }
@@ -13678,7 +13758,7 @@
    "game_id": "2026_13_MIA_DEN",
    "season": 2026,
    "week": 13,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-06T16:05:00-05:00",
    "weekday": "Sunday",
    "venue": "Empower Field at Mile High",
@@ -13691,48 +13771,58 @@
     "line": 16.5,
     "display": "DEN -16.5"
    },
-   "total": 36.5,
+   "total": 37.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "MIA",
     "name": "Dolphins",
-    "score": null,
-    "record": "1-10",
-    "linescore": null,
+    "score": 10,
+    "record": "1-11",
+    "linescore": [
+     3,
+     0,
+     0,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "K. McCord",
+      "line": "162 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "O. II",
+      "line": "32 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "C. Douglas",
+      "line": "4 rec, 70 yds"
      }
     }
    },
    "home": {
     "code": "DEN",
     "name": "Broncos",
-    "score": null,
-    "record": "8-3",
-    "linescore": null,
+    "score": 41,
+    "record": "9-3",
+    "linescore": [
+     6,
+     14,
+     14,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "B. Nix",
+      "line": "258 yds, 3 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "J. Coleman",
+      "line": "90 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "P. Bryant",
+      "line": "8 rec, 115 yds"
      }
     }
    }
@@ -13741,7 +13831,7 @@
    "game_id": "2026_13_CAR_MIN",
    "season": 2026,
    "week": 13,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-06T16:25:00-05:00",
    "weekday": "Sunday",
    "venue": "U.S. Bank Stadium",
@@ -13760,42 +13850,52 @@
    "away": {
     "code": "CAR",
     "name": "Panthers",
-    "score": null,
-    "record": "6-5",
-    "linescore": null,
+    "score": 17,
+    "record": "6-6",
+    "linescore": [
+     0,
+     0,
+     3,
+     14
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "B. Young",
+      "line": "255 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "C. Hubbard",
+      "line": "51 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "T. McMillan",
+      "line": "5 rec, 94 yds"
      }
     }
    },
    "home": {
     "code": "MIN",
     "name": "Vikings",
-    "score": null,
-    "record": "8-3",
-    "linescore": null,
+    "score": 30,
+    "record": "9-3",
+    "linescore": [
+     10,
+     10,
+     7,
+     3
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "K. Cousins",
+      "line": "382 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "A. Jones",
+      "line": "56 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Jefferson",
+      "line": "13 rec, 219 yds"
      }
     }
    }
@@ -13804,7 +13904,7 @@
    "game_id": "2026_13_BUF_NE",
    "season": 2026,
    "week": 13,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-06T16:25:00-05:00",
    "weekday": "Sunday",
    "venue": "Gillette Stadium",
@@ -13823,42 +13923,52 @@
    "away": {
     "code": "BUF",
     "name": "Bills",
-    "score": null,
-    "record": "10-1",
-    "linescore": null,
+    "score": 24,
+    "record": "10-2",
+    "linescore": [
+     7,
+     3,
+     7,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Allen",
+      "line": "217 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "J. Allen",
+      "line": "70 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "K. Shakir",
+      "line": "5 rec, 90 yds"
      }
     }
    },
    "home": {
     "code": "NE",
     "name": "Patriots",
-    "score": null,
-    "record": "6-5",
-    "linescore": null,
+    "score": 26,
+    "record": "7-5",
+    "linescore": [
+     7,
+     13,
+     3,
+     3
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "T. DeVito",
+      "line": "265 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "R. Stevenson",
+      "line": "92 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "D. Douglas",
+      "line": "5 rec, 76 yds"
      }
     }
    }
@@ -14000,15 +14110,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Vikings",
+    "favorite_code": "MIN",
+    "line": 5.5,
+    "display": "MIN -5.5"
+   },
+   "total": 39.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "MIN",
     "name": "Vikings",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14029,7 +14144,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14058,15 +14173,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Ravens",
+    "favorite_code": "BAL",
+    "line": 1.5,
+    "display": "BAL -1.5"
+   },
+   "total": 44.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "TB",
     "name": "Buccaneers",
     "score": null,
-    "record": "3-8",
+    "record": "4-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14116,15 +14236,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Panthers",
+    "favorite_code": "CAR",
+    "line": 6.5,
+    "display": "CAR -6.5"
+   },
+   "total": 45.5,
    "overtime": false,
    "div_game": true,
    "away": {
     "code": "NO",
     "name": "Saints",
     "score": null,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14145,7 +14270,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": null,
-    "record": "6-5",
+    "record": "6-6",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14174,8 +14299,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Chiefs",
+    "favorite_code": "KC",
+    "line": 1.5,
+    "display": "KC -1.5"
+   },
+   "total": 46.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14203,7 +14333,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": null,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14232,15 +14362,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Browns",
+    "favorite_code": "CLE",
+    "line": 3.5,
+    "display": "CLE -3.5"
+   },
+   "total": 37.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "ATL",
     "name": "Falcons",
     "score": null,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14261,7 +14396,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14290,15 +14425,20 @@
    "roof": "dome",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Lions",
+    "favorite_code": "DET",
+    "line": 9.5,
+    "display": "DET -9.5"
+   },
+   "total": 54.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "TEN",
     "name": "Titans",
     "score": null,
-    "record": "1-10",
+    "record": "2-10",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14319,7 +14459,7 @@
     "code": "DET",
     "name": "Lions",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14348,15 +14488,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Bears",
+    "favorite_code": "CHI",
+    "line": 16.5,
+    "display": "CHI -16.5"
+   },
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "CHI",
     "name": "Bears",
     "score": null,
-    "record": "9-2",
+    "record": "10-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14377,7 +14522,7 @@
     "code": "MIA",
     "name": "Dolphins",
     "score": null,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14406,15 +14551,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Broncos",
+    "favorite_code": "DEN",
+    "line": 3.5,
+    "display": "DEN -3.5"
+   },
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "DEN",
     "name": "Broncos",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14464,8 +14614,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Eagles",
+    "favorite_code": "PHI",
+    "line": 4.5,
+    "display": "PHI -4.5"
+   },
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14493,7 +14648,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": null,
-    "record": "4-7",
+    "record": "4-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14522,8 +14677,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Texans",
+    "favorite_code": "HOU",
+    "line": 3.5,
+    "display": "HOU -3.5"
+   },
+   "total": 43.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14551,7 +14711,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": null,
-    "record": "5-5-1",
+    "record": "5-6-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14580,15 +14740,20 @@
    "roof": "dome",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Raiders",
+    "favorite_code": "LV",
+    "line": 3.5,
+    "display": "LV -3.5"
+   },
+   "total": 42.5,
    "overtime": false,
    "div_game": true,
    "away": {
     "code": "LAC",
     "name": "Chargers",
     "score": null,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14638,15 +14803,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Seahawks",
+    "favorite_code": "SEA",
+    "line": 7.0,
+    "display": "SEA -7"
+   },
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "NYG",
     "name": "Giants",
     "score": null,
-    "record": "7-3-1",
+    "record": "7-4-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14696,8 +14866,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "49ers",
+    "favorite_code": "SF",
+    "line": 3.5,
+    "display": "SF -3.5"
+   },
+   "total": 47.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -14725,7 +14900,7 @@
     "code": "SF",
     "name": "49ers",
     "score": null,
-    "record": "10-1",
+    "record": "11-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14754,15 +14929,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Bills",
+    "favorite_code": "BUF",
+    "line": 2.5,
+    "display": "BUF -2.5"
+   },
+   "total": 49.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "BUF",
     "name": "Bills",
     "score": null,
-    "record": "10-1",
+    "record": "10-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14783,7 +14963,7 @@
     "code": "GB",
     "name": "Packers",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14812,8 +14992,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Jaguars",
+    "favorite_code": "JAX",
+    "line": 6.5,
+    "display": "JAX -6.5"
+   },
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14841,7 +15026,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": null,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14878,7 +15063,7 @@
     "code": "SF",
     "name": "49ers",
     "score": null,
-    "record": "10-1",
+    "record": "11-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14899,7 +15084,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": null,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14957,7 +15142,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": null,
-    "record": "4-7",
+    "record": "4-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -14994,7 +15179,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": null,
-    "record": "9-2",
+    "record": "10-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15015,7 +15200,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": null,
-    "record": "10-1",
+    "record": "10-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15052,7 +15237,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": null,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15073,7 +15258,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": null,
-    "record": "6-5",
+    "record": "6-6",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15110,7 +15295,7 @@
     "code": "MIA",
     "name": "Dolphins",
     "score": null,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15131,7 +15316,7 @@
     "code": "GB",
     "name": "Packers",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15168,7 +15353,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": null,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15226,7 +15411,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15247,7 +15432,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": null,
-    "record": "7-3-1",
+    "record": "7-4-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15342,7 +15527,7 @@
     "code": "NO",
     "name": "Saints",
     "score": null,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15363,7 +15548,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": null,
-    "record": "3-8",
+    "record": "4-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15421,7 +15606,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": null,
-    "record": "1-10",
+    "record": "2-10",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15458,7 +15643,7 @@
     "code": "ATL",
     "name": "Falcons",
     "score": null,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15479,7 +15664,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": null,
-    "record": "5-5-1",
+    "record": "5-6-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15537,7 +15722,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": null,
-    "record": "3-9",
+    "record": "4-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15632,7 +15817,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15690,7 +15875,7 @@
     "code": "DET",
     "name": "Lions",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15711,7 +15896,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15748,7 +15933,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15827,7 +16012,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": null,
-    "record": "4-7",
+    "record": "4-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15864,7 +16049,7 @@
     "code": "GB",
     "name": "Packers",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15885,7 +16070,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": null,
-    "record": "9-2",
+    "record": "10-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15922,7 +16107,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": null,
-    "record": "10-1",
+    "record": "10-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15943,7 +16128,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16038,7 +16223,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": null,
-    "record": "3-8",
+    "record": "4-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16059,7 +16244,7 @@
     "code": "ATL",
     "name": "Falcons",
     "score": null,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16096,7 +16281,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16154,7 +16339,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": null,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16212,7 +16397,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": null,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16233,7 +16418,7 @@
     "code": "MIA",
     "name": "Dolphins",
     "score": null,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16270,7 +16455,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": null,
-    "record": "5-5-1",
+    "record": "5-6-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16291,7 +16476,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16328,7 +16513,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": null,
-    "record": "3-9",
+    "record": "4-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16349,7 +16534,7 @@
     "code": "NO",
     "name": "Saints",
     "score": null,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16386,7 +16571,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16444,7 +16629,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": null,
-    "record": "6-5",
+    "record": "6-6",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16502,7 +16687,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": null,
-    "record": "1-10",
+    "record": "2-10",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16560,7 +16745,7 @@
     "code": "SF",
     "name": "49ers",
     "score": null,
-    "record": "10-1",
+    "record": "11-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16618,7 +16803,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": null,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16676,7 +16861,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": null,
-    "record": "7-3-1",
+    "record": "7-4-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16697,7 +16882,7 @@
     "code": "DET",
     "name": "Lions",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16755,7 +16940,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": null,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16792,7 +16977,7 @@
     "code": "NO",
     "name": "Saints",
     "score": null,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16813,7 +16998,7 @@
     "code": "ATL",
     "name": "Falcons",
     "score": null,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16871,7 +17056,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": null,
-    "record": "6-5",
+    "record": "6-6",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16929,7 +17114,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16966,7 +17151,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": null,
-    "record": "7-3-1",
+    "record": "7-4-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17024,7 +17209,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": null,
-    "record": "5-5-1",
+    "record": "5-6-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17045,7 +17230,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": null,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17103,7 +17288,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": null,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17140,7 +17325,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": null,
-    "record": "10-1",
+    "record": "10-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17161,7 +17346,7 @@
     "code": "MIA",
     "name": "Dolphins",
     "score": null,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17198,7 +17383,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17219,7 +17404,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17256,7 +17441,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17335,7 +17520,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": null,
-    "record": "3-8",
+    "record": "4-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17393,7 +17578,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": null,
-    "record": "1-10",
+    "record": "2-10",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17451,7 +17636,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": null,
-    "record": "3-9",
+    "record": "4-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17488,7 +17673,7 @@
     "code": "DET",
     "name": "Lions",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17509,7 +17694,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": null,
-    "record": "9-2",
+    "record": "10-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17546,7 +17731,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": null,
-    "record": "4-7",
+    "record": "4-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17567,7 +17752,7 @@
     "code": "SF",
     "name": "49ers",
     "score": null,
-    "record": "10-1",
+    "record": "11-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17625,7 +17810,7 @@
     "code": "GB",
     "name": "Packers",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17662,7 +17847,7 @@
     "code": "SF",
     "name": "49ers",
     "score": null,
-    "record": "10-1",
+    "record": "11-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17683,7 +17868,7 @@
     "code": "ARI",
     "name": "Cardinals",
     "score": null,
-    "record": "3-9",
+    "record": "4-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17799,7 +17984,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": null,
-    "record": "10-1",
+    "record": "10-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17836,7 +18021,7 @@
     "code": "ATL",
     "name": "Falcons",
     "score": null,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17857,7 +18042,7 @@
     "code": "CAR",
     "name": "Panthers",
     "score": null,
-    "record": "6-5",
+    "record": "6-6",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17894,7 +18079,7 @@
     "code": "CLE",
     "name": "Browns",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17915,7 +18100,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": null,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17952,7 +18137,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": null,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17973,7 +18158,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18010,7 +18195,7 @@
     "code": "DET",
     "name": "Lions",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18031,7 +18216,7 @@
     "code": "GB",
     "name": "Packers",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18068,7 +18253,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": null,
-    "record": "1-10",
+    "record": "2-10",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18126,7 +18311,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": null,
-    "record": "8-3",
+    "record": "8-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18300,7 +18485,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": null,
-    "record": "9-2",
+    "record": "10-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18321,7 +18506,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": null,
-    "record": "8-3",
+    "record": "9-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18358,7 +18543,7 @@
     "code": "MIA",
     "name": "Dolphins",
     "score": null,
-    "record": "1-10",
+    "record": "1-11",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18379,7 +18564,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18416,7 +18601,7 @@
     "code": "TB",
     "name": "Buccaneers",
     "score": null,
-    "record": "3-8",
+    "record": "4-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18437,7 +18622,7 @@
     "code": "NO",
     "name": "Saints",
     "score": null,
-    "record": "3-8",
+    "record": "3-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18474,7 +18659,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": null,
-    "record": "4-7",
+    "record": "4-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18495,7 +18680,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": null,
-    "record": "7-3-1",
+    "record": "7-4-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18553,7 +18738,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": null,
-    "record": "5-5-1",
+    "record": "5-6-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18598,19 +18783,19 @@
    "name": "Patriots",
    "conference": "AFC",
    "division": "AFC East",
-   "wins": 6,
+   "wins": 7,
    "losses": 5,
    "ties": 0,
-   "pct": 0.545,
-   "pf": 256,
-   "pa": 252,
-   "net": 4,
-   "home": "3-1",
+   "pct": 0.583,
+   "pf": 282,
+   "pa": 276,
+   "net": 6,
+   "home": "4-1",
    "road": "3-4",
-   "div": "3-0",
-   "conf": "6-1",
-   "streak": "W1",
-   "record": "6-5",
+   "div": "4-0",
+   "conf": "7-1",
+   "streak": "W2",
+   "record": "7-5",
    "rank_div": 2
   },
   {
@@ -18638,19 +18823,19 @@
    "name": "49ers",
    "conference": "NFC",
    "division": "NFC West",
-   "wins": 10,
+   "wins": 11,
    "losses": 1,
    "ties": 0,
-   "pct": 0.909,
-   "pf": 336,
-   "pa": 223,
-   "net": 113,
+   "pct": 0.917,
+   "pf": 369,
+   "pa": 246,
+   "net": 123,
    "home": "7-0",
-   "road": "3-1",
+   "road": "4-1",
    "div": "4-0",
-   "conf": "7-1",
-   "streak": "W4",
-   "record": "10-1",
+   "conf": "8-1",
+   "streak": "W5",
+   "record": "11-1",
    "rank_div": 1
   },
   {
@@ -18659,18 +18844,18 @@
    "conference": "NFC",
    "division": "NFC South",
    "wins": 6,
-   "losses": 5,
+   "losses": 6,
    "ties": 0,
-   "pct": 0.545,
-   "pf": 292,
-   "pa": 289,
-   "net": 3,
+   "pct": 0.5,
+   "pf": 309,
+   "pa": 319,
+   "net": -10,
    "home": "2-3",
-   "road": "4-2",
+   "road": "4-3",
    "div": "3-1",
-   "conf": "5-3",
-   "streak": "W3",
-   "record": "6-5",
+   "conf": "5-4",
+   "streak": "L1",
+   "record": "6-6",
    "rank_div": 1
   },
   {
@@ -18678,19 +18863,19 @@
    "name": "Bears",
    "conference": "NFC",
    "division": "NFC North",
-   "wins": 9,
+   "wins": 10,
    "losses": 2,
    "ties": 0,
-   "pct": 0.818,
-   "pf": 301,
-   "pa": 232,
-   "net": 69,
-   "home": "5-1",
+   "pct": 0.833,
+   "pf": 328,
+   "pa": 241,
+   "net": 87,
+   "home": "6-1",
    "road": "4-1",
    "div": "1-2",
    "conf": "7-2",
-   "streak": "W6",
-   "record": "9-2",
+   "streak": "W7",
+   "record": "10-2",
    "rank_div": 1
   },
   {
@@ -18699,18 +18884,18 @@
    "conference": "AFC",
    "division": "AFC North",
    "wins": 8,
-   "losses": 3,
+   "losses": 4,
    "ties": 0,
-   "pct": 0.727,
-   "pf": 317,
-   "pa": 224,
-   "net": 93,
+   "pct": 0.667,
+   "pf": 327,
+   "pa": 251,
+   "net": 76,
    "home": "4-1",
-   "road": "4-2",
-   "div": "2-1",
-   "conf": "5-2",
-   "streak": "W1",
-   "record": "8-3",
+   "road": "4-3",
+   "div": "2-2",
+   "conf": "5-3",
+   "streak": "L1",
+   "record": "8-4",
    "rank_div": 1
   },
   {
@@ -18718,19 +18903,19 @@
    "name": "Buccaneers",
    "conference": "NFC",
    "division": "NFC South",
-   "wins": 3,
+   "wins": 4,
    "losses": 8,
    "ties": 0,
-   "pct": 0.273,
-   "pf": 243,
-   "pa": 247,
-   "net": -4,
-   "home": "1-5",
+   "pct": 0.333,
+   "pf": 263,
+   "pa": 259,
+   "net": 4,
+   "home": "2-5",
    "road": "2-3",
    "div": "2-1",
    "conf": "3-5",
-   "streak": "L3",
-   "record": "3-8",
+   "streak": "W1",
+   "record": "4-8",
    "rank_div": 2
   },
   {
@@ -18738,19 +18923,19 @@
    "name": "Lions",
    "conference": "NFC",
    "division": "NFC North",
-   "wins": 8,
+   "wins": 9,
    "losses": 3,
    "ties": 0,
-   "pct": 0.727,
-   "pf": 323,
-   "pa": 259,
-   "net": 64,
+   "pct": 0.75,
+   "pf": 343,
+   "pa": 271,
+   "net": 72,
    "home": "6-1",
-   "road": "2-2",
+   "road": "3-2",
    "div": "2-1",
-   "conf": "5-2",
-   "streak": "L1",
-   "record": "8-3",
+   "conf": "6-2",
+   "streak": "W1",
+   "record": "9-3",
    "rank_div": 2
   },
   {
@@ -18759,18 +18944,18 @@
    "conference": "NFC",
    "division": "NFC South",
    "wins": 3,
-   "losses": 8,
+   "losses": 9,
    "ties": 0,
-   "pct": 0.273,
-   "pf": 224,
-   "pa": 276,
-   "net": -52,
-   "home": "1-5",
+   "pct": 0.25,
+   "pf": 244,
+   "pa": 309,
+   "net": -65,
+   "home": "1-6",
    "road": "2-3",
    "div": "0-2",
-   "conf": "1-5",
-   "streak": "L3",
-   "record": "3-8",
+   "conf": "1-6",
+   "streak": "L4",
+   "record": "3-9",
    "rank_div": 3
   },
   {
@@ -18799,18 +18984,18 @@
    "conference": "AFC",
    "division": "AFC East",
    "wins": 10,
-   "losses": 1,
+   "losses": 2,
    "ties": 0,
-   "pct": 0.909,
-   "pf": 326,
-   "pa": 218,
-   "net": 108,
+   "pct": 0.833,
+   "pf": 350,
+   "pa": 244,
+   "net": 106,
    "home": "5-1",
-   "road": "5-0",
-   "div": "2-1",
-   "conf": "7-1",
-   "streak": "W7",
-   "record": "10-1",
+   "road": "5-1",
+   "div": "2-2",
+   "conf": "7-2",
+   "streak": "L1",
+   "record": "10-2",
    "rank_div": 1
   },
   {
@@ -18859,18 +19044,18 @@
    "conference": "AFC",
    "division": "AFC South",
    "wins": 8,
-   "losses": 3,
+   "losses": 4,
    "ties": 0,
-   "pct": 0.727,
-   "pf": 324,
-   "pa": 187,
-   "net": 137,
+   "pct": 0.667,
+   "pf": 333,
+   "pa": 214,
+   "net": 119,
    "home": "5-1",
-   "road": "3-2",
+   "road": "3-3",
    "div": "3-1",
    "conf": "7-2",
-   "streak": "W1",
-   "record": "8-3",
+   "streak": "L1",
+   "record": "8-4",
    "rank_div": 1
   },
   {
@@ -18878,19 +19063,19 @@
    "name": "Browns",
    "conference": "AFC",
    "division": "AFC North",
-   "wins": 6,
+   "wins": 7,
    "losses": 5,
    "ties": 0,
-   "pct": 0.545,
-   "pf": 201,
-   "pa": 236,
-   "net": -35,
-   "home": "4-1",
+   "pct": 0.583,
+   "pf": 228,
+   "pa": 246,
+   "net": -18,
+   "home": "5-1",
    "road": "2-4",
-   "div": "2-1",
-   "conf": "4-4",
-   "streak": "L1",
-   "record": "6-5",
+   "div": "3-1",
+   "conf": "5-4",
+   "streak": "W1",
+   "record": "7-5",
    "rank_div": 3
   },
   {
@@ -18919,18 +19104,18 @@
    "conference": "NFC",
    "division": "NFC South",
    "wins": 3,
-   "losses": 8,
+   "losses": 9,
    "ties": 0,
-   "pct": 0.273,
-   "pf": 215,
-   "pa": 286,
-   "net": -71,
-   "home": "1-5",
+   "pct": 0.25,
+   "pf": 227,
+   "pa": 306,
+   "net": -79,
+   "home": "1-6",
    "road": "2-3",
    "div": "1-2",
-   "conf": "3-4",
-   "streak": "L4",
-   "record": "3-8",
+   "conf": "3-5",
+   "streak": "L5",
+   "record": "3-9",
    "rank_div": 4
   },
   {
@@ -18938,19 +19123,19 @@
    "name": "Titans",
    "conference": "AFC",
    "division": "AFC South",
-   "wins": 1,
+   "wins": 2,
    "losses": 10,
    "ties": 0,
-   "pct": 0.091,
-   "pf": 217,
-   "pa": 327,
-   "net": -110,
-   "home": "0-5",
+   "pct": 0.167,
+   "pf": 244,
+   "pa": 347,
+   "net": -103,
+   "home": "1-5",
    "road": "1-5",
    "div": "1-3",
    "conf": "1-7",
-   "streak": "L5",
-   "record": "1-10",
+   "streak": "W1",
+   "record": "2-10",
    "rank_div": 4
   },
   {
@@ -18979,18 +19164,18 @@
    "conference": "AFC",
    "division": "AFC West",
    "wins": 1,
-   "losses": 10,
+   "losses": 11,
    "ties": 0,
-   "pct": 0.091,
-   "pf": 178,
-   "pa": 301,
-   "net": -123,
+   "pct": 0.083,
+   "pf": 190,
+   "pa": 321,
+   "net": -131,
    "home": "0-6",
-   "road": "1-4",
+   "road": "1-5",
    "div": "0-3",
    "conf": "1-7",
-   "streak": "L2",
-   "record": "1-10",
+   "streak": "L3",
+   "record": "1-11",
    "rank_div": 4
   },
   {
@@ -18998,19 +19183,19 @@
    "name": "Cardinals",
    "conference": "NFC",
    "division": "NFC West",
-   "wins": 3,
+   "wins": 4,
    "losses": 9,
    "ties": 0,
-   "pct": 0.25,
-   "pf": 208,
-   "pa": 350,
-   "net": -142,
-   "home": "0-5",
+   "pct": 0.308,
+   "pf": 247,
+   "pa": 388,
+   "net": -141,
+   "home": "1-5",
    "road": "3-4",
    "div": "1-4",
-   "conf": "2-7",
-   "streak": "L4",
-   "record": "3-9",
+   "conf": "3-7",
+   "streak": "W1",
+   "record": "4-9",
    "rank_div": 4
   },
   {
@@ -19039,18 +19224,18 @@
    "conference": "AFC",
    "division": "AFC East",
    "wins": 1,
-   "losses": 10,
+   "losses": 11,
    "ties": 0,
-   "pct": 0.091,
-   "pf": 169,
-   "pa": 273,
-   "net": -104,
+   "pct": 0.083,
+   "pf": 179,
+   "pa": 314,
+   "net": -135,
    "home": "0-5",
-   "road": "1-5",
+   "road": "1-6",
    "div": "1-3",
-   "conf": "1-7",
-   "streak": "L5",
-   "record": "1-10",
+   "conf": "1-8",
+   "streak": "L6",
+   "record": "1-11",
    "rank_div": 4
   },
   {
@@ -19058,19 +19243,19 @@
    "name": "Vikings",
    "conference": "NFC",
    "division": "NFC North",
-   "wins": 8,
+   "wins": 9,
    "losses": 3,
    "ties": 0,
-   "pct": 0.727,
-   "pf": 214,
-   "pa": 175,
-   "net": 39,
-   "home": "4-1",
+   "pct": 0.75,
+   "pf": 244,
+   "pa": 192,
+   "net": 52,
+   "home": "5-1",
    "road": "4-2",
    "div": "3-1",
-   "conf": "6-2",
-   "streak": "W1",
-   "record": "8-3",
+   "conf": "7-2",
+   "streak": "W2",
+   "record": "9-3",
    "rank_div": 3
   },
   {
@@ -19078,19 +19263,19 @@
    "name": "Packers",
    "conference": "NFC",
    "division": "NFC North",
-   "wins": 6,
+   "wins": 7,
    "losses": 5,
    "ties": 0,
-   "pct": 0.545,
-   "pf": 239,
-   "pa": 247,
-   "net": -8,
+   "pct": 0.583,
+   "pf": 272,
+   "pa": 267,
+   "net": 5,
    "home": "3-2",
-   "road": "3-3",
+   "road": "4-3",
    "div": "1-3",
-   "conf": "4-5",
-   "streak": "L2",
-   "record": "6-5",
+   "conf": "5-5",
+   "streak": "W1",
+   "record": "7-5",
    "rank_div": 4
   },
   {
@@ -19099,18 +19284,18 @@
    "conference": "NFC",
    "division": "NFC East",
    "wins": 4,
-   "losses": 7,
+   "losses": 8,
    "ties": 0,
-   "pct": 0.364,
-   "pf": 206,
-   "pa": 275,
-   "net": -69,
+   "pct": 0.333,
+   "pf": 244,
+   "pa": 314,
+   "net": -70,
    "home": "2-4",
-   "road": "2-3",
+   "road": "2-4",
    "div": "2-3",
-   "conf": "2-6",
-   "streak": "W2",
-   "record": "4-7",
+   "conf": "2-7",
+   "streak": "L1",
+   "record": "4-8",
    "rank_div": 4
   },
   {
@@ -19119,18 +19304,18 @@
    "conference": "NFC",
    "division": "NFC East",
    "wins": 5,
-   "losses": 5,
+   "losses": 6,
    "ties": 1,
-   "pct": 0.5,
-   "pf": 245,
-   "pa": 260,
-   "net": -15,
+   "pct": 0.458,
+   "pf": 265,
+   "pa": 287,
+   "net": -22,
    "home": "3-2-1",
-   "road": "2-3",
+   "road": "2-4",
    "div": "2-2-1",
    "conf": "4-4-1",
-   "streak": "W3",
-   "record": "5-5-1",
+   "streak": "L1",
+   "record": "5-6-1",
    "rank_div": 2
   },
   {
@@ -19139,18 +19324,18 @@
    "conference": "NFC",
    "division": "NFC East",
    "wins": 7,
-   "losses": 3,
+   "losses": 4,
    "ties": 1,
-   "pct": 0.682,
-   "pf": 260,
-   "pa": 244,
-   "net": 16,
-   "home": "4-2",
+   "pct": 0.625,
+   "pf": 283,
+   "pa": 277,
+   "net": 6,
+   "home": "4-3",
    "road": "3-1-1",
    "div": "2-1-1",
-   "conf": "3-3-1",
-   "streak": "W2",
-   "record": "7-3-1",
+   "conf": "3-4-1",
+   "streak": "L1",
+   "record": "7-4-1",
    "rank_div": 1
   },
   {
@@ -19198,19 +19383,19 @@
    "name": "Broncos",
    "conference": "AFC",
    "division": "AFC West",
-   "wins": 8,
+   "wins": 9,
    "losses": 3,
    "ties": 0,
-   "pct": 0.727,
-   "pf": 241,
-   "pa": 237,
-   "net": 4,
-   "home": "5-0",
+   "pct": 0.75,
+   "pf": 282,
+   "pa": 247,
+   "net": 35,
+   "home": "6-0",
    "road": "3-3",
    "div": "3-1",
-   "conf": "4-2",
-   "streak": "L1",
-   "record": "8-3",
+   "conf": "5-2",
+   "streak": "W1",
+   "record": "9-3",
    "rank_div": 2
   }
  ]
