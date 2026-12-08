@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-08T00:14:25Z",
+  "updated": "2026-12-08T20:39:31Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 13
@@ -56,7 +56,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 13,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      0,
@@ -1054,7 +1054,7 @@
     "code": "DAL",
     "name": "Cowboys",
     "score": 20,
-    "record": "5-7",
+    "record": "5-8",
     "linescore": [
      0,
      7,
@@ -2005,7 +2005,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 31,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      7,
      0,
@@ -2104,7 +2104,7 @@
     "code": "DAL",
     "name": "Cowboys",
     "score": 37,
-    "record": "5-7",
+    "record": "5-8",
     "linescore": [
      10,
      7,
@@ -3029,7 +3029,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 31,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      10,
@@ -3274,7 +3274,7 @@
     "code": "DAL",
     "name": "Cowboys",
     "score": 31,
-    "record": "5-7",
+    "record": "5-8",
     "linescore": [
      10,
      3,
@@ -3978,7 +3978,7 @@
     "code": "DAL",
     "name": "Cowboys",
     "score": 34,
-    "record": "5-7",
+    "record": "5-8",
     "linescore": [
      3,
      3,
@@ -4442,7 +4442,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 30,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      7,
      13,
@@ -4734,7 +4734,7 @@
     "code": "DAL",
     "name": "Cowboys",
     "score": 16,
-    "record": "5-7",
+    "record": "5-8",
     "linescore": [
      7,
      3,
@@ -5610,7 +5610,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 29,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      7,
      6,
@@ -5807,7 +5807,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 14,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      3,
      0,
@@ -6687,7 +6687,7 @@
     "code": "DAL",
     "name": "Cowboys",
     "score": 13,
-    "record": "5-7",
+    "record": "5-8",
     "linescore": [
      0,
      0,
@@ -7737,7 +7737,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 20,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      10,
@@ -7784,7 +7784,7 @@
     "code": "DAL",
     "name": "Cowboys",
     "score": 38,
-    "record": "5-7",
+    "record": "5-8",
     "linescore": [
      10,
      10,
@@ -8105,7 +8105,7 @@
     "code": "DAL",
     "name": "Cowboys",
     "score": 30,
-    "record": "5-7",
+    "record": "5-8",
     "linescore": [
      7,
      7,
@@ -8836,7 +8836,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 17,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      9,
@@ -9102,7 +9102,7 @@
     "code": "DAL",
     "name": "Cowboys",
     "score": 27,
-    "record": "5-7",
+    "record": "5-8",
     "linescore": [
      3,
      14,
@@ -9714,7 +9714,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 17,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      14,
@@ -10710,7 +10710,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 21,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      7,
      0,
@@ -10809,7 +10809,7 @@
     "code": "DAL",
     "name": "Cowboys",
     "score": 40,
-    "record": "5-7",
+    "record": "5-8",
     "linescore": [
      10,
      6,
@@ -11320,7 +11320,7 @@
     "code": "DAL",
     "name": "Cowboys",
     "score": 51,
-    "record": "5-7",
+    "record": "5-8",
     "linescore": [
      13,
      14,
@@ -12123,7 +12123,7 @@
     "code": "DAL",
     "name": "Cowboys",
     "score": 38,
-    "record": "5-7",
+    "record": "5-8",
     "linescore": [
      14,
      14,
@@ -12902,7 +12902,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 17,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": [
      0,
      17,
@@ -14050,7 +14050,7 @@
    "game_id": "2026_13_DAL_SEA",
    "season": 2026,
    "week": 13,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-07T20:15:00-05:00",
    "weekday": "Monday",
    "venue": "Lumen Field",
@@ -14060,51 +14060,61 @@
    "spread": {
     "favorite": "Seahawks",
     "favorite_code": "SEA",
-    "line": 6.0,
-    "display": "SEA -6"
+    "line": 5.5,
+    "display": "SEA -5.5"
    },
-   "total": 51.5,
+   "total": 50.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "DAL",
     "name": "Cowboys",
-    "score": null,
-    "record": "5-7",
-    "linescore": null,
+    "score": 10,
+    "record": "5-8",
+    "linescore": [
+     10,
+     0,
+     0,
+     0
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "D. Prescott",
+      "line": "193 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "J. Williams",
+      "line": "32 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "C. Lamb",
+      "line": "5 rec, 99 yds"
      }
     }
    },
    "home": {
     "code": "SEA",
     "name": "Seahawks",
-    "score": null,
-    "record": "6-5",
-    "linescore": null,
+    "score": 36,
+    "record": "7-5",
+    "linescore": [
+     14,
+     16,
+     0,
+     6
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "S. Darnold",
+      "line": "137 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "Z. Charbonnet",
+      "line": "111 yds, 2 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "A. Barner",
+      "line": "1 rec, 34 yds"
      }
     }
    }
@@ -14123,8 +14133,8 @@
    "spread": {
     "favorite": "Vikings",
     "favorite_code": "MIN",
-    "line": 5.5,
-    "display": "MIN -5.5"
+    "line": 4.5,
+    "display": "MIN -4.5"
    },
    "total": 39.5,
    "overtime": false,
@@ -14378,7 +14388,7 @@
     "line": 4.5,
     "display": "CLE -4.5"
    },
-   "total": 36.5,
+   "total": 35.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14438,8 +14448,8 @@
    "spread": {
     "favorite": "Lions",
     "favorite_code": "DET",
-    "line": 8.5,
-    "display": "DET -8.5"
+    "line": 7.5,
+    "display": "DET -7.5"
    },
    "total": 54.5,
    "overtime": false,
@@ -14753,8 +14763,8 @@
    "spread": {
     "favorite": "Raiders",
     "favorite_code": "LV",
-    "line": 3.5,
-    "display": "LV -3.5"
+    "line": 3.0,
+    "display": "LV -3"
    },
    "total": 43.5,
    "overtime": false,
@@ -14816,8 +14826,8 @@
    "spread": {
     "favorite": "Seahawks",
     "favorite_code": "SEA",
-    "line": 6.5,
-    "display": "SEA -6.5"
+    "line": 7.0,
+    "display": "SEA -7"
    },
    "total": 40.5,
    "overtime": false,
@@ -14847,7 +14857,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15008,7 +15018,7 @@
     "line": 6.5,
     "display": "JAX -6.5"
    },
-   "total": 40.5,
+   "total": 39.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15065,8 +15075,13 @@
    "roof": "dome",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "49ers",
+    "favorite_code": "SF",
+    "line": 13.5,
+    "display": "SF -13.5"
+   },
+   "total": 46.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15123,15 +15138,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Seahawks",
+    "favorite_code": "SEA",
+    "line": 7.5,
+    "display": "SEA -7.5"
+   },
+   "total": 40.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "SEA",
     "name": "Seahawks",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15181,8 +15201,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Bills",
+    "favorite_code": "BUF",
+    "line": 2.5,
+    "display": "BUF -2.5"
+   },
+   "total": 51.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15239,8 +15264,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Bengals",
+    "favorite_code": "CIN",
+    "line": 3.5,
+    "display": "CIN -3.5"
+   },
+   "total": 51.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15297,8 +15327,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Packers",
+    "favorite_code": "GB",
+    "line": 14.5,
+    "display": "GB -14.5"
+   },
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15355,8 +15390,13 @@
    "roof": null,
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Jaguars",
+    "favorite_code": "JAX",
+    "line": 1.5,
+    "display": "JAX -1.5"
+   },
+   "total": 47.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -15414,7 +15454,7 @@
    "network": "",
    "recap_url": "",
    "spread": null,
-   "total": null,
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15471,8 +15511,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Steelers",
+    "favorite_code": "PIT",
+    "line": 2.5,
+    "display": "PIT -2.5"
+   },
+   "total": 40.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -15529,8 +15574,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Buccaneers",
+    "favorite_code": "TB",
+    "line": 4.5,
+    "display": "TB -4.5"
+   },
+   "total": 42.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -15587,8 +15637,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Titans",
+    "favorite_code": "TEN",
+    "line": 1.5,
+    "display": "TEN -1.5"
+   },
+   "total": 46.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -15645,8 +15700,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Commanders",
+    "favorite_code": "WAS",
+    "line": 5.5,
+    "display": "WAS -5.5"
+   },
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15704,7 +15764,7 @@
    "network": "",
    "recap_url": "",
    "spread": null,
-   "total": null,
+   "total": 45.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15761,15 +15821,20 @@
    "roof": "dome",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Rams",
+    "favorite_code": "LA",
+    "line": 6.5,
+    "display": "LA -6.5"
+   },
+   "total": 51.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "DAL",
     "name": "Cowboys",
     "score": null,
-    "record": "5-7",
+    "record": "5-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15819,8 +15884,13 @@
    "roof": "dome",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Broncos",
+    "favorite_code": "DEN",
+    "line": 5.5,
+    "display": "DEN -5.5"
+   },
+   "total": 43.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -15877,8 +15947,13 @@
    "roof": "dome",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Vikings",
+    "favorite_code": "MIN",
+    "line": 2.5,
+    "display": "MIN -2.5"
+   },
+   "total": 45.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -15935,8 +16010,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Chiefs",
+    "favorite_code": "KC",
+    "line": 10.5,
+    "display": "KC -10.5"
+   },
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16196,7 +16276,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16834,7 +16914,7 @@
     "code": "DAL",
     "name": "Cowboys",
     "score": null,
-    "record": "5-7",
+    "record": "5-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17045,7 +17125,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17182,7 +17262,7 @@
     "code": "DAL",
     "name": "Cowboys",
     "score": null,
-    "record": "5-7",
+    "record": "5-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18437,7 +18517,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": null,
-    "record": "6-5",
+    "record": "7-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18727,7 +18807,7 @@
     "code": "DAL",
     "name": "Cowboys",
     "score": null,
-    "record": "5-7",
+    "record": "5-8",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18773,20 +18853,20 @@
    "name": "Seahawks",
    "conference": "NFC",
    "division": "NFC West",
-   "wins": 6,
+   "wins": 7,
    "losses": 5,
    "ties": 0,
-   "pct": 0.545,
-   "pf": 240,
-   "pa": 195,
-   "net": 45,
-   "home": "4-2",
+   "pct": 0.583,
+   "pf": 276,
+   "pa": 205,
+   "net": 71,
+   "home": "5-2",
    "road": "2-3",
    "div": "2-2",
-   "conf": "2-4",
-   "streak": "L1",
-   "record": "6-5",
-   "rank_div": 3
+   "conf": "3-4",
+   "streak": "W1",
+   "record": "7-5",
+   "rank_div": 2
   },
   {
    "code": "NE",
@@ -18826,7 +18906,7 @@
    "conf": "5-2",
    "streak": "L1",
    "record": "7-5",
-   "rank_div": 2
+   "rank_div": 3
   },
   {
    "code": "SF",
@@ -19354,18 +19434,18 @@
    "conference": "NFC",
    "division": "NFC East",
    "wins": 5,
-   "losses": 7,
+   "losses": 8,
    "ties": 0,
-   "pct": 0.417,
-   "pf": 375,
-   "pa": 351,
-   "net": 24,
+   "pct": 0.385,
+   "pf": 385,
+   "pa": 387,
+   "net": -2,
    "home": "2-5",
-   "road": "3-2",
+   "road": "3-3",
    "div": "2-2",
-   "conf": "2-6",
-   "streak": "L1",
-   "record": "5-7",
+   "conf": "2-7",
+   "streak": "L2",
+   "record": "5-8",
    "rank_div": 3
   },
   {
