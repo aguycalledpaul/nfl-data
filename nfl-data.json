@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-07T10:49:52Z",
+  "updated": "2026-12-08T00:14:25Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 13
@@ -14060,8 +14060,8 @@
    "spread": {
     "favorite": "Seahawks",
     "favorite_code": "SEA",
-    "line": 6.5,
-    "display": "SEA -6.5"
+    "line": 6.0,
+    "display": "SEA -6"
    },
    "total": 51.5,
    "overtime": false,
@@ -14312,10 +14312,10 @@
    "spread": {
     "favorite": "Chiefs",
     "favorite_code": "KC",
-    "line": 1.5,
-    "display": "KC -1.5"
+    "line": 2.5,
+    "display": "KC -2.5"
    },
-   "total": 48.5,
+   "total": 47.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14375,8 +14375,8 @@
    "spread": {
     "favorite": "Browns",
     "favorite_code": "CLE",
-    "line": 3.5,
-    "display": "CLE -3.5"
+    "line": 4.5,
+    "display": "CLE -4.5"
    },
    "total": 36.5,
    "overtime": false,
@@ -14438,8 +14438,8 @@
    "spread": {
     "favorite": "Lions",
     "favorite_code": "DET",
-    "line": 10.0,
-    "display": "DET -10"
+    "line": 8.5,
+    "display": "DET -8.5"
    },
    "total": 54.5,
    "overtime": false,
@@ -14501,10 +14501,10 @@
    "spread": {
     "favorite": "Bears",
     "favorite_code": "CHI",
-    "line": 17.5,
-    "display": "CHI -17.5"
+    "line": 16.5,
+    "display": "CHI -16.5"
    },
-   "total": 42.5,
+   "total": 43.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14564,10 +14564,10 @@
    "spread": {
     "favorite": "Broncos",
     "favorite_code": "DEN",
-    "line": 3.5,
-    "display": "DEN -3.5"
+    "line": 3.0,
+    "display": "DEN -3"
    },
-   "total": 41.5,
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14627,10 +14627,10 @@
    "spread": {
     "favorite": "Eagles",
     "favorite_code": "PHI",
-    "line": 3.5,
-    "display": "PHI -3.5"
+    "line": 3.0,
+    "display": "PHI -3"
    },
-   "total": 43.5,
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14690,8 +14690,8 @@
    "spread": {
     "favorite": "Texans",
     "favorite_code": "HOU",
-    "line": 3.5,
-    "display": "HOU -3.5"
+    "line": 2.5,
+    "display": "HOU -2.5"
    },
    "total": 44.5,
    "overtime": false,
@@ -14816,8 +14816,8 @@
    "spread": {
     "favorite": "Seahawks",
     "favorite_code": "SEA",
-    "line": 7.0,
-    "display": "SEA -7"
+    "line": 6.5,
+    "display": "SEA -6.5"
    },
    "total": 40.5,
    "overtime": false,
@@ -14879,10 +14879,10 @@
    "spread": {
     "favorite": "49ers",
     "favorite_code": "SF",
-    "line": 4.5,
-    "display": "SF -4.5"
+    "line": 5.5,
+    "display": "SF -5.5"
    },
-   "total": 47.5,
+   "total": 46.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -15005,8 +15005,8 @@
    "spread": {
     "favorite": "Jaguars",
     "favorite_code": "JAX",
-    "line": 6.0,
-    "display": "JAX -6"
+    "line": 6.5,
+    "display": "JAX -6.5"
    },
    "total": 40.5,
    "overtime": false,
