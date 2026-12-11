@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-08T20:39:31Z",
+  "updated": "2026-12-11T13:00:33Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
-  "current_week": 13
+  "current_week": 14
  },
  "games": [
   {
@@ -30,7 +30,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 10,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      0,
      7,
@@ -934,7 +934,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 39,
-    "record": "9-3",
+    "record": "10-3",
     "linescore": [
      3,
      7,
@@ -1419,7 +1419,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 9,
-    "record": "9-3",
+    "record": "10-3",
     "linescore": [
      3,
      3,
@@ -1591,7 +1591,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 20,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      7,
      3,
@@ -2737,7 +2737,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 6,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      0,
      3,
@@ -3175,7 +3175,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 23,
-    "record": "9-3",
+    "record": "10-3",
     "linescore": [
      10,
      7,
@@ -3759,7 +3759,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 29,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      7,
      7,
@@ -4296,7 +4296,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 15,
-    "record": "9-3",
+    "record": "10-3",
     "linescore": [
      3,
      6,
@@ -5026,7 +5026,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 45,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      14,
      7,
@@ -5073,7 +5073,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 23,
-    "record": "9-3",
+    "record": "10-3",
     "linescore": [
      3,
      3,
@@ -6200,7 +6200,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 26,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      7,
      10,
@@ -6833,7 +6833,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 24,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      0,
      14,
@@ -7299,7 +7299,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 16,
-    "record": "9-3",
+    "record": "10-3",
     "linescore": [
      0,
      6,
@@ -8153,7 +8153,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 15,
-    "record": "9-3",
+    "record": "10-3",
     "linescore": [
      0,
      7,
@@ -8664,7 +8664,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 24,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      3,
      0,
@@ -9641,7 +9641,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 27,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      0,
      14,
@@ -9933,7 +9933,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 6,
-    "record": "9-3",
+    "record": "10-3",
     "linescore": [
      0,
      6,
@@ -10053,7 +10053,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 10,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      3,
      0,
@@ -10272,7 +10272,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 30,
-    "record": "9-3",
+    "record": "10-3",
     "linescore": [
      10,
      7,
@@ -11805,7 +11805,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 10,
-    "record": "9-3",
+    "record": "10-3",
     "linescore": [
      7,
      3,
@@ -12709,7 +12709,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 28,
-    "record": "9-3",
+    "record": "10-3",
     "linescore": [
      14,
      0,
@@ -12756,7 +12756,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 35,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      0,
      21,
@@ -13877,7 +13877,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 30,
-    "record": "9-3",
+    "record": "10-3",
     "linescore": [
      10,
      10,
@@ -13950,7 +13950,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 26,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      7,
      13,
@@ -14123,7 +14123,7 @@
    "game_id": "2026_14_MIN_NE",
    "season": 2026,
    "week": 14,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-10T20:15:00-05:00",
    "weekday": "Thursday",
    "venue": "Gillette Stadium",
@@ -14142,42 +14142,52 @@
    "away": {
     "code": "MIN",
     "name": "Vikings",
-    "score": null,
-    "record": "9-3",
-    "linescore": null,
+    "score": 10,
+    "record": "10-3",
+    "linescore": [
+     0,
+     0,
+     7,
+     3
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "K. Cousins",
+      "line": "266 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "J. Mason",
+      "line": "38 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Jefferson",
+      "line": "7 rec, 83 yds"
      }
     }
    },
    "home": {
     "code": "NE",
     "name": "Patriots",
-    "score": null,
-    "record": "7-5",
-    "linescore": null,
+    "score": 9,
+    "record": "7-6",
+    "linescore": [
+     0,
+     3,
+     0,
+     6
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "T. DeVito",
+      "line": "163 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "R. Stevenson",
+      "line": "34 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "R. Doubs",
+      "line": "4 rec, 54 yds"
      }
     }
    }
@@ -14385,8 +14395,8 @@
    "spread": {
     "favorite": "Browns",
     "favorite_code": "CLE",
-    "line": 4.5,
-    "display": "CLE -4.5"
+    "line": 3.0,
+    "display": "CLE -3"
    },
    "total": 35.5,
    "overtime": false,
@@ -14448,10 +14458,10 @@
    "spread": {
     "favorite": "Lions",
     "favorite_code": "DET",
-    "line": 7.5,
-    "display": "DET -7.5"
+    "line": 9.5,
+    "display": "DET -9.5"
    },
-   "total": 54.5,
+   "total": 53.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14511,10 +14521,10 @@
    "spread": {
     "favorite": "Bears",
     "favorite_code": "CHI",
-    "line": 16.5,
-    "display": "CHI -16.5"
+    "line": 15.5,
+    "display": "CHI -15.5"
    },
-   "total": 43.5,
+   "total": 40.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14640,7 +14650,7 @@
     "line": 3.0,
     "display": "PHI -3"
    },
-   "total": 41.5,
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14700,8 +14710,8 @@
    "spread": {
     "favorite": "Texans",
     "favorite_code": "HOU",
-    "line": 2.5,
-    "display": "HOU -2.5"
+    "line": 3.0,
+    "display": "HOU -3"
    },
    "total": 44.5,
    "overtime": false,
@@ -14826,10 +14836,10 @@
    "spread": {
     "favorite": "Seahawks",
     "favorite_code": "SEA",
-    "line": 7.0,
-    "display": "SEA -7"
+    "line": 8.5,
+    "display": "SEA -8.5"
    },
-   "total": 40.5,
+   "total": 39.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -14955,7 +14965,7 @@
     "line": 2.5,
     "display": "BUF -2.5"
    },
-   "total": 49.5,
+   "total": 50.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15018,7 +15028,7 @@
     "line": 6.5,
     "display": "JAX -6.5"
    },
-   "total": 39.5,
+   "total": 38.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15204,8 +15214,8 @@
    "spread": {
     "favorite": "Bills",
     "favorite_code": "BUF",
-    "line": 2.5,
-    "display": "BUF -2.5"
+    "line": 1.5,
+    "display": "BUF -1.5"
    },
    "total": 51.5,
    "overtime": false,
@@ -15270,7 +15280,7 @@
     "line": 3.5,
     "display": "CIN -3.5"
    },
-   "total": 51.5,
+   "total": 50.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15453,8 +15463,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": 42.5,
+   "spread": {
+    "favorite": "Giants",
+    "favorite_code": "NYG",
+    "line": 3.0,
+    "display": "NYG -3"
+   },
+   "total": 40.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15577,8 +15592,8 @@
    "spread": {
     "favorite": "Buccaneers",
     "favorite_code": "TB",
-    "line": 4.5,
-    "display": "TB -4.5"
+    "line": 6.0,
+    "display": "TB -6"
    },
    "total": 42.5,
    "overtime": false,
@@ -15640,8 +15655,8 @@
    "spread": {
     "favorite": "Titans",
     "favorite_code": "TEN",
-    "line": 1.5,
-    "display": "TEN -1.5"
+    "line": 2.5,
+    "display": "TEN -2.5"
    },
    "total": 46.5,
    "overtime": false,
@@ -15706,7 +15721,7 @@
     "line": 5.5,
     "display": "WAS -5.5"
    },
-   "total": 41.5,
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15763,7 +15778,12 @@
    "roof": null,
    "network": "",
    "recap_url": "",
-   "spread": null,
+   "spread": {
+    "favorite": "Jets",
+    "favorite_code": "NYJ",
+    "line": 3.0,
+    "display": "NYJ -3"
+   },
    "total": 45.5,
    "overtime": false,
    "div_game": false,
@@ -15887,8 +15907,8 @@
    "spread": {
     "favorite": "Broncos",
     "favorite_code": "DEN",
-    "line": 5.5,
-    "display": "DEN -5.5"
+    "line": 4.5,
+    "display": "DEN -4.5"
    },
    "total": 43.5,
    "overtime": false,
@@ -15981,7 +16001,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": null,
-    "record": "9-3",
+    "record": "10-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16013,8 +16033,8 @@
    "spread": {
     "favorite": "Chiefs",
     "favorite_code": "KC",
-    "line": 10.5,
-    "display": "KC -10.5"
+    "line": 8.5,
+    "display": "KC -8.5"
    },
    "total": 41.5,
    "overtime": false,
@@ -16023,7 +16043,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": null,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16566,7 +16586,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": null,
-    "record": "9-3",
+    "record": "10-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16661,7 +16681,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": null,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17494,7 +17514,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": null,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17531,7 +17551,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": null,
-    "record": "9-3",
+    "record": "10-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18596,7 +18616,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": null,
-    "record": "9-3",
+    "record": "10-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18654,7 +18674,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": null,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18874,18 +18894,18 @@
    "conference": "AFC",
    "division": "AFC East",
    "wins": 7,
-   "losses": 5,
+   "losses": 6,
    "ties": 0,
-   "pct": 0.583,
-   "pf": 282,
-   "pa": 276,
-   "net": 6,
-   "home": "4-1",
+   "pct": 0.538,
+   "pf": 291,
+   "pa": 286,
+   "net": 5,
+   "home": "4-2",
    "road": "3-4",
    "div": "4-0",
    "conf": "7-1",
-   "streak": "W2",
-   "record": "7-5",
+   "streak": "L1",
+   "record": "7-6",
    "rank_div": 2
   },
   {
@@ -19026,7 +19046,7 @@
    "conf": "6-2",
    "streak": "W1",
    "record": "9-3",
-   "rank_div": 2
+   "rank_div": 3
   },
   {
    "code": "NO",
@@ -19333,20 +19353,20 @@
    "name": "Vikings",
    "conference": "NFC",
    "division": "NFC North",
-   "wins": 9,
+   "wins": 10,
    "losses": 3,
    "ties": 0,
-   "pct": 0.75,
-   "pf": 244,
-   "pa": 192,
-   "net": 52,
+   "pct": 0.769,
+   "pf": 254,
+   "pa": 201,
+   "net": 53,
    "home": "5-1",
-   "road": "4-2",
+   "road": "5-2",
    "div": "3-1",
    "conf": "7-2",
-   "streak": "W2",
-   "record": "9-3",
-   "rank_div": 3
+   "streak": "W3",
+   "record": "10-3",
+   "rank_div": 2
   },
   {
    "code": "GB",
