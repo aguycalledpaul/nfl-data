@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-12T06:51:55Z",
+  "updated": "2026-12-12T22:52:07Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 14
@@ -14521,8 +14521,8 @@
    "spread": {
     "favorite": "Bears",
     "favorite_code": "CHI",
-    "line": 15.5,
-    "display": "CHI -15.5"
+    "line": 16.5,
+    "display": "CHI -16.5"
    },
    "total": 40.5,
    "overtime": false,
@@ -15028,7 +15028,7 @@
     "line": 6.5,
     "display": "JAX -6.5"
    },
-   "total": 38.5,
+   "total": 37.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15151,8 +15151,8 @@
    "spread": {
     "favorite": "Seahawks",
     "favorite_code": "SEA",
-    "line": 7.5,
-    "display": "SEA -7.5"
+    "line": 7.0,
+    "display": "SEA -7"
    },
    "total": 40.5,
    "overtime": false,
