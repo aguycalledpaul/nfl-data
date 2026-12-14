@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-14T01:29:59Z",
+  "updated": "2026-12-14T16:40:11Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 14
@@ -397,7 +397,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 36,
-    "record": "10-2",
+    "record": "11-2",
     "linescore": [
      3,
      21,
@@ -908,7 +908,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 22,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      9,
      10,
@@ -1226,7 +1226,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 41,
-    "record": "10-2",
+    "record": "11-2",
     "linescore": [
      14,
      13,
@@ -1638,7 +1638,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 20,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      0,
      7,
@@ -2398,7 +2398,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 14,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      7,
      0,
@@ -2471,7 +2471,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 24,
-    "record": "10-2",
+    "record": "11-2",
     "linescore": [
      0,
      10,
@@ -3785,7 +3785,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 26,
-    "record": "10-2",
+    "record": "11-2",
     "linescore": [
      0,
      17,
@@ -4197,7 +4197,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 17,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      0,
      10,
@@ -4880,7 +4880,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 31,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      7,
      7,
@@ -5732,7 +5732,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 37,
-    "record": "10-2",
+    "record": "11-2",
     "linescore": [
      6,
      7,
@@ -6614,7 +6614,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 33,
-    "record": "10-2",
+    "record": "11-2",
     "linescore": [
      3,
      10,
@@ -6713,7 +6713,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 23,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      7,
      10,
@@ -7565,7 +7565,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 17,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      7,
      0,
@@ -7883,7 +7883,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 27,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      6,
      14,
@@ -7956,7 +7956,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 36,
-    "record": "10-2",
+    "record": "11-2",
     "linescore": [
      10,
      6,
@@ -9615,7 +9615,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 45,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      14,
      10,
@@ -9907,7 +9907,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 23,
-    "record": "10-2",
+    "record": "11-2",
     "linescore": [
      3,
      7,
@@ -10298,7 +10298,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 10,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      0,
      0,
@@ -10491,7 +10491,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 31,
-    "record": "10-2",
+    "record": "11-2",
     "linescore": [
      7,
      3,
@@ -11101,7 +11101,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 26,
-    "record": "10-2",
+    "record": "11-2",
     "linescore": [
      6,
      14,
@@ -11951,7 +11951,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 13,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      3,
      10,
@@ -12196,7 +12196,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 13,
-    "record": "10-2",
+    "record": "11-2",
     "linescore": [
      0,
      7,
@@ -13413,7 +13413,7 @@
     "code": "GB",
     "name": "Packers",
     "score": 33,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": [
      7,
      3,
@@ -13924,7 +13924,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 24,
-    "record": "10-2",
+    "record": "11-2",
     "linescore": [
      7,
      3,
@@ -15074,7 +15074,7 @@
    "game_id": "2026_14_BUF_GB",
    "season": 2026,
    "week": 14,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-13T20:20:00-05:00",
    "weekday": "Sunday",
    "venue": "Lambeau Field",
@@ -15093,42 +15093,52 @@
    "away": {
     "code": "BUF",
     "name": "Bills",
-    "score": null,
-    "record": "10-2",
-    "linescore": null,
+    "score": 40,
+    "record": "11-2",
+    "linescore": [
+     7,
+     6,
+     14,
+     13
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Allen",
+      "line": "256 yds, 4 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "J. Cook",
+      "line": "96 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "D. Moore",
+      "line": "7 rec, 98 yds"
      }
     }
    },
    "home": {
     "code": "GB",
     "name": "Packers",
-    "score": null,
-    "record": "7-5",
-    "linescore": null,
+    "score": 37,
+    "record": "7-6",
+    "linescore": [
+     3,
+     20,
+     7,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Love",
+      "line": "282 yds, 3 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "J. Jacobs",
+      "line": "76 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "M. Golden",
+      "line": "4 rec, 94 yds"
      }
     }
    }
@@ -15147,8 +15157,8 @@
    "spread": {
     "favorite": "Jaguars",
     "favorite_code": "JAX",
-    "line": 6.5,
-    "display": "JAX -6.5"
+    "line": 6.0,
+    "display": "JAX -6"
    },
    "total": 37.5,
    "overtime": false,
@@ -15213,7 +15223,7 @@
     "line": 12.5,
     "display": "SF -12.5"
    },
-   "total": 47.5,
+   "total": 49.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15273,10 +15283,10 @@
    "spread": {
     "favorite": "Seahawks",
     "favorite_code": "SEA",
-    "line": 8.5,
-    "display": "SEA -8.5"
+    "line": 10.5,
+    "display": "SEA -10.5"
    },
-   "total": 38.5,
+   "total": 39.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15339,7 +15349,7 @@
     "line": 2.5,
     "display": "BUF -2.5"
    },
-   "total": 53.5,
+   "total": 54.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15367,7 +15377,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": null,
-    "record": "10-2",
+    "record": "11-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15399,10 +15409,10 @@
    "spread": {
     "favorite": "Bengals",
     "favorite_code": "CIN",
-    "line": 3.0,
-    "display": "CIN -3"
+    "line": 3.5,
+    "display": "CIN -3.5"
    },
-   "total": 52.5,
+   "total": 55.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15465,7 +15475,7 @@
     "line": 13.5,
     "display": "GB -13.5"
    },
-   "total": 43.5,
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15493,7 +15503,7 @@
     "code": "GB",
     "name": "Packers",
     "score": null,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15525,8 +15535,8 @@
    "spread": {
     "favorite": "Jaguars",
     "favorite_code": "JAX",
-    "line": 1.5,
-    "display": "JAX -1.5"
+    "line": 3.0,
+    "display": "JAX -3"
    },
    "total": 47.5,
    "overtime": false,
@@ -15591,7 +15601,7 @@
     "line": 2.5,
     "display": "NYG -2.5"
    },
-   "total": 37.5,
+   "total": 39.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15654,7 +15664,7 @@
     "line": 3.0,
     "display": "PIT -3"
    },
-   "total": 40.5,
+   "total": 38.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -15780,7 +15790,7 @@
     "line": 1.5,
     "display": "TEN -1.5"
    },
-   "total": 46.5,
+   "total": 47.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -15903,10 +15913,10 @@
    "spread": {
     "favorite": "Jets",
     "favorite_code": "NYJ",
-    "line": 3.0,
-    "display": "NYJ -3"
+    "line": 3.5,
+    "display": "NYJ -3.5"
    },
-   "total": 45.5,
+   "total": 44.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15966,8 +15976,8 @@
    "spread": {
     "favorite": "Rams",
     "favorite_code": "LA",
-    "line": 6.0,
-    "display": "LA -6"
+    "line": 3.5,
+    "display": "LA -3.5"
    },
    "total": 51.5,
    "overtime": false,
@@ -16029,8 +16039,8 @@
    "spread": {
     "favorite": "Broncos",
     "favorite_code": "DEN",
-    "line": 4.5,
-    "display": "DEN -4.5"
+    "line": 5.5,
+    "display": "DEN -5.5"
    },
    "total": 44.5,
    "overtime": false,
@@ -16092,8 +16102,8 @@
    "spread": {
     "favorite": "Vikings",
     "favorite_code": "MIN",
-    "line": 3.0,
-    "display": "MIN -3"
+    "line": 3.5,
+    "display": "MIN -3.5"
    },
    "total": 46.5,
    "overtime": false,
@@ -16158,7 +16168,7 @@
     "line": 10.5,
     "display": "KC -10.5"
    },
-   "total": 39.5,
+   "total": 38.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16281,7 +16291,7 @@
     "code": "GB",
     "name": "Packers",
     "score": null,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16339,7 +16349,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": null,
-    "record": "10-2",
+    "record": "11-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17557,7 +17567,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": null,
-    "record": "10-2",
+    "record": "11-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18042,7 +18052,7 @@
     "code": "GB",
     "name": "Packers",
     "score": null,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18216,7 +18226,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": null,
-    "record": "10-2",
+    "record": "11-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18448,7 +18458,7 @@
     "code": "GB",
     "name": "Packers",
     "score": null,
-    "record": "7-5",
+    "record": "7-6",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19215,19 +19225,19 @@
    "name": "Bills",
    "conference": "AFC",
    "division": "AFC East",
-   "wins": 10,
+   "wins": 11,
    "losses": 2,
    "ties": 0,
-   "pct": 0.833,
-   "pf": 350,
-   "pa": 244,
-   "net": 106,
+   "pct": 0.846,
+   "pf": 390,
+   "pa": 281,
+   "net": 109,
    "home": "5-1",
-   "road": "5-1",
+   "road": "6-1",
    "div": "2-2",
    "conf": "7-2",
-   "streak": "L1",
-   "record": "10-2",
+   "streak": "W1",
+   "record": "11-2",
    "rank_div": 1
   },
   {
@@ -19496,18 +19506,18 @@
    "conference": "NFC",
    "division": "NFC North",
    "wins": 7,
-   "losses": 5,
+   "losses": 6,
    "ties": 0,
-   "pct": 0.583,
-   "pf": 272,
-   "pa": 267,
-   "net": 5,
-   "home": "3-2",
+   "pct": 0.538,
+   "pf": 309,
+   "pa": 307,
+   "net": 2,
+   "home": "3-3",
    "road": "4-3",
    "div": "1-3",
    "conf": "5-5",
-   "streak": "W1",
-   "record": "7-5",
+   "streak": "L1",
+   "record": "7-6",
    "rank_div": 4
   },
   {
