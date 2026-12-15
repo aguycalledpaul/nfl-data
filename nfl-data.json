@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-14T16:40:11Z",
+  "updated": "2026-12-15T13:06:49Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 14
@@ -569,7 +569,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 34,
-    "record": "8-4",
+    "record": "9-4",
     "linescore": [
      14,
      10,
@@ -642,7 +642,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 20,
-    "record": "8-4",
+    "record": "8-5",
     "linescore": [
      3,
      10,
@@ -1565,7 +1565,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 3,
-    "record": "8-4",
+    "record": "8-5",
     "linescore": [
      0,
      3,
@@ -1859,7 +1859,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 13,
-    "record": "8-4",
+    "record": "9-4",
     "linescore": [
      0,
      10,
@@ -2763,7 +2763,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 35,
-    "record": "8-4",
+    "record": "9-4",
     "linescore": [
      0,
      14,
@@ -2982,7 +2982,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 30,
-    "record": "8-4",
+    "record": "8-5",
     "linescore": [
      14,
      3,
@@ -3540,7 +3540,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 24,
-    "record": "8-4",
+    "record": "8-5",
     "linescore": [
      7,
      3,
@@ -3905,7 +3905,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 22,
-    "record": "8-4",
+    "record": "9-4",
     "linescore": [
      3,
      10,
@@ -4807,7 +4807,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 19,
-    "record": "8-4",
+    "record": "9-4",
     "linescore": [
      7,
      0,
@@ -5245,7 +5245,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 34,
-    "record": "8-4",
+    "record": "8-5",
     "linescore": [
      7,
      10,
@@ -5908,7 +5908,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 31,
-    "record": "8-4",
+    "record": "9-4",
     "linescore": [
      0,
      14,
@@ -6393,7 +6393,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 26,
-    "record": "8-4",
+    "record": "8-5",
     "linescore": [
      0,
      3,
@@ -6906,7 +6906,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 16,
-    "record": "8-4",
+    "record": "8-5",
     "linescore": [
      3,
      10,
@@ -8252,7 +8252,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 42,
-    "record": "8-4",
+    "record": "9-4",
     "linescore": [
      7,
      21,
@@ -8398,7 +8398,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 27,
-    "record": "8-4",
+    "record": "8-5",
     "linescore": [
      7,
      13,
@@ -8883,7 +8883,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 33,
-    "record": "8-4",
+    "record": "9-4",
     "linescore": [
      10,
      7,
@@ -10564,7 +10564,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 40,
-    "record": "8-4",
+    "record": "9-4",
     "linescore": [
      7,
      9,
@@ -10856,7 +10856,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 18,
-    "record": "8-4",
+    "record": "8-5",
     "linescore": [
      0,
      3,
@@ -11513,7 +11513,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 16,
-    "record": "8-4",
+    "record": "8-5",
     "linescore": [
      0,
      3,
@@ -11732,7 +11732,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 18,
-    "record": "8-4",
+    "record": "9-4",
     "linescore": [
      3,
      3,
@@ -12269,7 +12269,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 27,
-    "record": "8-4",
+    "record": "8-5",
     "linescore": [
      14,
      10,
@@ -12563,7 +12563,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 37,
-    "record": "8-4",
+    "record": "9-4",
     "linescore": [
      7,
      21,
@@ -13267,7 +13267,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": 9,
-    "record": "8-4",
+    "record": "9-4",
     "linescore": [
      6,
      3,
@@ -14023,7 +14023,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": 13,
-    "record": "8-4",
+    "record": "8-5",
     "linescore": [
      0,
      7,
@@ -15147,7 +15147,7 @@
    "game_id": "2026_14_PIT_JAX",
    "season": 2026,
    "week": 14,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-14T20:15:00-05:00",
    "weekday": "Monday",
    "venue": "EverBank Stadium",
@@ -15157,8 +15157,8 @@
    "spread": {
     "favorite": "Jaguars",
     "favorite_code": "JAX",
-    "line": 6.0,
-    "display": "JAX -6"
+    "line": 5.5,
+    "display": "JAX -5.5"
    },
    "total": 37.5,
    "overtime": false,
@@ -15166,42 +15166,52 @@
    "away": {
     "code": "PIT",
     "name": "Steelers",
-    "score": null,
-    "record": "8-4",
-    "linescore": null,
+    "score": 9,
+    "record": "8-5",
+    "linescore": [
+     3,
+     3,
+     3,
+     0
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "M. Rudolph",
+      "line": "231 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "J. Warren",
+      "line": "42 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "D. Metcalf",
+      "line": "3 rec, 91 yds"
      }
     }
    },
    "home": {
     "code": "JAX",
     "name": "Jaguars",
-    "score": null,
-    "record": "8-4",
-    "linescore": null,
+    "score": 27,
+    "record": "9-4",
+    "linescore": [
+     3,
+     14,
+     3,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "T. Lawrence",
+      "line": "175 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "B. Tuten",
+      "line": "79 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Meyers",
+      "line": "9 rec, 88 yds"
      }
     }
    }
@@ -15220,8 +15230,8 @@
    "spread": {
     "favorite": "49ers",
     "favorite_code": "SF",
-    "line": 12.5,
-    "display": "SF -12.5"
+    "line": 11.5,
+    "display": "SF -11.5"
    },
    "total": 49.5,
    "overtime": false,
@@ -15283,8 +15293,8 @@
    "spread": {
     "favorite": "Seahawks",
     "favorite_code": "SEA",
-    "line": 10.5,
-    "display": "SEA -10.5"
+    "line": 11.5,
+    "display": "SEA -11.5"
    },
    "total": 39.5,
    "overtime": false,
@@ -15349,7 +15359,7 @@
     "line": 2.5,
     "display": "BUF -2.5"
    },
-   "total": 54.5,
+   "total": 56.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15475,7 +15485,7 @@
     "line": 13.5,
     "display": "GB -13.5"
    },
-   "total": 42.5,
+   "total": 43.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15533,19 +15543,19 @@
    "network": "",
    "recap_url": "",
    "spread": {
-    "favorite": "Jaguars",
-    "favorite_code": "JAX",
-    "line": 3.0,
-    "display": "JAX -3"
+    "favorite": "Texans",
+    "favorite_code": "HOU",
+    "line": 1.5,
+    "display": "HOU -1.5"
    },
-   "total": 47.5,
+   "total": 45.5,
    "overtime": false,
    "div_game": true,
    "away": {
     "code": "JAX",
     "name": "Jaguars",
     "score": null,
-    "record": "8-4",
+    "record": "9-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15661,8 +15671,8 @@
    "spread": {
     "favorite": "Steelers",
     "favorite_code": "PIT",
-    "line": 3.0,
-    "display": "PIT -3"
+    "line": 2.5,
+    "display": "PIT -2.5"
    },
    "total": 38.5,
    "overtime": false,
@@ -15692,7 +15702,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": null,
-    "record": "8-4",
+    "record": "8-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15727,7 +15737,7 @@
     "line": 6.5,
     "display": "TB -6.5"
    },
-   "total": 44.5,
+   "total": 42.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -15785,12 +15795,12 @@
    "network": "",
    "recap_url": "",
    "spread": {
-    "favorite": "Titans",
-    "favorite_code": "TEN",
+    "favorite": "Colts",
+    "favorite_code": "IND",
     "line": 1.5,
-    "display": "TEN -1.5"
+    "display": "IND -1.5"
    },
-   "total": 47.5,
+   "total": 48.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -15850,10 +15860,10 @@
    "spread": {
     "favorite": "Commanders",
     "favorite_code": "WAS",
-    "line": 6.0,
-    "display": "WAS -6"
+    "line": 5.5,
+    "display": "WAS -5.5"
    },
-   "total": 40.5,
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15916,7 +15926,7 @@
     "line": 3.5,
     "display": "NYJ -3.5"
    },
-   "total": 44.5,
+   "total": 43.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16039,10 +16049,10 @@
    "spread": {
     "favorite": "Broncos",
     "favorite_code": "DEN",
-    "line": 5.5,
-    "display": "DEN -5.5"
+    "line": 6.5,
+    "display": "DEN -6.5"
    },
-   "total": 44.5,
+   "total": 45.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -16105,7 +16115,7 @@
     "line": 3.5,
     "display": "MIN -3.5"
    },
-   "total": 46.5,
+   "total": 45.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -16447,6 +16457,122 @@
    }
   },
   {
+   "game_id": "2026_16_CIN_IND",
+   "season": 2026,
+   "week": 16,
+   "status": "scheduled",
+   "kickoff": "2026-12-26T16:30:00-05:00",
+   "weekday": "Saturday",
+   "venue": "Lucas Oil Stadium",
+   "roof": null,
+   "network": "",
+   "recap_url": "",
+   "spread": null,
+   "total": null,
+   "overtime": false,
+   "div_game": false,
+   "away": {
+    "code": "CIN",
+    "name": "Bengals",
+    "score": null,
+    "record": "9-4",
+    "linescore": null,
+    "leaders": {
+     "passing": {
+      "player": "",
+      "line": ""
+     },
+     "rushing": {
+      "player": "",
+      "line": ""
+     },
+     "receiving": {
+      "player": "",
+      "line": ""
+     }
+    }
+   },
+   "home": {
+    "code": "IND",
+    "name": "Colts",
+    "score": null,
+    "record": "4-9",
+    "linescore": null,
+    "leaders": {
+     "passing": {
+      "player": "",
+      "line": ""
+     },
+     "rushing": {
+      "player": "",
+      "line": ""
+     },
+     "receiving": {
+      "player": "",
+      "line": ""
+     }
+    }
+   }
+  },
+  {
+   "game_id": "2026_16_WAS_MIN",
+   "season": 2026,
+   "week": 16,
+   "status": "scheduled",
+   "kickoff": "2026-12-26T20:00:00-05:00",
+   "weekday": "Saturday",
+   "venue": "U.S. Bank Stadium",
+   "roof": "dome",
+   "network": "",
+   "recap_url": "",
+   "spread": null,
+   "total": null,
+   "overtime": false,
+   "div_game": false,
+   "away": {
+    "code": "WAS",
+    "name": "Commanders",
+    "score": null,
+    "record": "6-6-1",
+    "linescore": null,
+    "leaders": {
+     "passing": {
+      "player": "",
+      "line": ""
+     },
+     "rushing": {
+      "player": "",
+      "line": ""
+     },
+     "receiving": {
+      "player": "",
+      "line": ""
+     }
+    }
+   },
+   "home": {
+    "code": "MIN",
+    "name": "Vikings",
+    "score": null,
+    "record": "10-3",
+    "linescore": null,
+    "leaders": {
+     "passing": {
+      "player": "",
+      "line": ""
+     },
+     "rushing": {
+      "player": "",
+      "line": ""
+     },
+     "receiving": {
+      "player": "",
+      "line": ""
+     }
+    }
+   }
+  },
+  {
    "game_id": "2026_16_TB_ATL",
    "season": 2026,
    "week": 16,
@@ -16563,64 +16689,6 @@
    }
   },
   {
-   "game_id": "2026_16_CIN_IND",
-   "season": 2026,
-   "week": 16,
-   "status": "scheduled",
-   "kickoff": "2026-12-27T13:00:00-05:00",
-   "weekday": "Sunday",
-   "venue": "Lucas Oil Stadium",
-   "roof": null,
-   "network": "",
-   "recap_url": "",
-   "spread": null,
-   "total": null,
-   "overtime": false,
-   "div_game": false,
-   "away": {
-    "code": "CIN",
-    "name": "Bengals",
-    "score": null,
-    "record": "9-4",
-    "linescore": null,
-    "leaders": {
-     "passing": {
-      "player": "",
-      "line": ""
-     },
-     "rushing": {
-      "player": "",
-      "line": ""
-     },
-     "receiving": {
-      "player": "",
-      "line": ""
-     }
-    }
-   },
-   "home": {
-    "code": "IND",
-    "name": "Colts",
-    "score": null,
-    "record": "4-9",
-    "linescore": null,
-    "leaders": {
-     "passing": {
-      "player": "",
-      "line": ""
-     },
-     "rushing": {
-      "player": "",
-      "line": ""
-     },
-     "receiving": {
-      "player": "",
-      "line": ""
-     }
-    }
-   }
-  },
-  {
    "game_id": "2026_16_LAC_MIA",
    "season": 2026,
    "week": 16,
@@ -16661,64 +16729,6 @@
     "name": "Dolphins",
     "score": null,
     "record": "1-12",
-    "linescore": null,
-    "leaders": {
-     "passing": {
-      "player": "",
-      "line": ""
-     },
-     "rushing": {
-      "player": "",
-      "line": ""
-     },
-     "receiving": {
-      "player": "",
-      "line": ""
-     }
-    }
-   }
-  },
-  {
-   "game_id": "2026_16_WAS_MIN",
-   "season": 2026,
-   "week": 16,
-   "status": "scheduled",
-   "kickoff": "2026-12-27T13:00:00-05:00",
-   "weekday": "Sunday",
-   "venue": "U.S. Bank Stadium",
-   "roof": "dome",
-   "network": "",
-   "recap_url": "",
-   "spread": null,
-   "total": null,
-   "overtime": false,
-   "div_game": false,
-   "away": {
-    "code": "WAS",
-    "name": "Commanders",
-    "score": null,
-    "record": "6-6-1",
-    "linescore": null,
-    "leaders": {
-     "passing": {
-      "player": "",
-      "line": ""
-     },
-     "rushing": {
-      "player": "",
-      "line": ""
-     },
-     "receiving": {
-      "player": "",
-      "line": ""
-     }
-    }
-   },
-   "home": {
-    "code": "MIN",
-    "name": "Vikings",
-    "score": null,
-    "record": "10-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16892,7 +16902,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": null,
-    "record": "8-4",
+    "record": "8-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17045,7 +17055,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": null,
-    "record": "8-4",
+    "record": "9-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17472,7 +17482,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": null,
-    "record": "8-4",
+    "record": "9-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17799,7 +17809,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": null,
-    "record": "8-4",
+    "record": "8-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18147,7 +18157,7 @@
     "code": "PIT",
     "name": "Steelers",
     "score": null,
-    "record": "8-4",
+    "record": "8-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18553,7 +18563,7 @@
     "code": "JAX",
     "name": "Jaguars",
     "score": null,
-    "record": "8-4",
+    "record": "9-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19285,19 +19295,19 @@
    "name": "Jaguars",
    "conference": "AFC",
    "division": "AFC South",
-   "wins": 8,
+   "wins": 9,
    "losses": 4,
    "ties": 0,
-   "pct": 0.667,
-   "pf": 333,
-   "pa": 214,
-   "net": 119,
-   "home": "5-1",
+   "pct": 0.692,
+   "pf": 360,
+   "pa": 223,
+   "net": 137,
+   "home": "6-1",
    "road": "3-3",
    "div": "3-1",
-   "conf": "7-2",
-   "streak": "L1",
-   "record": "8-4",
+   "conf": "8-2",
+   "streak": "W1",
+   "record": "9-4",
    "rank_div": 1
   },
   {
@@ -19326,18 +19336,18 @@
    "conference": "AFC",
    "division": "AFC North",
    "wins": 8,
-   "losses": 4,
+   "losses": 5,
    "ties": 0,
-   "pct": 0.667,
-   "pf": 254,
-   "pa": 216,
-   "net": 38,
+   "pct": 0.615,
+   "pf": 263,
+   "pa": 243,
+   "net": 20,
    "home": "6-0",
-   "road": "2-4",
+   "road": "2-5",
    "div": "2-2",
-   "conf": "5-3",
-   "streak": "W2",
-   "record": "8-4",
+   "conf": "5-4",
+   "streak": "L1",
+   "record": "8-5",
    "rank_div": 2
   },
   {
