@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T13:06:49Z",
+  "updated": "2026-12-16T03:49:46Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 14
@@ -15230,10 +15230,10 @@
    "spread": {
     "favorite": "49ers",
     "favorite_code": "SF",
-    "line": 11.5,
-    "display": "SF -11.5"
+    "line": 10.5,
+    "display": "SF -10.5"
    },
-   "total": 49.5,
+   "total": 50.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15485,7 +15485,7 @@
     "line": 13.5,
     "display": "GB -13.5"
    },
-   "total": 43.5,
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15545,10 +15545,10 @@
    "spread": {
     "favorite": "Texans",
     "favorite_code": "HOU",
-    "line": 1.5,
-    "display": "HOU -1.5"
+    "line": 3.5,
+    "display": "HOU -3.5"
    },
-   "total": 45.5,
+   "total": 42.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -15608,10 +15608,10 @@
    "spread": {
     "favorite": "Giants",
     "favorite_code": "NYG",
-    "line": 2.5,
-    "display": "NYG -2.5"
+    "line": 3.0,
+    "display": "NYG -3"
    },
-   "total": 39.5,
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15795,10 +15795,10 @@
    "network": "",
    "recap_url": "",
    "spread": {
-    "favorite": "Colts",
-    "favorite_code": "IND",
+    "favorite": "Titans",
+    "favorite_code": "TEN",
     "line": 1.5,
-    "display": "IND -1.5"
+    "display": "TEN -1.5"
    },
    "total": 48.5,
    "overtime": false,
@@ -15923,8 +15923,8 @@
    "spread": {
     "favorite": "Jets",
     "favorite_code": "NYJ",
-    "line": 3.5,
-    "display": "NYJ -3.5"
+    "line": 4.5,
+    "display": "NYJ -4.5"
    },
    "total": 43.5,
    "overtime": false,
@@ -16112,8 +16112,8 @@
    "spread": {
     "favorite": "Vikings",
     "favorite_code": "MIN",
-    "line": 3.5,
-    "display": "MIN -3.5"
+    "line": 4.5,
+    "display": "MIN -4.5"
    },
    "total": 45.5,
    "overtime": false,
@@ -16235,8 +16235,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Texans",
+    "favorite_code": "HOU",
+    "line": 6.5,
+    "display": "HOU -6.5"
+   },
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16293,8 +16298,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Bears",
+    "favorite_code": "CHI",
+    "line": 4.5,
+    "display": "CHI -4.5"
+   },
+   "total": 49.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -16351,8 +16361,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Bills",
+    "favorite_code": "BUF",
+    "line": 2.5,
+    "display": "BUF -2.5"
+   },
+   "total": 48.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16409,8 +16424,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Seahawks",
+    "favorite_code": "SEA",
+    "line": 4.5,
+    "display": "SEA -4.5"
+   },
+   "total": 40.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -16467,8 +16487,13 @@
    "roof": null,
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Bengals",
+    "favorite_code": "CIN",
+    "line": 7.5,
+    "display": "CIN -7.5"
+   },
+   "total": 51.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16525,8 +16550,13 @@
    "roof": "dome",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Vikings",
+    "favorite_code": "MIN",
+    "line": 6.5,
+    "display": "MIN -6.5"
+   },
+   "total": 43.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16583,8 +16613,13 @@
    "roof": null,
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Buccaneers",
+    "favorite_code": "TB",
+    "line": 3.5,
+    "display": "TB -3.5"
+   },
+   "total": 43.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -16641,8 +16676,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Ravens",
+    "favorite_code": "BAL",
+    "line": 2.5,
+    "display": "BAL -2.5"
+   },
+   "total": 42.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -16699,8 +16739,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Chargers",
+    "favorite_code": "LAC",
+    "line": 3.5,
+    "display": "LAC -3.5"
+   },
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16757,8 +16802,13 @@
    "roof": "dome",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Saints",
+    "favorite_code": "NO",
+    "line": 3.5,
+    "display": "NO -3.5"
+   },
+   "total": 43.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16815,8 +16865,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Jets",
+    "favorite_code": "NYJ",
+    "line": 2.5,
+    "display": "NYJ -2.5"
+   },
+   "total": 41.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -16873,8 +16928,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Steelers",
+    "favorite_code": "PIT",
+    "line": 1.5,
+    "display": "PIT -1.5"
+   },
+   "total": 43.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16931,8 +16991,13 @@
    "roof": "dome",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Raiders",
+    "favorite_code": "LV",
+    "line": 2.5,
+    "display": "LV -2.5"
+   },
+   "total": 49.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16989,8 +17054,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "49ers",
+    "favorite_code": "SF",
+    "line": 2.5,
+    "display": "SF -2.5"
+   },
+   "total": 48.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -17047,8 +17117,13 @@
    "roof": null,
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Jaguars",
+    "favorite_code": "JAX",
+    "line": 3.5,
+    "display": "JAX -3.5"
+   },
+   "total": 54.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -17105,8 +17180,13 @@
    "roof": "dome",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Lions",
+    "favorite_code": "DET",
+    "line": 6.5,
+    "display": "DET -6.5"
+   },
+   "total": 49.5,
    "overtime": false,
    "div_game": false,
    "away": {
