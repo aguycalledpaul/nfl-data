@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T03:26:44Z",
+  "updated": "2026-12-18T10:13:31Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 15
@@ -103,7 +103,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 27,
-    "record": "12-1",
+    "record": "13-1",
     "linescore": [
      3,
      7,
@@ -788,7 +788,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 14,
-    "record": "2-11",
+    "record": "2-12",
     "linescore": [
      7,
      0,
@@ -1958,7 +1958,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 14,
-    "record": "2-11",
+    "record": "2-12",
     "linescore": [
      0,
      7,
@@ -2177,7 +2177,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 35,
-    "record": "12-1",
+    "record": "13-1",
     "linescore": [
      7,
      7,
@@ -2445,7 +2445,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 16,
-    "record": "2-11",
+    "record": "2-12",
     "linescore": [
      10,
      0,
@@ -3128,7 +3128,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 36,
-    "record": "12-1",
+    "record": "13-1",
     "linescore": [
      7,
      10,
@@ -4416,7 +4416,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 23,
-    "record": "2-11",
+    "record": "2-12",
     "linescore": [
      3,
      3,
@@ -4515,7 +4515,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 24,
-    "record": "12-1",
+    "record": "13-1",
     "linescore": [
      0,
      3,
@@ -5464,7 +5464,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 17,
-    "record": "2-11",
+    "record": "2-12",
     "linescore": [
      0,
      3,
@@ -5584,7 +5584,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 32,
-    "record": "12-1",
+    "record": "13-1",
     "linescore": [
      7,
      14,
@@ -6541,7 +6541,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 6,
-    "record": "2-11",
+    "record": "2-12",
     "linescore": [
      3,
      0,
@@ -6786,7 +6786,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 23,
-    "record": "12-1",
+    "record": "13-1",
     "linescore": [
      13,
      7,
@@ -6979,7 +6979,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 20,
-    "record": "12-1",
+    "record": "13-1",
     "linescore": [
      7,
      7,
@@ -8518,7 +8518,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 9,
-    "record": "2-11",
+    "record": "2-12",
     "linescore": [
      3,
      6,
@@ -9568,7 +9568,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 22,
-    "record": "2-11",
+    "record": "2-12",
     "linescore": [
      3,
      6,
@@ -9787,7 +9787,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 38,
-    "record": "12-1",
+    "record": "13-1",
     "linescore": [
      14,
      7,
@@ -10783,7 +10783,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 46,
-    "record": "12-1",
+    "record": "13-1",
     "linescore": [
      7,
      10,
@@ -10929,7 +10929,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 23,
-    "record": "2-11",
+    "record": "2-12",
     "linescore": [
      10,
      7,
@@ -11612,7 +11612,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 24,
-    "record": "2-11",
+    "record": "2-12",
     "linescore": [
      3,
      7,
@@ -11831,7 +11831,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 35,
-    "record": "12-1",
+    "record": "13-1",
     "linescore": [
      7,
      21,
@@ -12782,7 +12782,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 10,
-    "record": "2-11",
+    "record": "2-12",
     "linescore": [
      7,
      0,
@@ -12928,7 +12928,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 20,
-    "record": "12-1",
+    "record": "13-1",
     "linescore": [
      3,
      0,
@@ -13486,7 +13486,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 33,
-    "record": "12-1",
+    "record": "13-1",
     "linescore": [
      6,
      14,
@@ -13559,7 +13559,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 12,
-    "record": "2-11",
+    "record": "2-12",
     "linescore": [
      3,
      0,
@@ -14875,7 +14875,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": 41,
-    "record": "2-11",
+    "record": "2-12",
     "linescore": [
      14,
      7,
@@ -15047,7 +15047,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 27,
-    "record": "12-1",
+    "record": "13-1",
     "linescore": [
      7,
      10,
@@ -15220,7 +15220,7 @@
    "game_id": "2026_15_SF_LAC",
    "season": 2026,
    "week": 15,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-17T20:15:00-05:00",
    "weekday": "Thursday",
    "venue": "SoFi Stadium",
@@ -15239,42 +15239,52 @@
    "away": {
     "code": "SF",
     "name": "49ers",
-    "score": null,
-    "record": "12-1",
-    "linescore": null,
+    "score": 31,
+    "record": "13-1",
+    "linescore": [
+     14,
+     7,
+     7,
+     3
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "B. Purdy",
+      "line": "327 yds, 3 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "C. McCaffrey",
+      "line": "39 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "C. McCaffrey",
+      "line": "7 rec, 113 yds"
      }
     }
    },
    "home": {
     "code": "LAC",
     "name": "Chargers",
-    "score": null,
-    "record": "2-11",
-    "linescore": null,
+    "score": 21,
+    "record": "2-12",
+    "linescore": [
+     7,
+     0,
+     0,
+     14
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Herbert",
+      "line": "291 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "O. Hampton",
+      "line": "44 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "Q. Johnston",
+      "line": "6 rec, 62 yds"
      }
     }
    }
@@ -16739,15 +16749,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Chargers",
+    "favorite_code": "LAC",
+    "line": 3.5,
+    "display": "LAC -3.5"
+   },
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "LAC",
     "name": "Chargers",
     "score": null,
-    "record": "2-11",
+    "record": "2-12",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17049,15 +17064,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "49ers",
+    "favorite_code": "SF",
+    "line": 2.5,
+    "display": "SF -2.5"
+   },
+   "total": 48.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "SF",
     "name": "49ers",
     "score": null,
-    "record": "12-1",
+    "record": "13-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17610,7 +17630,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": null,
-    "record": "2-11",
+    "record": "2-12",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18074,7 +18094,7 @@
     "code": "SF",
     "name": "49ers",
     "score": null,
-    "record": "12-1",
+    "record": "13-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18169,7 +18189,7 @@
     "code": "SF",
     "name": "49ers",
     "score": null,
-    "record": "12-1",
+    "record": "13-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18459,7 +18479,7 @@
     "code": "LAC",
     "name": "Chargers",
     "score": null,
-    "record": "2-11",
+    "record": "2-12",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19145,19 +19165,19 @@
    "name": "49ers",
    "conference": "NFC",
    "division": "NFC West",
-   "wins": 12,
+   "wins": 13,
    "losses": 1,
    "ties": 0,
-   "pct": 0.923,
-   "pf": 396,
-   "pa": 258,
-   "net": 138,
+   "pct": 0.929,
+   "pf": 427,
+   "pa": 279,
+   "net": 148,
    "home": "8-0",
-   "road": "4-1",
+   "road": "5-1",
    "div": "5-0",
    "conf": "9-1",
-   "streak": "W6",
-   "record": "12-1",
+   "streak": "W7",
+   "record": "13-1",
    "rank_div": 1
   },
   {
@@ -19486,18 +19506,18 @@
    "conference": "AFC",
    "division": "AFC West",
    "wins": 2,
-   "losses": 11,
+   "losses": 12,
    "ties": 0,
-   "pct": 0.154,
-   "pf": 231,
-   "pa": 339,
-   "net": -108,
-   "home": "0-6",
+   "pct": 0.143,
+   "pf": 252,
+   "pa": 370,
+   "net": -118,
+   "home": "0-7",
    "road": "2-5",
    "div": "1-3",
    "conf": "2-7",
-   "streak": "W1",
-   "record": "2-11",
+   "streak": "L1",
+   "record": "2-12",
    "rank_div": 4
   },
   {
