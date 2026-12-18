@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T10:13:31Z",
+  "updated": "2026-12-18T16:34:12Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 15
@@ -15555,10 +15555,10 @@
    "spread": {
     "favorite": "Texans",
     "favorite_code": "HOU",
-    "line": 3.0,
-    "display": "HOU -3"
+    "line": 3.5,
+    "display": "HOU -3.5"
    },
-   "total": 41.5,
+   "total": 40.5,
    "overtime": false,
    "div_game": true,
    "away": {
