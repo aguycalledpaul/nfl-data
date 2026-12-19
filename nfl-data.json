@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T11:17:55Z",
+  "updated": "2026-12-19T16:20:13Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 15
@@ -15369,7 +15369,7 @@
     "line": 3.0,
     "display": "BUF -3"
    },
-   "total": 55.5,
+   "total": 56.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -15558,7 +15558,7 @@
     "line": 3.5,
     "display": "HOU -3.5"
    },
-   "total": 40.5,
+   "total": 39.5,
    "overtime": false,
    "div_game": true,
    "away": {
