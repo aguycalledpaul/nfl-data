@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T20:54:47Z",
+  "updated": "2026-12-19T00:01:31Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 15
@@ -15492,8 +15492,8 @@
    "spread": {
     "favorite": "Packers",
     "favorite_code": "GB",
-    "line": 13.5,
-    "display": "GB -13.5"
+    "line": 14.0,
+    "display": "GB -14"
    },
    "total": 42.5,
    "overtime": false,
@@ -16941,8 +16941,8 @@
    "spread": {
     "favorite": "Steelers",
     "favorite_code": "PIT",
-    "line": 2.5,
-    "display": "PIT -2.5"
+    "line": 1.5,
+    "display": "PIT -1.5"
    },
    "total": 43.5,
    "overtime": false,
