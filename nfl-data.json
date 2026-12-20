@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T07:26:33Z",
+  "updated": "2026-12-20T13:58:23Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 15
@@ -15449,8 +15449,8 @@
    "spread": {
     "favorite": "Bengals",
     "favorite_code": "CIN",
-    "line": 3.0,
-    "display": "CIN -3"
+    "line": 3.5,
+    "display": "CIN -3.5"
    },
    "total": 55.5,
    "overtime": false,
@@ -15575,8 +15575,8 @@
    "spread": {
     "favorite": "Texans",
     "favorite_code": "HOU",
-    "line": 4.5,
-    "display": "HOU -4.5"
+    "line": 3.5,
+    "display": "HOU -3.5"
    },
    "total": 40.5,
    "overtime": false,
@@ -15638,8 +15638,8 @@
    "spread": {
     "favorite": "Giants",
     "favorite_code": "NYG",
-    "line": 2.5,
-    "display": "NYG -2.5"
+    "line": 3.0,
+    "display": "NYG -3"
    },
    "total": 41.5,
    "overtime": false,
@@ -15704,7 +15704,7 @@
     "line": 2.5,
     "display": "PIT -2.5"
    },
-   "total": 40.5,
+   "total": 38.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -15764,10 +15764,10 @@
    "spread": {
     "favorite": "Buccaneers",
     "favorite_code": "TB",
-    "line": 7.0,
-    "display": "TB -7"
+    "line": 6.5,
+    "display": "TB -6.5"
    },
-   "total": 42.5,
+   "total": 43.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -15825,12 +15825,12 @@
    "network": "",
    "recap_url": "",
    "spread": {
-    "favorite": "Colts",
-    "favorite_code": "IND",
+    "favorite": "Titans",
+    "favorite_code": "TEN",
     "line": 1.5,
-    "display": "IND -1.5"
+    "display": "TEN -1.5"
    },
-   "total": 48.5,
+   "total": 46.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -15893,7 +15893,7 @@
     "line": 5.5,
     "display": "WAS -5.5"
    },
-   "total": 41.5,
+   "total": 43.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16079,8 +16079,8 @@
    "spread": {
     "favorite": "Broncos",
     "favorite_code": "DEN",
-    "line": 7.0,
-    "display": "DEN -7"
+    "line": 6.5,
+    "display": "DEN -6.5"
    },
    "total": 45.5,
    "overtime": false,
@@ -16145,7 +16145,7 @@
     "line": 4.5,
     "display": "MIN -4.5"
    },
-   "total": 44.5,
+   "total": 45.5,
    "overtime": false,
    "div_game": true,
    "away": {
