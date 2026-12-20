@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T22:52:29Z",
+  "updated": "2026-12-20T01:35:07Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 15
@@ -56,7 +56,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 13,
-    "record": "8-5",
+    "record": "9-5",
     "linescore": [
      0,
      0,
@@ -1007,7 +1007,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 24,
-    "record": "4-9",
+    "record": "4-10",
     "linescore": [
      0,
      14,
@@ -1786,7 +1786,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 24,
-    "record": "4-9",
+    "record": "4-10",
     "linescore": [
      0,
      14,
@@ -2005,7 +2005,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 31,
-    "record": "8-5",
+    "record": "9-5",
     "linescore": [
      7,
      0,
@@ -3029,7 +3029,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 31,
-    "record": "8-5",
+    "record": "9-5",
     "linescore": [
      0,
      10,
@@ -3467,7 +3467,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 7,
-    "record": "4-9",
+    "record": "4-10",
     "linescore": [
      0,
      7,
@@ -4150,7 +4150,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 20,
-    "record": "4-9",
+    "record": "4-10",
     "linescore": [
      3,
      17,
@@ -4442,7 +4442,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 30,
-    "record": "8-5",
+    "record": "9-5",
     "linescore": [
      7,
      13,
@@ -4781,7 +4781,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 17,
-    "record": "4-9",
+    "record": "4-10",
     "linescore": [
      0,
      14,
@@ -5610,7 +5610,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 29,
-    "record": "8-5",
+    "record": "9-5",
     "linescore": [
      7,
      6,
@@ -5807,7 +5807,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 14,
-    "record": "8-5",
+    "record": "9-5",
     "linescore": [
      3,
      0,
@@ -6346,7 +6346,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 14,
-    "record": "4-9",
+    "record": "4-10",
     "linescore": [
      0,
      7,
@@ -7737,7 +7737,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 20,
-    "record": "8-5",
+    "record": "9-5",
     "linescore": [
      0,
      10,
@@ -7810,7 +7810,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 21,
-    "record": "4-9",
+    "record": "4-10",
     "linescore": [
      7,
      7,
@@ -8737,7 +8737,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 10,
-    "record": "4-9",
+    "record": "4-10",
     "linescore": [
      10,
      0,
@@ -8836,7 +8836,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 17,
-    "record": "8-5",
+    "record": "9-5",
     "linescore": [
      0,
      9,
@@ -9422,7 +9422,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 11,
-    "record": "4-9",
+    "record": "4-10",
     "linescore": [
      8,
      0,
@@ -9714,7 +9714,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 17,
-    "record": "8-5",
+    "record": "9-5",
     "linescore": [
      0,
      14,
@@ -10710,7 +10710,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 21,
-    "record": "8-5",
+    "record": "9-5",
     "linescore": [
      7,
      0,
@@ -11539,7 +11539,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 19,
-    "record": "4-9",
+    "record": "4-10",
     "linescore": [
      13,
      0,
@@ -12097,7 +12097,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 39,
-    "record": "4-9",
+    "record": "4-10",
     "linescore": [
      0,
      10,
@@ -12902,7 +12902,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 17,
-    "record": "8-5",
+    "record": "9-5",
     "linescore": [
      0,
      17,
@@ -13705,7 +13705,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 38,
-    "record": "4-9",
+    "record": "4-10",
     "linescore": [
      7,
      21,
@@ -14096,7 +14096,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 36,
-    "record": "8-5",
+    "record": "9-5",
     "linescore": [
      14,
      16,
@@ -14753,7 +14753,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 0,
-    "record": "4-9",
+    "record": "4-10",
     "linescore": [
      0,
      0,
@@ -14974,7 +14974,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 38,
-    "record": "8-5",
+    "record": "9-5",
     "linescore": [
      7,
      10,
@@ -15293,7 +15293,7 @@
    "game_id": "2026_15_SEA_PHI",
    "season": 2026,
    "week": 15,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-19T17:00:00-05:00",
    "weekday": "Saturday",
    "venue": "Lincoln Financial Field",
@@ -15312,8 +15312,8 @@
    "away": {
     "code": "SEA",
     "name": "Seahawks",
-    "score": null,
-    "record": "8-5",
+    "score": 25,
+    "record": "9-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15333,8 +15333,8 @@
    "home": {
     "code": "PHI",
     "name": "Eagles",
-    "score": null,
-    "record": "4-9",
+    "score": 17,
+    "record": "4-10",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -15936,7 +15936,7 @@
     "line": 4.5,
     "display": "NYJ -4.5"
    },
-   "total": 43.5,
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16274,7 +16274,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": null,
-    "record": "4-9",
+    "record": "4-10",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16372,7 +16372,7 @@
     "line": 2.5,
     "display": "BUF -2.5"
    },
-   "total": 47.5,
+   "total": 48.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16458,7 +16458,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": null,
-    "record": "8-5",
+    "record": "9-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17367,7 +17367,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": null,
-    "record": "8-5",
+    "record": "9-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18063,7 +18063,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": null,
-    "record": "4-9",
+    "record": "4-10",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18759,7 +18759,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": null,
-    "record": "8-5",
+    "record": "9-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18991,7 +18991,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": null,
-    "record": "4-9",
+    "record": "4-10",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19095,19 +19095,19 @@
    "name": "Seahawks",
    "conference": "NFC",
    "division": "NFC West",
-   "wins": 8,
+   "wins": 9,
    "losses": 5,
    "ties": 0,
-   "pct": 0.615,
-   "pf": 314,
-   "pa": 215,
-   "net": 99,
+   "pct": 0.643,
+   "pf": 339,
+   "pa": 232,
+   "net": 107,
    "home": "6-2",
-   "road": "2-3",
+   "road": "3-3",
    "div": "2-2",
-   "conf": "4-4",
-   "streak": "W2",
-   "record": "8-5",
+   "conf": "5-4",
+   "streak": "W3",
+   "record": "9-5",
    "rank_div": 2
   },
   {
@@ -19616,18 +19616,18 @@
    "conference": "NFC",
    "division": "NFC East",
    "wins": 4,
-   "losses": 9,
+   "losses": 10,
    "ties": 0,
-   "pct": 0.308,
-   "pf": 244,
-   "pa": 341,
-   "net": -97,
-   "home": "2-5",
+   "pct": 0.286,
+   "pf": 261,
+   "pa": 366,
+   "net": -105,
+   "home": "2-6",
    "road": "2-4",
    "div": "2-3",
-   "conf": "2-7",
-   "streak": "L2",
-   "record": "4-9",
+   "conf": "2-8",
+   "streak": "L3",
+   "record": "4-10",
    "rank_div": 4
   },
   {
