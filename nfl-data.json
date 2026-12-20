@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T01:35:07Z",
+  "updated": "2026-12-20T07:26:33Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 15
@@ -176,7 +176,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 59,
-    "record": "11-2",
+    "record": "11-3",
     "linescore": [
      14,
      17,
@@ -397,7 +397,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 36,
-    "record": "11-2",
+    "record": "12-2",
     "linescore": [
      3,
      21,
@@ -1226,7 +1226,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 41,
-    "record": "11-2",
+    "record": "12-2",
     "linescore": [
      14,
      13,
@@ -1445,7 +1445,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 3,
-    "record": "11-2",
+    "record": "11-3",
     "linescore": [
      3,
      0,
@@ -2471,7 +2471,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 24,
-    "record": "11-2",
+    "record": "12-2",
     "linescore": [
      0,
      10,
@@ -3493,7 +3493,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 27,
-    "record": "11-2",
+    "record": "11-3",
     "linescore": [
      7,
      3,
@@ -3785,7 +3785,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 26,
-    "record": "11-2",
+    "record": "12-2",
     "linescore": [
      0,
      17,
@@ -3858,7 +3858,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 23,
-    "record": "11-2",
+    "record": "11-3",
     "linescore": [
      7,
      6,
@@ -4854,7 +4854,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 7,
-    "record": "11-2",
+    "record": "11-3",
     "linescore": [
      0,
      7,
@@ -5732,7 +5732,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 37,
-    "record": "11-2",
+    "record": "12-2",
     "linescore": [
      6,
      7,
@@ -5955,7 +5955,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 31,
-    "record": "11-2",
+    "record": "11-3",
     "linescore": [
      14,
      7,
@@ -6614,7 +6614,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 33,
-    "record": "11-2",
+    "record": "12-2",
     "linescore": [
      3,
      10,
@@ -6859,7 +6859,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 30,
-    "record": "11-2",
+    "record": "11-3",
     "linescore": [
      10,
      10,
@@ -7956,7 +7956,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 36,
-    "record": "11-2",
+    "record": "12-2",
     "linescore": [
      10,
      6,
@@ -8810,7 +8810,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 34,
-    "record": "11-2",
+    "record": "11-3",
     "linescore": [
      7,
      6,
@@ -9860,7 +9860,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 27,
-    "record": "11-2",
+    "record": "11-3",
     "linescore": [
      14,
      3,
@@ -9907,7 +9907,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 23,
-    "record": "11-2",
+    "record": "12-2",
     "linescore": [
      3,
      7,
@@ -10491,7 +10491,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 31,
-    "record": "11-2",
+    "record": "12-2",
     "linescore": [
      7,
      3,
@@ -11101,7 +11101,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 26,
-    "record": "11-2",
+    "record": "12-2",
     "linescore": [
      6,
      14,
@@ -11247,7 +11247,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 21,
-    "record": "11-2",
+    "record": "11-3",
     "linescore": [
      3,
      13,
@@ -12024,7 +12024,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 39,
-    "record": "11-2",
+    "record": "11-3",
     "linescore": [
      0,
      10,
@@ -12196,7 +12196,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 13,
-    "record": "11-2",
+    "record": "12-2",
     "linescore": [
      0,
      7,
@@ -13293,7 +13293,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 27,
-    "record": "11-2",
+    "record": "11-3",
     "linescore": [
      0,
      10,
@@ -13924,7 +13924,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 24,
-    "record": "11-2",
+    "record": "12-2",
     "linescore": [
      7,
      3,
@@ -14581,7 +14581,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": 29,
-    "record": "11-2",
+    "record": "11-3",
     "linescore": [
      10,
      9,
@@ -15094,7 +15094,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 40,
-    "record": "11-2",
+    "record": "12-2",
     "linescore": [
      7,
      6,
@@ -15314,19 +15314,24 @@
     "name": "Seahawks",
     "score": 25,
     "record": "9-5",
-    "linescore": null,
+    "linescore": [
+     3,
+     3,
+     9,
+     10
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "S. Darnold",
+      "line": "221 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "Z. Charbonnet",
+      "line": "60 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Smith-Njigba",
+      "line": "5 rec, 65 yds"
      }
     }
    },
@@ -15335,19 +15340,24 @@
     "name": "Eagles",
     "score": 17,
     "record": "4-10",
-    "linescore": null,
+    "linescore": [
+     3,
+     7,
+     7,
+     0
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. III",
+      "line": "235 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "S. Barkley",
+      "line": "37 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "D. Smith",
+      "line": "4 rec, 99 yds"
      }
     }
    }
@@ -15356,7 +15366,7 @@
    "game_id": "2026_15_CHI_BUF",
    "season": 2026,
    "week": 15,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-19T20:20:00-05:00",
    "weekday": "Saturday",
    "venue": "Highmark Stadium",
@@ -15375,42 +15385,52 @@
    "away": {
     "code": "CHI",
     "name": "Bears",
-    "score": null,
-    "record": "11-2",
-    "linescore": null,
+    "score": 28,
+    "record": "11-3",
+    "linescore": [
+     14,
+     0,
+     0,
+     14
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "C. Williams",
+      "line": "391 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "C. Williams",
+      "line": "48 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "R. Odunze",
+      "line": "5 rec, 102 yds"
      }
     }
    },
    "home": {
     "code": "BUF",
     "name": "Bills",
-    "score": null,
-    "record": "11-2",
-    "linescore": null,
+    "score": 34,
+    "record": "12-2",
+    "linescore": [
+     6,
+     3,
+     8,
+     17
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Allen",
+      "line": "296 yds, 4 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "J. Cook",
+      "line": "115 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "K. Shakir",
+      "line": "5 rec, 130 yds"
      }
     }
    }
@@ -15429,8 +15449,8 @@
    "spread": {
     "favorite": "Bengals",
     "favorite_code": "CIN",
-    "line": 3.5,
-    "display": "CIN -3.5"
+    "line": 3.0,
+    "display": "CIN -3"
    },
    "total": 55.5,
    "overtime": false,
@@ -15744,8 +15764,8 @@
    "spread": {
     "favorite": "Buccaneers",
     "favorite_code": "TB",
-    "line": 6.5,
-    "display": "TB -6.5"
+    "line": 7.0,
+    "display": "TB -7"
    },
    "total": 42.5,
    "overtime": false,
@@ -15810,7 +15830,7 @@
     "line": 1.5,
     "display": "IND -1.5"
    },
-   "total": 47.5,
+   "total": 48.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -15936,7 +15956,7 @@
     "line": 4.5,
     "display": "NYJ -4.5"
    },
-   "total": 42.5,
+   "total": 43.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16245,8 +16265,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Texans",
+    "favorite_code": "HOU",
+    "line": 8.5,
+    "display": "HOU -8.5"
+   },
+   "total": 39.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16337,7 +16362,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": null,
-    "record": "11-2",
+    "record": "11-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16369,8 +16394,8 @@
    "spread": {
     "favorite": "Bills",
     "favorite_code": "BUF",
-    "line": 2.5,
-    "display": "BUF -2.5"
+    "line": 3.0,
+    "display": "BUF -3"
    },
    "total": 48.5,
    "overtime": false,
@@ -16379,7 +16404,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": null,
-    "record": "11-2",
+    "record": "12-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16429,8 +16454,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Seahawks",
+    "favorite_code": "SEA",
+    "line": 4.5,
+    "display": "SEA -4.5"
+   },
+   "total": 41.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -17657,7 +17687,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": null,
-    "record": "11-2",
+    "record": "12-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18026,7 +18056,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": null,
-    "record": "11-2",
+    "record": "11-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18316,7 +18346,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": null,
-    "record": "11-2",
+    "record": "12-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18817,7 +18847,7 @@
     "code": "CHI",
     "name": "Bears",
     "score": null,
-    "record": "11-2",
+    "record": "11-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19196,18 +19226,18 @@
    "conference": "NFC",
    "division": "NFC North",
    "wins": 11,
-   "losses": 2,
+   "losses": 3,
    "ties": 0,
-   "pct": 0.846,
-   "pf": 357,
-   "pa": 264,
-   "net": 93,
+   "pct": 0.786,
+   "pf": 385,
+   "pa": 298,
+   "net": 87,
    "home": "6-1",
-   "road": "5-1",
+   "road": "5-2",
    "div": "1-2",
    "conf": "7-2",
-   "streak": "W8",
-   "record": "11-2",
+   "streak": "L1",
+   "record": "11-3",
    "rank_div": 1
   },
   {
@@ -19315,19 +19345,19 @@
    "name": "Bills",
    "conference": "AFC",
    "division": "AFC East",
-   "wins": 11,
+   "wins": 12,
    "losses": 2,
    "ties": 0,
-   "pct": 0.846,
-   "pf": 390,
-   "pa": 281,
-   "net": 109,
-   "home": "5-1",
+   "pct": 0.857,
+   "pf": 424,
+   "pa": 309,
+   "net": 115,
+   "home": "6-1",
    "road": "6-1",
    "div": "2-2",
    "conf": "7-2",
-   "streak": "W1",
-   "record": "11-2",
+   "streak": "W2",
+   "record": "12-2",
    "rank_div": 1
   },
   {
