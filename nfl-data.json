@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T01:44:54Z",
+  "updated": "2026-12-21T08:12:52Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 15
@@ -349,7 +349,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 31,
-    "record": "10-3",
+    "record": "11-3",
     "linescore": [
      7,
      0,
@@ -934,7 +934,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 39,
-    "record": "10-3",
+    "record": "10-4",
     "linescore": [
      3,
      7,
@@ -1200,7 +1200,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 31,
-    "record": "10-3",
+    "record": "11-3",
     "linescore": [
      0,
      10,
@@ -1419,7 +1419,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 9,
-    "record": "10-3",
+    "record": "10-4",
     "linescore": [
      3,
      3,
@@ -2617,7 +2617,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 31,
-    "record": "10-3",
+    "record": "11-3",
     "linescore": [
      0,
      10,
@@ -3175,7 +3175,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 23,
-    "record": "10-3",
+    "record": "10-4",
     "linescore": [
      10,
      7,
@@ -4296,7 +4296,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 15,
-    "record": "10-3",
+    "record": "10-4",
     "linescore": [
      3,
      6,
@@ -4562,7 +4562,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 26,
-    "record": "10-3",
+    "record": "11-3",
     "linescore": [
      3,
      13,
@@ -5073,7 +5073,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 23,
-    "record": "10-3",
+    "record": "10-4",
     "linescore": [
      3,
      3,
@@ -5511,7 +5511,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 45,
-    "record": "10-3",
+    "record": "11-3",
     "linescore": [
      0,
      24,
@@ -7299,7 +7299,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 16,
-    "record": "10-3",
+    "record": "10-4",
     "linescore": [
      0,
      6,
@@ -7591,7 +7591,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 20,
-    "record": "10-3",
+    "record": "11-3",
     "linescore": [
      7,
      3,
@@ -8153,7 +8153,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 15,
-    "record": "10-3",
+    "record": "10-4",
     "linescore": [
      0,
      7,
@@ -8179,7 +8179,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 19,
-    "record": "10-3",
+    "record": "11-3",
     "linescore": [
      3,
      3,
@@ -9248,7 +9248,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 19,
-    "record": "10-3",
+    "record": "11-3",
     "linescore": [
      3,
      3,
@@ -9933,7 +9933,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 6,
-    "record": "10-3",
+    "record": "10-4",
     "linescore": [
      0,
      6,
@@ -10079,7 +10079,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 35,
-    "record": "10-3",
+    "record": "11-3",
     "linescore": [
      7,
      14,
@@ -10272,7 +10272,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 30,
-    "record": "10-3",
+    "record": "10-4",
     "linescore": [
      10,
      7,
@@ -11393,7 +11393,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 31,
-    "record": "10-3",
+    "record": "11-3",
     "linescore": [
      0,
      10,
@@ -11805,7 +11805,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 10,
-    "record": "10-3",
+    "record": "10-4",
     "linescore": [
      7,
      3,
@@ -12050,7 +12050,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 35,
-    "record": "10-3",
+    "record": "11-3",
     "linescore": [
      3,
      16,
@@ -12709,7 +12709,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 28,
-    "record": "10-3",
+    "record": "10-4",
     "linescore": [
      14,
      0,
@@ -13194,7 +13194,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 20,
-    "record": "10-3",
+    "record": "11-3",
     "linescore": [
      7,
      0,
@@ -13877,7 +13877,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 30,
-    "record": "10-3",
+    "record": "10-4",
     "linescore": [
      10,
      10,
@@ -14143,7 +14143,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 10,
-    "record": "10-3",
+    "record": "10-4",
     "linescore": [
      0,
      0,
@@ -14534,7 +14534,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 31,
-    "record": "10-3",
+    "record": "11-3",
     "linescore": [
      7,
      10,
@@ -16242,7 +16242,7 @@
    "game_id": "2026_15_DET_MIN",
    "season": 2026,
    "week": 15,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-20T20:20:00-05:00",
    "weekday": "Sunday",
    "venue": "U.S. Bank Stadium",
@@ -16261,42 +16261,52 @@
    "away": {
     "code": "DET",
     "name": "Lions",
-    "score": null,
-    "record": "10-3",
-    "linescore": null,
+    "score": 27,
+    "record": "11-3",
+    "linescore": [
+     3,
+     7,
+     7,
+     10
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Goff",
+      "line": "167 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "J. Gibbs",
+      "line": "133 yds, 2 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Williams",
+      "line": "6 rec, 78 yds"
      }
     }
    },
    "home": {
     "code": "MIN",
     "name": "Vikings",
-    "score": null,
-    "record": "10-3",
-    "linescore": null,
+    "score": 24,
+    "record": "10-4",
+    "linescore": [
+     7,
+     3,
+     7,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "K. Cousins",
+      "line": "262 yds, 3 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "A. Jones",
+      "line": "32 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Addison",
+      "line": "7 rec, 91 yds"
      }
     }
    }
@@ -16318,7 +16328,7 @@
     "line": 10.5,
     "display": "KC -10.5"
    },
-   "total": 36.5,
+   "total": 37.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16378,8 +16388,8 @@
    "spread": {
     "favorite": "Texans",
     "favorite_code": "HOU",
-    "line": 8.5,
-    "display": "HOU -8.5"
+    "line": 6.5,
+    "display": "HOU -6.5"
    },
    "total": 37.5,
    "overtime": false,
@@ -16441,10 +16451,10 @@
    "spread": {
     "favorite": "Bears",
     "favorite_code": "CHI",
-    "line": 4.5,
-    "display": "CHI -4.5"
+    "line": 3.5,
+    "display": "CHI -3.5"
    },
-   "total": 47.5,
+   "total": 48.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -16504,10 +16514,10 @@
    "spread": {
     "favorite": "Bills",
     "favorite_code": "BUF",
-    "line": 3.5,
-    "display": "BUF -3.5"
+    "line": 3.0,
+    "display": "BUF -3"
    },
-   "total": 49.5,
+   "total": 50.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16570,7 +16580,7 @@
     "line": 4.5,
     "display": "SEA -4.5"
    },
-   "total": 41.5,
+   "total": 40.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -16630,8 +16640,8 @@
    "spread": {
     "favorite": "Bengals",
     "favorite_code": "CIN",
-    "line": 7.0,
-    "display": "CIN -7"
+    "line": 7.5,
+    "display": "CIN -7.5"
    },
    "total": 53.5,
    "overtime": false,
@@ -16696,7 +16706,7 @@
     "line": 6.5,
     "display": "MIN -6.5"
    },
-   "total": 43.5,
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16724,7 +16734,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": null,
-    "record": "10-3",
+    "record": "10-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16756,8 +16766,8 @@
    "spread": {
     "favorite": "Buccaneers",
     "favorite_code": "TB",
-    "line": 2.5,
-    "display": "TB -2.5"
+    "line": 3.0,
+    "display": "TB -3"
    },
    "total": 42.5,
    "overtime": false,
@@ -16819,8 +16829,8 @@
    "spread": {
     "favorite": "Ravens",
     "favorite_code": "BAL",
-    "line": 1.5,
-    "display": "BAL -1.5"
+    "line": 2.5,
+    "display": "BAL -2.5"
    },
    "total": 40.5,
    "overtime": false,
@@ -16945,8 +16955,8 @@
    "spread": {
     "favorite": "Saints",
     "favorite_code": "NO",
-    "line": 4.5,
-    "display": "NO -4.5"
+    "line": 6.0,
+    "display": "NO -6"
    },
    "total": 44.5,
    "overtime": false,
@@ -17071,8 +17081,8 @@
    "spread": {
     "favorite": "Panthers",
     "favorite_code": "CAR",
-    "line": 1.5,
-    "display": "CAR -1.5"
+    "line": 2.5,
+    "display": "CAR -2.5"
    },
    "total": 43.5,
    "overtime": false,
@@ -17197,8 +17207,8 @@
    "spread": {
     "favorite": "49ers",
     "favorite_code": "SF",
-    "line": 3.0,
-    "display": "SF -3"
+    "line": 2.5,
+    "display": "SF -2.5"
    },
    "total": 48.5,
    "overtime": false,
@@ -17326,7 +17336,7 @@
     "line": 6.5,
     "display": "DET -6.5"
    },
-   "total": 50.5,
+   "total": 49.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -17354,7 +17364,7 @@
     "code": "DET",
     "name": "Lions",
     "score": null,
-    "record": "10-3",
+    "record": "11-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17913,7 +17923,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": null,
-    "record": "10-3",
+    "record": "10-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18145,7 +18155,7 @@
     "code": "DET",
     "name": "Lions",
     "score": null,
-    "record": "10-3",
+    "record": "11-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18667,7 +18677,7 @@
     "code": "DET",
     "name": "Lions",
     "score": null,
-    "record": "10-3",
+    "record": "11-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18978,7 +18988,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": null,
-    "record": "10-3",
+    "record": "10-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19395,19 +19405,19 @@
    "name": "Lions",
    "conference": "NFC",
    "division": "NFC North",
-   "wins": 10,
+   "wins": 11,
    "losses": 3,
    "ties": 0,
-   "pct": 0.769,
-   "pf": 374,
-   "pa": 295,
-   "net": 79,
+   "pct": 0.786,
+   "pf": 401,
+   "pa": 319,
+   "net": 82,
    "home": "7-1",
-   "road": "3-2",
-   "div": "2-1",
-   "conf": "6-2",
-   "streak": "W2",
-   "record": "10-3",
+   "road": "4-2",
+   "div": "3-1",
+   "conf": "7-2",
+   "streak": "W3",
+   "record": "11-3",
    "rank_div": 2
   },
   {
@@ -19716,18 +19726,18 @@
    "conference": "NFC",
    "division": "NFC North",
    "wins": 10,
-   "losses": 3,
+   "losses": 4,
    "ties": 0,
-   "pct": 0.769,
-   "pf": 254,
-   "pa": 201,
-   "net": 53,
-   "home": "5-1",
+   "pct": 0.714,
+   "pf": 278,
+   "pa": 228,
+   "net": 50,
+   "home": "5-2",
    "road": "5-2",
-   "div": "3-1",
-   "conf": "7-2",
-   "streak": "W3",
-   "record": "10-3",
+   "div": "3-2",
+   "conf": "7-3",
+   "streak": "L1",
+   "record": "10-4",
    "rank_div": 3
   },
   {
