@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T01:08:32Z",
+  "updated": "2026-12-22T15:59:40Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 15
@@ -30,7 +30,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 10,
-    "record": "7-6",
+    "record": "8-6",
     "linescore": [
      0,
      7,
@@ -1153,7 +1153,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 31,
-    "record": "9-4",
+    "record": "9-5",
     "linescore": [
      7,
      7,
@@ -1591,7 +1591,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 20,
-    "record": "7-6",
+    "record": "8-6",
     "linescore": [
      7,
      3,
@@ -2251,7 +2251,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 33,
-    "record": "9-4",
+    "record": "9-5",
     "linescore": [
      10,
      7,
@@ -2737,7 +2737,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 6,
-    "record": "7-6",
+    "record": "8-6",
     "linescore": [
      0,
      3,
@@ -2810,7 +2810,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 24,
-    "record": "9-4",
+    "record": "9-5",
     "linescore": [
      7,
      7,
@@ -3759,7 +3759,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 29,
-    "record": "7-6",
+    "record": "8-6",
     "linescore": [
      7,
      7,
@@ -4343,7 +4343,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 30,
-    "record": "9-4",
+    "record": "9-5",
     "linescore": [
      7,
      3,
@@ -5026,7 +5026,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 45,
-    "record": "7-6",
+    "record": "8-6",
     "linescore": [
      14,
      7,
@@ -6200,7 +6200,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 26,
-    "record": "7-6",
+    "record": "8-6",
     "linescore": [
      7,
      10,
@@ -6567,7 +6567,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 22,
-    "record": "9-4",
+    "record": "9-5",
     "linescore": [
      9,
      10,
@@ -6833,7 +6833,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 24,
-    "record": "7-6",
+    "record": "8-6",
     "linescore": [
      0,
      14,
@@ -7711,7 +7711,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 3,
-    "record": "9-4",
+    "record": "9-5",
     "linescore": [
      0,
      0,
@@ -8591,7 +8591,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 24,
-    "record": "9-4",
+    "record": "9-5",
     "linescore": [
      7,
      10,
@@ -8664,7 +8664,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 24,
-    "record": "7-6",
+    "record": "8-6",
     "linescore": [
      3,
      0,
@@ -9201,7 +9201,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 35,
-    "record": "9-4",
+    "record": "9-5",
     "linescore": [
      0,
      14,
@@ -9641,7 +9641,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 27,
-    "record": "7-6",
+    "record": "8-6",
     "linescore": [
      0,
      14,
@@ -10053,7 +10053,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 10,
-    "record": "7-6",
+    "record": "8-6",
     "linescore": [
      3,
      0,
@@ -10126,7 +10126,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 35,
-    "record": "9-4",
+    "record": "9-5",
     "linescore": [
      7,
      7,
@@ -11466,7 +11466,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 34,
-    "record": "9-4",
+    "record": "9-5",
     "linescore": [
      14,
      13,
@@ -12170,7 +12170,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 10,
-    "record": "9-4",
+    "record": "9-5",
     "linescore": [
      0,
      3,
@@ -12756,7 +12756,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 35,
-    "record": "7-6",
+    "record": "8-6",
     "linescore": [
      0,
      21,
@@ -13121,7 +13121,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 17,
-    "record": "9-4",
+    "record": "9-5",
     "linescore": [
      0,
      9,
@@ -13950,7 +13950,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 26,
-    "record": "7-6",
+    "record": "8-6",
     "linescore": [
      7,
      13,
@@ -14169,7 +14169,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": 9,
-    "record": "7-6",
+    "record": "8-6",
     "linescore": [
      0,
      3,
@@ -14362,7 +14362,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 20,
-    "record": "9-4",
+    "record": "9-5",
     "linescore": [
      3,
      3,
@@ -16315,7 +16315,7 @@
    "game_id": "2026_15_NE_KC",
    "season": 2026,
    "week": 15,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-21T20:15:00-05:00",
    "weekday": "Monday",
    "venue": "GEHA Field at Arrowhead Stadium",
@@ -16334,42 +16334,52 @@
    "away": {
     "code": "NE",
     "name": "Patriots",
-    "score": null,
-    "record": "7-6",
-    "linescore": null,
+    "score": 23,
+    "record": "8-6",
+    "linescore": [
+     7,
+     6,
+     0,
+     10
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "T. DeVito",
+      "line": "255 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "R. Stevenson",
+      "line": "81 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "E. Raridon",
+      "line": "3 rec, 75 yds"
      }
     }
    },
    "home": {
     "code": "KC",
     "name": "Chiefs",
-    "score": null,
-    "record": "9-4",
-    "linescore": null,
+    "score": 20,
+    "record": "9-5",
+    "linescore": [
+     7,
+     7,
+     6,
+     0
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "P. Mahomes",
+      "line": "109 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "K. III",
+      "line": "113 yds, 2 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "T. Kelce",
+      "line": "5 rec, 62 yds"
      }
     }
    }
@@ -16706,7 +16716,7 @@
     "line": 7.0,
     "display": "MIN -7"
    },
-   "total": 41.5,
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16832,7 +16842,7 @@
     "line": 3.0,
     "display": "BAL -3"
    },
-   "total": 40.5,
+   "total": 41.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -17018,8 +17028,8 @@
    "spread": {
     "favorite": "Jets",
     "favorite_code": "NYJ",
-    "line": 3.0,
-    "display": "NYJ -3"
+    "line": 1.5,
+    "display": "NYJ -1.5"
    },
    "total": 40.5,
    "overtime": false,
@@ -17028,7 +17038,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": null,
-    "record": "7-6",
+    "record": "8-6",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17144,8 +17154,8 @@
    "spread": {
     "favorite": "Raiders",
     "favorite_code": "LV",
-    "line": 3.0,
-    "display": "LV -3"
+    "line": 2.5,
+    "display": "LV -2.5"
    },
    "total": 51.5,
    "overtime": false,
@@ -17207,8 +17217,8 @@
    "spread": {
     "favorite": "49ers",
     "favorite_code": "SF",
-    "line": 2.5,
-    "display": "SF -2.5"
+    "line": 3.0,
+    "display": "SF -3"
    },
    "total": 47.5,
    "overtime": false,
@@ -17238,7 +17248,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": null,
-    "record": "9-4",
+    "record": "9-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17273,7 +17283,7 @@
     "line": 3.5,
     "display": "JAX -3.5"
    },
-   "total": 53.5,
+   "total": 54.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -17749,7 +17759,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": null,
-    "record": "9-4",
+    "record": "9-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17886,7 +17896,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": null,
-    "record": "7-6",
+    "record": "8-6",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18872,7 +18882,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": null,
-    "record": "9-4",
+    "record": "9-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19046,7 +19056,7 @@
     "code": "NE",
     "name": "Patriots",
     "score": null,
-    "record": "7-6",
+    "record": "8-6",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19265,19 +19275,19 @@
    "name": "Patriots",
    "conference": "AFC",
    "division": "AFC East",
-   "wins": 7,
+   "wins": 8,
    "losses": 6,
    "ties": 0,
-   "pct": 0.538,
-   "pf": 291,
-   "pa": 286,
-   "net": 5,
+   "pct": 0.571,
+   "pf": 314,
+   "pa": 306,
+   "net": 8,
    "home": "4-2",
-   "road": "3-4",
+   "road": "4-4",
    "div": "4-0",
-   "conf": "7-1",
-   "streak": "L1",
-   "record": "7-6",
+   "conf": "8-1",
+   "streak": "W1",
+   "record": "8-6",
    "rank_div": 2
   },
   {
@@ -19846,18 +19856,18 @@
    "conference": "AFC",
    "division": "AFC West",
    "wins": 9,
-   "losses": 4,
+   "losses": 5,
    "ties": 0,
-   "pct": 0.692,
-   "pf": 318,
-   "pa": 216,
-   "net": 102,
-   "home": "5-0",
+   "pct": 0.643,
+   "pf": 338,
+   "pa": 239,
+   "net": 99,
+   "home": "5-1",
    "road": "4-4",
    "div": "3-1",
-   "conf": "6-3",
-   "streak": "L1",
-   "record": "9-4",
+   "conf": "6-4",
+   "streak": "L2",
+   "record": "9-5",
    "rank_div": 2
   },
   {
