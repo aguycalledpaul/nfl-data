@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T18:28:24Z",
+  "updated": "2026-12-22T01:08:32Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 15
@@ -16703,8 +16703,8 @@
    "spread": {
     "favorite": "Vikings",
     "favorite_code": "MIN",
-    "line": 6.5,
-    "display": "MIN -6.5"
+    "line": 7.0,
+    "display": "MIN -7"
    },
    "total": 41.5,
    "overtime": false,
@@ -16829,8 +16829,8 @@
    "spread": {
     "favorite": "Ravens",
     "favorite_code": "BAL",
-    "line": 2.5,
-    "display": "BAL -2.5"
+    "line": 3.0,
+    "display": "BAL -3"
    },
    "total": 40.5,
    "overtime": false,
@@ -17081,10 +17081,10 @@
    "spread": {
     "favorite": "Panthers",
     "favorite_code": "CAR",
-    "line": 2.5,
-    "display": "CAR -2.5"
+    "line": 3.0,
+    "display": "CAR -3"
    },
-   "total": 43.5,
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -17207,8 +17207,8 @@
    "spread": {
     "favorite": "49ers",
     "favorite_code": "SF",
-    "line": 3.0,
-    "display": "SF -3"
+    "line": 2.5,
+    "display": "SF -2.5"
    },
    "total": 47.5,
    "overtime": false,
@@ -17270,8 +17270,8 @@
    "spread": {
     "favorite": "Jaguars",
     "favorite_code": "JAX",
-    "line": 4.5,
-    "display": "JAX -4.5"
+    "line": 3.5,
+    "display": "JAX -3.5"
    },
    "total": 53.5,
    "overtime": false,
