@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-22T15:59:40Z",
+  "updated": "2026-12-25T04:00:41Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
-  "current_week": 15
+  "current_week": 16
  },
  "games": [
   {
@@ -16398,10 +16398,10 @@
    "spread": {
     "favorite": "Texans",
     "favorite_code": "HOU",
-    "line": 7.0,
-    "display": "HOU -7"
+    "line": 6.5,
+    "display": "HOU -6.5"
    },
-   "total": 36.5,
+   "total": 35.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16461,10 +16461,10 @@
    "spread": {
     "favorite": "Bears",
     "favorite_code": "CHI",
-    "line": 3.5,
-    "display": "CHI -3.5"
+    "line": 3.0,
+    "display": "CHI -3"
    },
-   "total": 49.5,
+   "total": 47.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -16590,7 +16590,7 @@
     "line": 3.5,
     "display": "SEA -3.5"
    },
-   "total": 40.5,
+   "total": 38.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -16650,8 +16650,8 @@
    "spread": {
     "favorite": "Bengals",
     "favorite_code": "CIN",
-    "line": 7.0,
-    "display": "CIN -7"
+    "line": 7.5,
+    "display": "CIN -7.5"
    },
    "total": 53.5,
    "overtime": false,
@@ -16905,7 +16905,7 @@
     "line": 4.5,
     "display": "LAC -4.5"
    },
-   "total": 41.5,
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16965,8 +16965,8 @@
    "spread": {
     "favorite": "Saints",
     "favorite_code": "NO",
-    "line": 6.0,
-    "display": "NO -6"
+    "line": 6.5,
+    "display": "NO -6.5"
    },
    "total": 44.5,
    "overtime": false,
@@ -17028,10 +17028,10 @@
    "spread": {
     "favorite": "Jets",
     "favorite_code": "NYJ",
-    "line": 1.5,
-    "display": "NYJ -1.5"
+    "line": 3.0,
+    "display": "NYJ -3"
    },
-   "total": 40.5,
+   "total": 41.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -17154,8 +17154,8 @@
    "spread": {
     "favorite": "Raiders",
     "favorite_code": "LV",
-    "line": 2.5,
-    "display": "LV -2.5"
+    "line": 3.0,
+    "display": "LV -3"
    },
    "total": 51.5,
    "overtime": false,
@@ -17346,7 +17346,7 @@
     "line": 6.0,
     "display": "DET -6"
    },
-   "total": 49.5,
+   "total": 50.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -17403,8 +17403,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Bengals",
+    "favorite_code": "CIN",
+    "line": 7.0,
+    "display": "CIN -7"
+   },
+   "total": 50.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -17451,6 +17456,132 @@
    }
   },
   {
+   "game_id": "2026_17_WAS_JAX",
+   "season": 2026,
+   "week": 17,
+   "status": "scheduled",
+   "kickoff": "2027-01-02T16:30:00-05:00",
+   "weekday": "Saturday",
+   "venue": "EverBank Stadium",
+   "roof": "outdoors",
+   "network": "",
+   "recap_url": "",
+   "spread": {
+    "favorite": "Jaguars",
+    "favorite_code": "JAX",
+    "line": 7.5,
+    "display": "JAX -7.5"
+   },
+   "total": 46.5,
+   "overtime": false,
+   "div_game": false,
+   "away": {
+    "code": "WAS",
+    "name": "Commanders",
+    "score": null,
+    "record": "6-7-1",
+    "linescore": null,
+    "leaders": {
+     "passing": {
+      "player": "",
+      "line": ""
+     },
+     "rushing": {
+      "player": "",
+      "line": ""
+     },
+     "receiving": {
+      "player": "",
+      "line": ""
+     }
+    }
+   },
+   "home": {
+    "code": "JAX",
+    "name": "Jaguars",
+    "score": null,
+    "record": "10-4",
+    "linescore": null,
+    "leaders": {
+     "passing": {
+      "player": "",
+      "line": ""
+     },
+     "rushing": {
+      "player": "",
+      "line": ""
+     },
+     "receiving": {
+      "player": "",
+      "line": ""
+     }
+    }
+   }
+  },
+  {
+   "game_id": "2026_17_KC_LAC",
+   "season": 2026,
+   "week": 17,
+   "status": "scheduled",
+   "kickoff": "2027-01-02T20:00:00-05:00",
+   "weekday": "Saturday",
+   "venue": "SoFi Stadium",
+   "roof": "dome",
+   "network": "",
+   "recap_url": "",
+   "spread": {
+    "favorite": "Chiefs",
+    "favorite_code": "KC",
+    "line": 7.5,
+    "display": "KC -7.5"
+   },
+   "total": 45.5,
+   "overtime": false,
+   "div_game": true,
+   "away": {
+    "code": "KC",
+    "name": "Chiefs",
+    "score": null,
+    "record": "9-5",
+    "linescore": null,
+    "leaders": {
+     "passing": {
+      "player": "",
+      "line": ""
+     },
+     "rushing": {
+      "player": "",
+      "line": ""
+     },
+     "receiving": {
+      "player": "",
+      "line": ""
+     }
+    }
+   },
+   "home": {
+    "code": "LAC",
+    "name": "Chargers",
+    "score": null,
+    "record": "2-12",
+    "linescore": null,
+    "leaders": {
+     "passing": {
+      "player": "",
+      "line": ""
+     },
+     "rushing": {
+      "player": "",
+      "line": ""
+     },
+     "receiving": {
+      "player": "",
+      "line": ""
+     }
+    }
+   }
+  },
+  {
    "game_id": "2026_17_NO_ATL",
    "season": 2026,
    "week": 17,
@@ -17461,8 +17592,13 @@
    "roof": null,
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Falcons",
+    "favorite_code": "ATL",
+    "line": 1.5,
+    "display": "ATL -1.5"
+   },
+   "total": 45.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -17519,8 +17655,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Seahawks",
+    "favorite_code": "SEA",
+    "line": 3.5,
+    "display": "SEA -3.5"
+   },
+   "total": 46.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -17577,8 +17718,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Browns",
+    "favorite_code": "CLE",
+    "line": 6.0,
+    "display": "CLE -6"
+   },
+   "total": 40.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -17635,8 +17781,13 @@
    "roof": null,
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Cowboys",
+    "favorite_code": "DAL",
+    "line": 2.5,
+    "display": "DAL -2.5"
+   },
+   "total": 52.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -17683,122 +17834,6 @@
    }
   },
   {
-   "game_id": "2026_17_WAS_JAX",
-   "season": 2026,
-   "week": 17,
-   "status": "scheduled",
-   "kickoff": "2027-01-03T13:00:00-05:00",
-   "weekday": "Sunday",
-   "venue": "EverBank Stadium",
-   "roof": "outdoors",
-   "network": "",
-   "recap_url": "",
-   "spread": null,
-   "total": null,
-   "overtime": false,
-   "div_game": false,
-   "away": {
-    "code": "WAS",
-    "name": "Commanders",
-    "score": null,
-    "record": "6-7-1",
-    "linescore": null,
-    "leaders": {
-     "passing": {
-      "player": "",
-      "line": ""
-     },
-     "rushing": {
-      "player": "",
-      "line": ""
-     },
-     "receiving": {
-      "player": "",
-      "line": ""
-     }
-    }
-   },
-   "home": {
-    "code": "JAX",
-    "name": "Jaguars",
-    "score": null,
-    "record": "10-4",
-    "linescore": null,
-    "leaders": {
-     "passing": {
-      "player": "",
-      "line": ""
-     },
-     "rushing": {
-      "player": "",
-      "line": ""
-     },
-     "receiving": {
-      "player": "",
-      "line": ""
-     }
-    }
-   }
-  },
-  {
-   "game_id": "2026_17_KC_LAC",
-   "season": 2026,
-   "week": 17,
-   "status": "scheduled",
-   "kickoff": "2027-01-03T13:00:00-05:00",
-   "weekday": "Sunday",
-   "venue": "SoFi Stadium",
-   "roof": "dome",
-   "network": "",
-   "recap_url": "",
-   "spread": null,
-   "total": null,
-   "overtime": false,
-   "div_game": true,
-   "away": {
-    "code": "KC",
-    "name": "Chiefs",
-    "score": null,
-    "record": "9-5",
-    "linescore": null,
-    "leaders": {
-     "passing": {
-      "player": "",
-      "line": ""
-     },
-     "rushing": {
-      "player": "",
-      "line": ""
-     },
-     "receiving": {
-      "player": "",
-      "line": ""
-     }
-    }
-   },
-   "home": {
-    "code": "LAC",
-    "name": "Chargers",
-    "score": null,
-    "record": "2-12",
-    "linescore": null,
-    "leaders": {
-     "passing": {
-      "player": "",
-      "line": ""
-     },
-     "rushing": {
-      "player": "",
-      "line": ""
-     },
-     "receiving": {
-      "player": "",
-      "line": ""
-     }
-    }
-   }
-  },
-  {
    "game_id": "2026_17_BUF_MIA",
    "season": 2026,
    "week": 17,
@@ -17809,8 +17844,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Bills",
+    "favorite_code": "BUF",
+    "line": 15.5,
+    "display": "BUF -15.5"
+   },
+   "total": 46.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -17857,64 +17897,6 @@
    }
   },
   {
-   "game_id": "2026_17_DEN_NE",
-   "season": 2026,
-   "week": 17,
-   "status": "scheduled",
-   "kickoff": "2027-01-03T13:00:00-05:00",
-   "weekday": "Sunday",
-   "venue": "Gillette Stadium",
-   "roof": "outdoors",
-   "network": "",
-   "recap_url": "",
-   "spread": null,
-   "total": null,
-   "overtime": false,
-   "div_game": false,
-   "away": {
-    "code": "DEN",
-    "name": "Broncos",
-    "score": null,
-    "record": "11-3",
-    "linescore": null,
-    "leaders": {
-     "passing": {
-      "player": "",
-      "line": ""
-     },
-     "rushing": {
-      "player": "",
-      "line": ""
-     },
-     "receiving": {
-      "player": "",
-      "line": ""
-     }
-    }
-   },
-   "home": {
-    "code": "NE",
-    "name": "Patriots",
-    "score": null,
-    "record": "8-6",
-    "linescore": null,
-    "leaders": {
-     "passing": {
-      "player": "",
-      "line": ""
-     },
-     "rushing": {
-      "player": "",
-      "line": ""
-     },
-     "receiving": {
-      "player": "",
-      "line": ""
-     }
-    }
-   }
-  },
-  {
    "game_id": "2026_17_MIN_NYJ",
    "season": 2026,
    "week": 17,
@@ -17925,8 +17907,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Vikings",
+    "favorite_code": "MIN",
+    "line": 3.5,
+    "display": "MIN -3.5"
+   },
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -17983,8 +17970,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Rams",
+    "favorite_code": "LA",
+    "line": 4.5,
+    "display": "LA -4.5"
+   },
+   "total": 42.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -18041,8 +18033,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Steelers",
+    "favorite_code": "PIT",
+    "line": 2.5,
+    "display": "PIT -2.5"
+   },
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -18099,8 +18096,13 @@
    "roof": null,
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Raiders",
+    "favorite_code": "LV",
+    "line": 3.0,
+    "display": "LV -3"
+   },
+   "total": 45.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -18157,8 +18159,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Bears",
+    "favorite_code": "CHI",
+    "line": 3.5,
+    "display": "CHI -3.5"
+   },
+   "total": 52.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -18209,7 +18216,7 @@
    "season": 2026,
    "week": 17,
    "status": "scheduled",
-   "kickoff": "2027-01-03T20:20:00-05:00",
+   "kickoff": "2027-01-03T16:25:00-05:00",
    "weekday": "Sunday",
    "venue": "Levi's Stadium",
    "roof": "outdoors",
@@ -18245,6 +18252,69 @@
     "name": "49ers",
     "score": null,
     "record": "13-1",
+    "linescore": null,
+    "leaders": {
+     "passing": {
+      "player": "",
+      "line": ""
+     },
+     "rushing": {
+      "player": "",
+      "line": ""
+     },
+     "receiving": {
+      "player": "",
+      "line": ""
+     }
+    }
+   }
+  },
+  {
+   "game_id": "2026_17_DEN_NE",
+   "season": 2026,
+   "week": 17,
+   "status": "scheduled",
+   "kickoff": "2027-01-03T20:20:00-05:00",
+   "weekday": "Sunday",
+   "venue": "Gillette Stadium",
+   "roof": "outdoors",
+   "network": "",
+   "recap_url": "",
+   "spread": {
+    "favorite": "Broncos",
+    "favorite_code": "DEN",
+    "line": 3.5,
+    "display": "DEN -3.5"
+   },
+   "total": 39.5,
+   "overtime": false,
+   "div_game": false,
+   "away": {
+    "code": "DEN",
+    "name": "Broncos",
+    "score": null,
+    "record": "11-3",
+    "linescore": null,
+    "leaders": {
+     "passing": {
+      "player": "",
+      "line": ""
+     },
+     "rushing": {
+      "player": "",
+      "line": ""
+     },
+     "receiving": {
+      "player": "",
+      "line": ""
+     }
+    }
+   },
+   "home": {
+    "code": "NE",
+    "name": "Patriots",
+    "score": null,
+    "record": "8-6",
     "linescore": null,
     "leaders": {
      "passing": {
