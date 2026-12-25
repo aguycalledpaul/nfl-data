@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T04:00:41Z",
+  "updated": "2026-12-25T11:53:23Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 16
@@ -423,7 +423,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 31,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      7,
      14,
@@ -1007,7 +1007,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 24,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      0,
      14,
@@ -1518,7 +1518,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 6,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      0,
      3,
@@ -1786,7 +1786,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 24,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      0,
      14,
@@ -2664,7 +2664,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 17,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      0,
      7,
@@ -3467,7 +3467,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 7,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      0,
      7,
@@ -4004,7 +4004,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 30,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      10,
      6,
@@ -4150,7 +4150,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 20,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      3,
      17,
@@ -4781,7 +4781,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 17,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      0,
      14,
@@ -5292,7 +5292,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 26,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      3,
      9,
@@ -5882,7 +5882,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 34,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      7,
      10,
@@ -6346,7 +6346,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 14,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      0,
      7,
@@ -7225,7 +7225,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 21,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      3,
      11,
@@ -7810,7 +7810,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 21,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      7,
      7,
@@ -8737,7 +8737,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 10,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      10,
      0,
@@ -9422,7 +9422,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 11,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      8,
      0,
@@ -9542,7 +9542,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 44,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      10,
      14,
@@ -10199,7 +10199,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 24,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      10,
      7,
@@ -11028,7 +11028,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 26,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      7,
      10,
@@ -11539,7 +11539,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 19,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      13,
      0,
@@ -12097,7 +12097,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 39,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      0,
      10,
@@ -12416,7 +12416,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 26,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      3,
      3,
@@ -13705,7 +13705,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 38,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      7,
      21,
@@ -13997,7 +13997,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 10,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      0,
      3,
@@ -14753,7 +14753,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 0,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      0,
      0,
@@ -14800,7 +14800,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 19,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      7,
      6,
@@ -15339,7 +15339,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": 17,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      3,
      7,
@@ -15631,7 +15631,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": 10,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      0,
      3,
@@ -16388,7 +16388,7 @@
    "game_id": "2026_16_HOU_PHI",
    "season": 2026,
    "week": 16,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-24T20:15:00-05:00",
    "weekday": "Thursday",
    "venue": "Lincoln Financial Field",
@@ -16407,42 +16407,52 @@
    "away": {
     "code": "HOU",
     "name": "Texans",
-    "score": null,
-    "record": "5-9",
-    "linescore": null,
+    "score": 17,
+    "record": "6-9",
+    "linescore": [
+     7,
+     3,
+     0,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "C. Stroud",
+      "line": "114 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "W. Marks",
+      "line": "68 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "M. Jr.",
+      "line": "6 rec, 66 yds"
      }
     }
    },
    "home": {
     "code": "PHI",
     "name": "Eagles",
-    "score": null,
-    "record": "4-10",
-    "linescore": null,
+    "score": 13,
+    "record": "4-11",
+    "linescore": [
+     0,
+     7,
+     3,
+     3
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "T. McKee",
+      "line": "119 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "T. Bigsby",
+      "line": "69 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "D. Smith",
+      "line": "3 rec, 44 yds"
      }
     }
    }
@@ -16461,8 +16471,8 @@
    "spread": {
     "favorite": "Bears",
     "favorite_code": "CHI",
-    "line": 3.0,
-    "display": "CHI -3"
+    "line": 3.5,
+    "display": "CHI -3.5"
    },
    "total": 47.5,
    "overtime": false,
@@ -18222,15 +18232,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "49ers",
+    "favorite_code": "SF",
+    "line": 16.5,
+    "display": "SF -16.5"
+   },
+   "total": 46.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "PHI",
     "name": "Eagles",
     "score": null,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18343,15 +18358,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Packers",
+    "favorite_code": "GB",
+    "line": 4.5,
+    "display": "GB -4.5"
+   },
+   "total": 46.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "HOU",
     "name": "Texans",
     "score": null,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18836,7 +18856,7 @@
     "code": "HOU",
     "name": "Texans",
     "score": null,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19221,7 +19241,7 @@
     "code": "PHI",
     "name": "Eagles",
     "score": null,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19525,19 +19545,19 @@
    "name": "Texans",
    "conference": "AFC",
    "division": "AFC South",
-   "wins": 5,
+   "wins": 6,
    "losses": 9,
    "ties": 0,
-   "pct": 0.357,
-   "pf": 324,
-   "pa": 296,
-   "net": 28,
+   "pct": 0.4,
+   "pf": 341,
+   "pa": 309,
+   "net": 32,
    "home": "2-5",
-   "road": "3-4",
+   "road": "4-4",
    "div": "3-2",
    "conf": "5-6",
-   "streak": "L3",
-   "record": "5-9",
+   "streak": "W1",
+   "record": "6-9",
    "rank_div": 2
   },
   {
@@ -19846,18 +19866,18 @@
    "conference": "NFC",
    "division": "NFC East",
    "wins": 4,
-   "losses": 10,
+   "losses": 11,
    "ties": 0,
-   "pct": 0.286,
-   "pf": 261,
-   "pa": 366,
-   "net": -105,
-   "home": "2-6",
+   "pct": 0.267,
+   "pf": 274,
+   "pa": 383,
+   "net": -109,
+   "home": "2-7",
    "road": "2-4",
    "div": "2-3",
    "conf": "2-8",
-   "streak": "L3",
-   "record": "4-10",
+   "streak": "L4",
+   "record": "4-11",
    "rank_div": 4
   },
   {
