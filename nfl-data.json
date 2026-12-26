@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T23:15:24Z",
+  "updated": "2026-12-26T03:59:52Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 16
@@ -397,7 +397,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 36,
-    "record": "12-2",
+    "record": "13-2",
     "linescore": [
      3,
      21,
@@ -1127,7 +1127,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 10,
-    "record": "11-3",
+    "record": "11-4",
     "linescore": [
      7,
      0,
@@ -1226,7 +1226,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 41,
-    "record": "12-2",
+    "record": "13-2",
     "linescore": [
      14,
      13,
@@ -1885,7 +1885,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 20,
-    "record": "11-3",
+    "record": "11-4",
     "linescore": [
      0,
      3,
@@ -2471,7 +2471,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 24,
-    "record": "12-2",
+    "record": "13-2",
     "linescore": [
      0,
      10,
@@ -3420,7 +3420,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 30,
-    "record": "11-3",
+    "record": "11-4",
     "linescore": [
      0,
      0,
@@ -3785,7 +3785,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 26,
-    "record": "12-2",
+    "record": "13-2",
     "linescore": [
      0,
      17,
@@ -4489,7 +4489,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 14,
-    "record": "11-3",
+    "record": "11-4",
     "linescore": [
      3,
      0,
@@ -5438,7 +5438,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 23,
-    "record": "11-3",
+    "record": "11-4",
     "linescore": [
      7,
      3,
@@ -5732,7 +5732,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 37,
-    "record": "12-2",
+    "record": "13-2",
     "linescore": [
      6,
      7,
@@ -5834,7 +5834,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 17,
-    "record": "11-3",
+    "record": "11-4",
     "linescore": [
      0,
      14,
@@ -6614,7 +6614,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 33,
-    "record": "12-2",
+    "record": "13-2",
     "linescore": [
      3,
      10,
@@ -7492,7 +7492,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 30,
-    "record": "11-3",
+    "record": "11-4",
     "linescore": [
      6,
      7,
@@ -7956,7 +7956,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 36,
-    "record": "12-2",
+    "record": "13-2",
     "linescore": [
      10,
      6,
@@ -8617,7 +8617,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 28,
-    "record": "11-3",
+    "record": "11-4",
     "linescore": [
      3,
      10,
@@ -9029,7 +9029,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 26,
-    "record": "11-3",
+    "record": "11-4",
     "linescore": [
      10,
      3,
@@ -9907,7 +9907,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 23,
-    "record": "12-2",
+    "record": "13-2",
     "linescore": [
      3,
      7,
@@ -10491,7 +10491,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 31,
-    "record": "12-2",
+    "record": "13-2",
     "linescore": [
      7,
      3,
@@ -11101,7 +11101,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 26,
-    "record": "12-2",
+    "record": "13-2",
     "linescore": [
      6,
      14,
@@ -11685,7 +11685,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 38,
-    "record": "11-3",
+    "record": "11-4",
     "linescore": [
      3,
      14,
@@ -12196,7 +12196,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 13,
-    "record": "12-2",
+    "record": "13-2",
     "linescore": [
      0,
      7,
@@ -12243,7 +12243,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 5,
-    "record": "11-3",
+    "record": "11-4",
     "linescore": [
      0,
      5,
@@ -13804,7 +13804,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 41,
-    "record": "11-3",
+    "record": "11-4",
     "linescore": [
      6,
      14,
@@ -13924,7 +13924,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 24,
-    "record": "12-2",
+    "record": "13-2",
     "linescore": [
      7,
      3,
@@ -14654,7 +14654,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 24,
-    "record": "11-3",
+    "record": "11-4",
     "linescore": [
      7,
      3,
@@ -15094,7 +15094,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 40,
-    "record": "12-2",
+    "record": "13-2",
     "linescore": [
      7,
      6,
@@ -15412,7 +15412,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": 34,
-    "record": "12-2",
+    "record": "13-2",
     "linescore": [
      6,
      3,
@@ -16189,7 +16189,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": 31,
-    "record": "11-3",
+    "record": "11-4",
     "linescore": [
      3,
      14,
@@ -16524,7 +16524,7 @@
    "game_id": "2026_16_BUF_DEN",
    "season": 2026,
    "week": 16,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-25T16:30:00-05:00",
    "weekday": "Friday",
    "venue": "Empower Field at Mile High",
@@ -16543,8 +16543,8 @@
    "away": {
     "code": "BUF",
     "name": "Bills",
-    "score": null,
-    "record": "12-2",
+    "score": 24,
+    "record": "13-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16564,8 +16564,8 @@
    "home": {
     "code": "DEN",
     "name": "Broncos",
-    "score": null,
-    "record": "11-3",
+    "score": 20,
+    "record": "11-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -16663,7 +16663,7 @@
     "line": 8.5,
     "display": "CIN -8.5"
    },
-   "total": 53.5,
+   "total": 52.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -17101,8 +17101,8 @@
    "spread": {
     "favorite": "Panthers",
     "favorite_code": "CAR",
-    "line": 3.0,
-    "display": "CAR -3"
+    "line": 2.5,
+    "display": "CAR -2.5"
    },
    "total": 42.5,
    "overtime": false,
@@ -17227,10 +17227,10 @@
    "spread": {
     "favorite": "49ers",
     "favorite_code": "SF",
-    "line": 3.0,
-    "display": "SF -3"
+    "line": 2.5,
+    "display": "SF -2.5"
    },
-   "total": 47.5,
+   "total": 46.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -17665,13 +17665,8 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Seahawks",
-    "favorite_code": "SEA",
-    "line": 3.5,
-    "display": "SEA -3.5"
-   },
-   "total": 46.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -17862,7 +17857,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": null,
-    "record": "12-2",
+    "record": "13-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17975,13 +17970,8 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Rams",
-    "favorite_code": "LA",
-    "line": 4.5,
-    "display": "LA -4.5"
-   },
-   "total": 42.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -18298,7 +18288,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": null,
-    "record": "11-3",
+    "record": "11-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18556,7 +18546,7 @@
     "code": "BUF",
     "name": "Bills",
     "score": null,
-    "record": "12-2",
+    "record": "13-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18730,7 +18720,7 @@
     "code": "DEN",
     "name": "Broncos",
     "score": null,
-    "record": "11-3",
+    "record": "11-4",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19555,19 +19545,19 @@
    "name": "Bills",
    "conference": "AFC",
    "division": "AFC East",
-   "wins": 12,
+   "wins": 13,
    "losses": 2,
    "ties": 0,
-   "pct": 0.857,
-   "pf": 424,
-   "pa": 309,
-   "net": 115,
+   "pct": 0.867,
+   "pf": 448,
+   "pa": 329,
+   "net": 119,
    "home": "6-1",
-   "road": "6-1",
+   "road": "7-1",
    "div": "2-2",
-   "conf": "7-2",
-   "streak": "W2",
-   "record": "12-2",
+   "conf": "8-2",
+   "streak": "W3",
+   "record": "13-2",
    "rank_div": 1
   },
   {
@@ -19956,18 +19946,18 @@
    "conference": "AFC",
    "division": "AFC West",
    "wins": 11,
-   "losses": 3,
+   "losses": 4,
    "ties": 0,
-   "pct": 0.786,
-   "pf": 337,
-   "pa": 299,
-   "net": 38,
-   "home": "6-0",
+   "pct": 0.733,
+   "pf": 357,
+   "pa": 323,
+   "net": 34,
+   "home": "6-1",
    "road": "5-3",
    "div": "4-1",
-   "conf": "7-2",
-   "streak": "W3",
-   "record": "11-3",
+   "conf": "7-3",
+   "streak": "L1",
+   "record": "11-4",
    "rank_div": 1
   }
  ]
