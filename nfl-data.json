@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T03:59:52Z",
+  "updated": "2026-12-26T10:51:56Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 16
@@ -56,7 +56,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 13,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      0,
      0,
@@ -129,7 +129,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 7,
-    "record": "8-6",
+    "record": "8-7",
     "linescore": [
      0,
      7,
@@ -2005,7 +2005,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 31,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      7,
      0,
@@ -2325,7 +2325,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 28,
-    "record": "8-6",
+    "record": "8-7",
     "linescore": [
      7,
      7,
@@ -3029,7 +3029,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 31,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      0,
      10,
@@ -3394,7 +3394,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 26,
-    "record": "8-6",
+    "record": "8-7",
     "linescore": [
      7,
      9,
@@ -4124,7 +4124,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 24,
-    "record": "8-6",
+    "record": "8-7",
     "linescore": [
      3,
      7,
@@ -4442,7 +4442,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 30,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      7,
      13,
@@ -5610,7 +5610,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 29,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      7,
      6,
@@ -5759,7 +5759,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 34,
-    "record": "8-6",
+    "record": "8-7",
     "linescore": [
      0,
      7,
@@ -5807,7 +5807,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 14,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      3,
      0,
@@ -6494,7 +6494,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 16,
-    "record": "8-6",
+    "record": "8-7",
     "linescore": [
      3,
      6,
@@ -7638,7 +7638,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 35,
-    "record": "8-6",
+    "record": "8-7",
     "linescore": [
      7,
      21,
@@ -7737,7 +7737,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 20,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      0,
      10,
@@ -8544,7 +8544,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 24,
-    "record": "8-6",
+    "record": "8-7",
     "linescore": [
      3,
      7,
@@ -8836,7 +8836,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 17,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      0,
      9,
@@ -9469,7 +9469,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 20,
-    "record": "8-6",
+    "record": "8-7",
     "linescore": [
      3,
      3,
@@ -9714,7 +9714,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 17,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      0,
      14,
@@ -10637,7 +10637,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 34,
-    "record": "8-6",
+    "record": "8-7",
     "linescore": [
      3,
      14,
@@ -10710,7 +10710,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 21,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      7,
      0,
@@ -11977,7 +11977,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 26,
-    "record": "8-6",
+    "record": "8-7",
     "linescore": [
      6,
      7,
@@ -12902,7 +12902,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 17,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      0,
      17,
@@ -13147,7 +13147,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 10,
-    "record": "8-6",
+    "record": "8-7",
     "linescore": [
      0,
      7,
@@ -14096,7 +14096,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 36,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      14,
      16,
@@ -14974,7 +14974,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 38,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      7,
      10,
@@ -15021,7 +15021,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 12,
-    "record": "8-6",
+    "record": "8-7",
     "linescore": [
      3,
      3,
@@ -15313,7 +15313,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": 25,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      3,
      3,
@@ -16142,7 +16142,7 @@
     "code": "LA",
     "name": "Rams",
     "score": 30,
-    "record": "8-6",
+    "record": "8-7",
     "linescore": [
      0,
      7,
@@ -16482,19 +16482,24 @@
     "name": "Packers",
     "score": 19,
     "record": "8-7",
-    "linescore": null,
+    "linescore": [
+     0,
+     10,
+     0,
+     9
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Love",
+      "line": "270 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "J. Jacobs",
+      "line": "29 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "S. Williams",
+      "line": "6 rec, 105 yds"
      }
     }
    },
@@ -16503,19 +16508,24 @@
     "name": "Bears",
     "score": 21,
     "record": "12-3",
-    "linescore": null,
+    "linescore": [
+     7,
+     0,
+     7,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "C. Williams",
+      "line": "120 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "D. Swift",
+      "line": "63 yds, 2 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "C. Loveland",
+      "line": "3 rec, 22 yds"
      }
     }
    }
@@ -16545,19 +16555,24 @@
     "name": "Bills",
     "score": 24,
     "record": "13-2",
-    "linescore": null,
+    "linescore": [
+     3,
+     7,
+     0,
+     14
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Allen",
+      "line": "291 yds, 3 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "J. Cook",
+      "line": "56 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "K. Shakir",
+      "line": "7 rec, 103 yds"
      }
     }
    },
@@ -16566,19 +16581,24 @@
     "name": "Broncos",
     "score": 20,
     "record": "11-4",
-    "linescore": null,
+    "linescore": [
+     3,
+     3,
+     3,
+     11
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "B. Nix",
+      "line": "311 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "R. Harvey",
+      "line": "33 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "P. Bryant",
+      "line": "10 rec, 131 yds"
      }
     }
    }
@@ -16587,7 +16607,7 @@
    "game_id": "2026_16_LA_SEA",
    "season": 2026,
    "week": 16,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-25T20:15:00-05:00",
    "weekday": "Friday",
    "venue": "Lumen Field",
@@ -16606,42 +16626,52 @@
    "away": {
     "code": "LA",
     "name": "Rams",
-    "score": null,
-    "record": "8-6",
-    "linescore": null,
+    "score": 13,
+    "record": "8-7",
+    "linescore": [
+     7,
+     3,
+     0,
+     3
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "M. Stafford",
+      "line": "191 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "B. Corum",
+      "line": "56 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "K. Mumpfield",
+      "line": "6 rec, 73 yds"
      }
     }
    },
    "home": {
     "code": "SEA",
     "name": "Seahawks",
-    "score": null,
-    "record": "9-5",
-    "linescore": null,
+    "score": 20,
+    "record": "10-5",
+    "linescore": [
+     3,
+     7,
+     0,
+     10
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "S. Darnold",
+      "line": "173 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "E. Wilson",
+      "line": "113 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Smith-Njigba",
+      "line": "9 rec, 121 yds"
      }
     }
    }
@@ -16663,7 +16693,7 @@
     "line": 8.5,
     "display": "CIN -8.5"
    },
-   "total": 52.5,
+   "total": 53.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -16978,7 +17008,7 @@
     "line": 6.5,
     "display": "NO -6.5"
    },
-   "total": 44.5,
+   "total": 45.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -17665,15 +17695,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Seahawks",
+    "favorite_code": "SEA",
+    "line": 3.5,
+    "display": "SEA -3.5"
+   },
+   "total": 46.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "SEA",
     "name": "Seahawks",
     "score": null,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17849,8 +17884,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Bills",
+    "favorite_code": "BUF",
+    "line": 15.5,
+    "display": "BUF -15.5"
+   },
+   "total": 46.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -17970,15 +18010,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Rams",
+    "favorite_code": "LA",
+    "line": 3.5,
+    "display": "LA -3.5"
+   },
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "LA",
     "name": "Rams",
     "score": null,
-    "record": "8-6",
+    "record": "8-7",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18280,8 +18325,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Broncos",
+    "favorite_code": "DEN",
+    "line": 3.0,
+    "display": "DEN -3"
+   },
+   "total": 39.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -18344,7 +18394,7 @@
     "line": 4.5,
     "display": "GB -4.5"
    },
-   "total": 45.5,
+   "total": 46.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -18989,7 +19039,7 @@
     "code": "SEA",
     "name": "Seahawks",
     "score": null,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19010,7 +19060,7 @@
     "code": "LA",
     "name": "Rams",
     "score": null,
-    "record": "8-6",
+    "record": "8-7",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19325,19 +19375,19 @@
    "name": "Seahawks",
    "conference": "NFC",
    "division": "NFC West",
-   "wins": 9,
+   "wins": 10,
    "losses": 5,
    "ties": 0,
-   "pct": 0.643,
-   "pf": 339,
-   "pa": 232,
-   "net": 107,
-   "home": "6-2",
+   "pct": 0.667,
+   "pf": 359,
+   "pa": 245,
+   "net": 114,
+   "home": "7-2",
    "road": "3-3",
-   "div": "2-2",
-   "conf": "5-4",
-   "streak": "W3",
-   "record": "9-5",
+   "div": "3-2",
+   "conf": "6-4",
+   "streak": "W4",
+   "record": "10-5",
    "rank_div": 2
   },
   {
@@ -19366,18 +19416,18 @@
    "conference": "NFC",
    "division": "NFC West",
    "wins": 8,
-   "losses": 6,
+   "losses": 7,
    "ties": 0,
-   "pct": 0.571,
-   "pf": 326,
-   "pa": 267,
-   "net": 59,
+   "pct": 0.533,
+   "pf": 339,
+   "pa": 287,
+   "net": 52,
    "home": "4-4",
-   "road": "4-2",
-   "div": "1-3",
-   "conf": "6-3",
-   "streak": "W1",
-   "record": "8-6",
+   "road": "4-3",
+   "div": "1-4",
+   "conf": "6-4",
+   "streak": "L1",
+   "record": "8-7",
    "rank_div": 3
   },
   {
