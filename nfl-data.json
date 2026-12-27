@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T20:35:50Z",
+  "updated": "2026-12-27T00:16:43Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 16
@@ -16816,8 +16816,8 @@
    "spread": {
     "favorite": "Buccaneers",
     "favorite_code": "TB",
-    "line": 3.0,
-    "display": "TB -3"
+    "line": 3.5,
+    "display": "TB -3.5"
    },
    "total": 41.5,
    "overtime": false,
@@ -17443,13 +17443,8 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Bengals",
-    "favorite_code": "CIN",
-    "line": 7.0,
-    "display": "CIN -7"
-   },
-   "total": 50.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -17758,13 +17753,8 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Browns",
-    "favorite_code": "CLE",
-    "line": 6.0,
-    "display": "CLE -6"
-   },
-   "total": 40.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": false,
    "away": {
