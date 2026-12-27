@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T00:16:43Z",
+  "updated": "2026-12-27T06:46:23Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 16
@@ -275,7 +275,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 33,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      14,
      10,
@@ -496,7 +496,7 @@
     "code": "IND",
     "name": "Colts",
     "score": 23,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      6,
      7,
@@ -934,7 +934,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 39,
-    "record": "10-4",
+    "record": "10-5",
     "linescore": [
      3,
      7,
@@ -981,7 +981,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 22,
-    "record": "6-7-1",
+    "record": "7-7-1",
     "linescore": [
      3,
      6,
@@ -1419,7 +1419,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 9,
-    "record": "10-4",
+    "record": "10-5",
     "linescore": [
      3,
      3,
@@ -1492,7 +1492,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 20,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      0,
      7,
@@ -2078,7 +2078,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 20,
-    "record": "6-7-1",
+    "record": "7-7-1",
     "linescore": [
      0,
      10,
@@ -2224,7 +2224,7 @@
     "code": "IND",
     "name": "Colts",
     "score": 30,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      7,
      13,
@@ -2690,7 +2690,7 @@
     "code": "IND",
     "name": "Colts",
     "score": 19,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      3,
      10,
@@ -2956,7 +2956,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 27,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      7,
      10,
@@ -3055,7 +3055,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 33,
-    "record": "6-7-1",
+    "record": "7-7-1",
     "linescore": [
      7,
      10,
@@ -3175,7 +3175,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 23,
-    "record": "10-4",
+    "record": "10-5",
     "linescore": [
      10,
      7,
@@ -3613,7 +3613,7 @@
     "code": "IND",
     "name": "Colts",
     "score": 30,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      0,
      10,
@@ -3639,7 +3639,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 13,
-    "record": "6-7-1",
+    "record": "7-7-1",
     "linescore": [
      6,
      0,
@@ -3931,7 +3931,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 17,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      0,
      3,
@@ -4296,7 +4296,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 15,
-    "record": "10-4",
+    "record": "10-5",
     "linescore": [
      3,
      6,
@@ -4927,7 +4927,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 31,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      7,
      14,
@@ -5073,7 +5073,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 23,
-    "record": "10-4",
+    "record": "10-5",
     "linescore": [
      3,
      3,
@@ -5219,7 +5219,7 @@
     "code": "IND",
     "name": "Colts",
     "score": 22,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      6,
      7,
@@ -5391,7 +5391,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 27,
-    "record": "6-7-1",
+    "record": "7-7-1",
     "linescore": [
      6,
      6,
@@ -6127,7 +6127,7 @@
     "code": "IND",
     "name": "Colts",
     "score": 20,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      0,
      13,
@@ -6760,7 +6760,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 17,
-    "record": "6-7-1",
+    "record": "7-7-1",
     "linescore": [
      3,
      0,
@@ -7052,7 +7052,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 35,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      0,
      0,
@@ -7273,7 +7273,7 @@
     "code": "IND",
     "name": "Colts",
     "score": 10,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      7,
      3,
@@ -7299,7 +7299,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 16,
-    "record": "10-4",
+    "record": "10-5",
     "linescore": [
      0,
      6,
@@ -8030,7 +8030,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 43,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      0,
      14,
@@ -8153,7 +8153,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 15,
-    "record": "10-4",
+    "record": "10-5",
     "linescore": [
      0,
      7,
@@ -8226,7 +8226,7 @@
     "code": "IND",
     "name": "Colts",
     "score": 7,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      0,
      0,
@@ -8763,7 +8763,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 27,
-    "record": "6-7-1",
+    "record": "7-7-1",
     "linescore": [
      3,
      10,
@@ -8956,7 +8956,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 34,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      7,
      17,
@@ -9128,7 +9128,7 @@
     "code": "IND",
     "name": "Colts",
     "score": 23,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      7,
      0,
@@ -9495,7 +9495,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 13,
-    "record": "6-7-1",
+    "record": "7-7-1",
     "linescore": [
      3,
      7,
@@ -9933,7 +9933,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 6,
-    "record": "10-4",
+    "record": "10-5",
     "linescore": [
      0,
      6,
@@ -9980,7 +9980,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 24,
-    "record": "6-7-1",
+    "record": "7-7-1",
     "linescore": [
      0,
      10,
@@ -10272,7 +10272,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 30,
-    "record": "10-4",
+    "record": "10-5",
     "linescore": [
      10,
      7,
@@ -10371,7 +10371,7 @@
     "code": "IND",
     "name": "Colts",
     "score": 24,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      0,
      14,
@@ -10882,7 +10882,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 38,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      3,
      21,
@@ -11002,7 +11002,7 @@
     "code": "IND",
     "name": "Colts",
     "score": 3,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      3,
      0,
@@ -11805,7 +11805,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 10,
-    "record": "10-4",
+    "record": "10-5",
     "linescore": [
      7,
      3,
@@ -11878,7 +11878,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 20,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      0,
      10,
@@ -11904,7 +11904,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 22,
-    "record": "6-7-1",
+    "record": "7-7-1",
     "linescore": [
      0,
      7,
@@ -12342,7 +12342,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 19,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      6,
      3,
@@ -12490,7 +12490,7 @@
     "code": "IND",
     "name": "Colts",
     "score": 30,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      7,
      16,
@@ -12709,7 +12709,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 28,
-    "record": "10-4",
+    "record": "10-5",
     "linescore": [
      14,
      0,
@@ -12829,7 +12829,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 27,
-    "record": "6-7-1",
+    "record": "7-7-1",
     "linescore": [
      0,
      7,
@@ -13340,7 +13340,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 10,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      7,
      3,
@@ -13632,7 +13632,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 20,
-    "record": "6-7-1",
+    "record": "7-7-1",
     "linescore": [
      0,
      3,
@@ -13877,7 +13877,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 30,
-    "record": "10-4",
+    "record": "10-5",
     "linescore": [
      10,
      10,
@@ -14143,7 +14143,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 10,
-    "record": "10-4",
+    "record": "10-5",
     "linescore": [
      0,
      0,
@@ -14388,7 +14388,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 30,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      3,
      10,
@@ -14727,7 +14727,7 @@
     "code": "IND",
     "name": "Colts",
     "score": 27,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      3,
      14,
@@ -14827,7 +14827,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 22,
-    "record": "6-7-1",
+    "record": "7-7-1",
     "linescore": [
      3,
      3,
@@ -15459,7 +15459,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 20,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      7,
      6,
@@ -15897,7 +15897,7 @@
     "code": "IND",
     "name": "Colts",
     "score": 14,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": [
      0,
      7,
@@ -15996,7 +15996,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": 21,
-    "record": "6-7-1",
+    "record": "7-7-1",
     "linescore": [
      0,
      7,
@@ -16288,7 +16288,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": 24,
-    "record": "10-4",
+    "record": "10-5",
     "linescore": [
      7,
      3,
@@ -16680,11 +16680,11 @@
    "game_id": "2026_16_CIN_IND",
    "season": 2026,
    "week": 16,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-26T16:30:00-05:00",
    "weekday": "Saturday",
    "venue": "Lucas Oil Stadium",
-   "roof": null,
+   "roof": "closed",
    "network": "",
    "recap_url": "",
    "spread": {
@@ -16699,42 +16699,52 @@
    "away": {
     "code": "CIN",
     "name": "Bengals",
-    "score": null,
-    "record": "9-5",
-    "linescore": null,
+    "score": 41,
+    "record": "10-5",
+    "linescore": [
+     7,
+     13,
+     14,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Burrow",
+      "line": "117 yds, 4 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "S. Perine",
+      "line": "137 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Chase",
+      "line": "5 rec, 30 yds"
      }
     }
    },
    "home": {
     "code": "IND",
     "name": "Colts",
-    "score": null,
-    "record": "4-10",
-    "linescore": null,
+    "score": 23,
+    "record": "4-11",
+    "linescore": [
+     6,
+     10,
+     0,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "A. Richardson",
+      "line": "203 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "A. Richardson",
+      "line": "83 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "T. Warren",
+      "line": "7 rec, 83 yds"
      }
     }
    }
@@ -16743,7 +16753,7 @@
    "game_id": "2026_16_WAS_MIN",
    "season": 2026,
    "week": 16,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-26T20:00:00-05:00",
    "weekday": "Saturday",
    "venue": "U.S. Bank Stadium",
@@ -16762,42 +16772,52 @@
    "away": {
     "code": "WAS",
     "name": "Commanders",
-    "score": null,
-    "record": "6-7-1",
-    "linescore": null,
+    "score": 17,
+    "record": "7-7-1",
+    "linescore": [
+     0,
+     3,
+     7,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Daniels",
+      "line": "218 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "J. Croskey-Merritt",
+      "line": "128 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "A. Williams",
+      "line": "5 rec, 103 yds"
      }
     }
    },
    "home": {
     "code": "MIN",
     "name": "Vikings",
-    "score": null,
-    "record": "10-4",
-    "linescore": null,
+    "score": 10,
+    "record": "10-5",
+    "linescore": [
+     7,
+     3,
+     0,
+     0
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "K. Cousins",
+      "line": "231 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "A. Jones",
+      "line": "71 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Jefferson",
+      "line": "6 rec, 59 yds"
      }
     }
    }
@@ -16816,10 +16836,10 @@
    "spread": {
     "favorite": "Buccaneers",
     "favorite_code": "TB",
-    "line": 3.5,
-    "display": "TB -3.5"
+    "line": 3.0,
+    "display": "TB -3"
    },
-   "total": 41.5,
+   "total": 40.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -17005,10 +17025,10 @@
    "spread": {
     "favorite": "Saints",
     "favorite_code": "NO",
-    "line": 6.5,
-    "display": "NO -6.5"
+    "line": 7.0,
+    "display": "NO -7"
    },
-   "total": 45.5,
+   "total": 44.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -17131,8 +17151,8 @@
    "spread": {
     "favorite": "Panthers",
     "favorite_code": "CAR",
-    "line": 3.0,
-    "display": "CAR -3"
+    "line": 2.5,
+    "display": "CAR -2.5"
    },
    "total": 42.5,
    "overtime": false,
@@ -17323,7 +17343,7 @@
     "line": 3.5,
     "display": "JAX -3.5"
    },
-   "total": 55.5,
+   "total": 54.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -17443,8 +17463,13 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Bengals",
+    "favorite_code": "CIN",
+    "line": 7.0,
+    "display": "CIN -7"
+   },
+   "total": 50.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -17472,7 +17497,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": null,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17514,7 +17539,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": null,
-    "record": "6-7-1",
+    "record": "7-7-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17753,15 +17778,20 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": null,
-   "total": null,
+   "spread": {
+    "favorite": "Browns",
+    "favorite_code": "CLE",
+    "line": 6.5,
+    "display": "CLE -6.5"
+   },
+   "total": 40.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "IND",
     "name": "Colts",
     "score": null,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17940,17 +17970,17 @@
    "spread": {
     "favorite": "Vikings",
     "favorite_code": "MIN",
-    "line": 3.5,
-    "display": "MIN -3.5"
+    "line": 3.0,
+    "display": "MIN -3"
    },
-   "total": 42.5,
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
     "code": "MIN",
     "name": "Vikings",
     "score": null,
-    "record": "10-4",
+    "record": "10-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18702,7 +18732,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": null,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18934,7 +18964,7 @@
     "code": "IND",
     "name": "Colts",
     "score": null,
-    "record": "4-10",
+    "record": "4-11",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19108,7 +19138,7 @@
     "code": "MIN",
     "name": "Vikings",
     "score": null,
-    "record": "10-4",
+    "record": "10-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19340,7 +19370,7 @@
     "code": "WAS",
     "name": "Commanders",
     "score": null,
-    "record": "6-7-1",
+    "record": "7-7-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19485,19 +19515,19 @@
    "name": "Bengals",
    "conference": "AFC",
    "division": "AFC North",
-   "wins": 9,
+   "wins": 10,
    "losses": 5,
    "ties": 0,
-   "pct": 0.643,
-   "pf": 377,
-   "pa": 316,
-   "net": 61,
+   "pct": 0.667,
+   "pf": 418,
+   "pa": 339,
+   "net": 79,
    "home": "5-1",
-   "road": "4-4",
+   "road": "5-4",
    "div": "2-2",
-   "conf": "6-3",
-   "streak": "L1",
-   "record": "9-5",
+   "conf": "7-3",
+   "streak": "W1",
+   "record": "10-5",
    "rank_div": 1
   },
   {
@@ -19606,18 +19636,18 @@
    "conference": "AFC",
    "division": "AFC South",
    "wins": 4,
-   "losses": 10,
+   "losses": 11,
    "ties": 0,
-   "pct": 0.286,
-   "pf": 282,
-   "pa": 351,
-   "net": -69,
-   "home": "2-4",
+   "pct": 0.267,
+   "pf": 305,
+   "pa": 392,
+   "net": -87,
+   "home": "2-5",
    "road": "2-6",
    "div": "1-4",
-   "conf": "2-7",
-   "streak": "L1",
-   "record": "4-10",
+   "conf": "2-8",
+   "streak": "L2",
+   "record": "4-11",
    "rank_div": 3
   },
   {
@@ -19846,18 +19876,18 @@
    "conference": "NFC",
    "division": "NFC North",
    "wins": 10,
-   "losses": 4,
+   "losses": 5,
    "ties": 0,
-   "pct": 0.714,
-   "pf": 278,
-   "pa": 228,
-   "net": 50,
-   "home": "5-2",
+   "pct": 0.667,
+   "pf": 288,
+   "pa": 245,
+   "net": 43,
+   "home": "5-3",
    "road": "5-2",
    "div": "3-2",
-   "conf": "7-3",
-   "streak": "L1",
-   "record": "10-4",
+   "conf": "7-4",
+   "streak": "L2",
+   "record": "10-5",
    "rank_div": 3
   },
   {
@@ -19905,19 +19935,19 @@
    "name": "Commanders",
    "conference": "NFC",
    "division": "NFC East",
-   "wins": 6,
+   "wins": 7,
    "losses": 7,
    "ties": 1,
-   "pct": 0.464,
-   "pf": 308,
-   "pa": 328,
-   "net": -20,
+   "pct": 0.5,
+   "pf": 325,
+   "pa": 338,
+   "net": -13,
    "home": "4-3-1",
-   "road": "2-4",
+   "road": "3-4",
    "div": "2-2-1",
-   "conf": "4-5-1",
-   "streak": "L1",
-   "record": "6-7-1",
+   "conf": "5-5-1",
+   "streak": "W1",
+   "record": "7-7-1",
    "rank_div": 2
   },
   {
