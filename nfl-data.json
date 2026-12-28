@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T23:24:37Z",
+  "updated": "2026-12-28T04:05:13Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 16
@@ -103,7 +103,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 27,
-    "record": "13-1",
+    "record": "13-2",
     "linescore": [
      3,
      7,
@@ -715,7 +715,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 10,
-    "record": "3-11",
+    "record": "3-12",
     "linescore": [
      3,
      0,
@@ -861,7 +861,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 27,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      7,
      10,
@@ -1153,7 +1153,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 31,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      7,
      7,
@@ -1812,7 +1812,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 20,
-    "record": "3-11",
+    "record": "3-12",
     "linescore": [
      7,
      3,
@@ -1932,7 +1932,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 26,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      0,
      10,
@@ -2177,7 +2177,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 35,
-    "record": "13-1",
+    "record": "13-2",
     "linescore": [
      7,
      7,
@@ -2251,7 +2251,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 33,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      10,
      7,
@@ -2810,7 +2810,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 24,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      7,
      7,
@@ -2883,7 +2883,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 7,
-    "record": "3-11",
+    "record": "3-12",
     "linescore": [
      0,
      0,
@@ -3128,7 +3128,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 36,
-    "record": "13-1",
+    "record": "13-2",
     "linescore": [
      7,
      10,
@@ -3321,7 +3321,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 35,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      3,
      13,
@@ -3686,7 +3686,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 18,
-    "record": "3-11",
+    "record": "3-12",
     "linescore": [
      7,
      0,
@@ -4343,7 +4343,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 30,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      7,
      3,
@@ -4369,7 +4369,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 27,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      7,
      6,
@@ -4515,7 +4515,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 24,
-    "record": "13-1",
+    "record": "13-2",
     "linescore": [
      0,
      3,
@@ -5000,7 +5000,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 17,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      7,
      0,
@@ -5318,7 +5318,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 3,
-    "record": "3-11",
+    "record": "3-12",
     "linescore": [
      3,
      0,
@@ -5584,7 +5584,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 32,
-    "record": "13-1",
+    "record": "13-2",
     "linescore": [
      7,
      14,
@@ -6101,7 +6101,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 26,
-    "record": "3-11",
+    "record": "3-12",
     "linescore": [
      0,
      0,
@@ -6567,7 +6567,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 22,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      9,
      10,
@@ -6640,7 +6640,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 30,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      7,
      6,
@@ -6786,7 +6786,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 23,
-    "record": "13-1",
+    "record": "13-2",
     "linescore": [
      13,
      7,
@@ -6979,7 +6979,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 20,
-    "record": "13-1",
+    "record": "13-2",
     "linescore": [
      7,
      7,
@@ -7445,7 +7445,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 24,
-    "record": "3-11",
+    "record": "3-12",
     "linescore": [
      14,
      0,
@@ -7664,7 +7664,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 21,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      3,
      3,
@@ -7711,7 +7711,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 3,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      0,
      0,
@@ -8003,7 +8003,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 36,
-    "record": "3-11",
+    "record": "3-12",
     "linescore": [
      13,
      0,
@@ -8299,7 +8299,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 38,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      7,
      7,
@@ -8591,7 +8591,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 24,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      7,
      10,
@@ -9201,7 +9201,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 35,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      0,
      14,
@@ -9761,7 +9761,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 17,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      0,
      10,
@@ -9787,7 +9787,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 38,
-    "record": "13-1",
+    "record": "13-2",
     "linescore": [
      14,
      7,
@@ -10126,7 +10126,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 35,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      7,
      7,
@@ -10590,7 +10590,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 23,
-    "record": "3-11",
+    "record": "3-12",
     "linescore": [
      3,
      7,
@@ -10736,7 +10736,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 13,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      7,
      3,
@@ -10783,7 +10783,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 46,
-    "record": "13-1",
+    "record": "13-2",
     "linescore": [
      7,
      10,
@@ -11294,7 +11294,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 30,
-    "record": "3-11",
+    "record": "3-12",
     "linescore": [
      3,
      6,
@@ -11466,7 +11466,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 34,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      14,
      13,
@@ -11659,7 +11659,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 24,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      0,
      10,
@@ -11831,7 +11831,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 35,
-    "record": "13-1",
+    "record": "13-2",
     "linescore": [
      7,
      21,
@@ -12170,7 +12170,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 10,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      0,
      3,
@@ -12537,7 +12537,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 20,
-    "record": "3-11",
+    "record": "3-12",
     "linescore": [
      7,
      3,
@@ -12928,7 +12928,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 20,
-    "record": "13-1",
+    "record": "13-2",
     "linescore": [
      3,
      0,
@@ -12975,7 +12975,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 16,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      0,
      3,
@@ -13121,7 +13121,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 17,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      0,
      9,
@@ -13486,7 +13486,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 33,
-    "record": "13-1",
+    "record": "13-2",
     "linescore": [
      6,
      14,
@@ -13658,7 +13658,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 27,
-    "record": "3-11",
+    "record": "3-12",
     "linescore": [
      10,
      3,
@@ -14362,7 +14362,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 20,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      3,
      3,
@@ -14508,7 +14508,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 24,
-    "record": "3-11",
+    "record": "3-12",
     "linescore": [
      0,
      10,
@@ -14901,7 +14901,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 18,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      3,
      3,
@@ -15047,7 +15047,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 27,
-    "record": "13-1",
+    "record": "13-2",
     "linescore": [
      7,
      10,
@@ -15240,7 +15240,7 @@
     "code": "SF",
     "name": "49ers",
     "score": 31,
-    "record": "13-1",
+    "record": "13-2",
     "linescore": [
      14,
      7,
@@ -15923,7 +15923,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": 20,
-    "record": "3-11",
+    "record": "3-12",
     "linescore": [
      14,
      6,
@@ -16215,7 +16215,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": 30,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": [
      3,
      17,
@@ -16361,7 +16361,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": 20,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": [
      7,
      7,
@@ -17266,7 +17266,7 @@
    "game_id": "2026_16_TEN_LV",
    "season": 2026,
    "week": 16,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-27T16:05:00-05:00",
    "weekday": "Sunday",
    "venue": "Allegiant Stadium",
@@ -17285,42 +17285,52 @@
    "away": {
     "code": "TEN",
     "name": "Titans",
-    "score": null,
-    "record": "3-11",
-    "linescore": null,
+    "score": 10,
+    "record": "3-12",
+    "linescore": [
+     0,
+     0,
+     3,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "C. Ward",
+      "line": "225 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "T. Pollard",
+      "line": "51 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "C. Ridley",
+      "line": "6 rec, 101 yds"
      }
     }
    },
    "home": {
     "code": "LV",
     "name": "Raiders",
-    "score": null,
-    "record": "5-9",
-    "linescore": null,
+    "score": 16,
+    "record": "6-9",
+    "linescore": [
+     3,
+     10,
+     3,
+     0
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "F. Mendoza",
+      "line": "241 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "A. Jeanty",
+      "line": "101 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "B. Bowers",
+      "line": "9 rec, 99 yds"
      }
     }
    }
@@ -17329,7 +17339,7 @@
    "game_id": "2026_16_SF_KC",
    "season": 2026,
    "week": 16,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-27T16:25:00-05:00",
    "weekday": "Sunday",
    "venue": "GEHA Field at Arrowhead Stadium",
@@ -17348,42 +17358,52 @@
    "away": {
     "code": "SF",
     "name": "49ers",
-    "score": null,
-    "record": "13-1",
-    "linescore": null,
+    "score": 9,
+    "record": "13-2",
+    "linescore": [
+     3,
+     3,
+     0,
+     3
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "B. Purdy",
+      "line": "206 yds, 0 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "C. McCaffrey",
+      "line": "20 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "K. Allen",
+      "line": "7 rec, 79 yds"
      }
     }
    },
    "home": {
     "code": "KC",
     "name": "Chiefs",
-    "score": null,
-    "record": "9-5",
-    "linescore": null,
+    "score": 20,
+    "record": "10-5",
+    "linescore": [
+     0,
+     6,
+     7,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "P. Mahomes",
+      "line": "196 yds, 2 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "K. III",
+      "line": "65 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "T. Kelce",
+      "line": "6 rec, 60 yds"
      }
     }
    }
@@ -17405,7 +17425,7 @@
     "line": 3.0,
     "display": "JAX -3"
    },
-   "total": 56.5,
+   "total": 57.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -17465,8 +17485,8 @@
    "spread": {
     "favorite": "Lions",
     "favorite_code": "DET",
-    "line": 6.0,
-    "display": "DET -6"
+    "line": 6.5,
+    "display": "DET -6.5"
    },
    "total": 50.5,
    "overtime": false,
@@ -17588,13 +17608,8 @@
    "roof": "outdoors",
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Jaguars",
-    "favorite_code": "JAX",
-    "line": 7.5,
-    "display": "JAX -7.5"
-   },
-   "total": 46.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -17657,14 +17672,14 @@
     "line": 7.5,
     "display": "KC -7.5"
    },
-   "total": 45.5,
+   "total": 44.5,
    "overtime": false,
    "div_game": true,
    "away": {
     "code": "KC",
     "name": "Chiefs",
     "score": null,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17717,8 +17732,8 @@
    "spread": {
     "favorite": "Saints",
     "favorite_code": "NO",
-    "line": 2.5,
-    "display": "NO -2.5"
+    "line": 3.0,
+    "display": "NO -3"
    },
    "total": 44.5,
    "overtime": false,
@@ -17783,7 +17798,7 @@
     "line": 3.5,
     "display": "SEA -3.5"
    },
-   "total": 46.5,
+   "total": 45.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -17843,8 +17858,8 @@
    "spread": {
     "favorite": "Browns",
     "favorite_code": "CLE",
-    "line": 6.0,
-    "display": "CLE -6"
+    "line": 5.5,
+    "display": "CLE -5.5"
    },
    "total": 40.5,
    "overtime": false,
@@ -17903,13 +17918,8 @@
    "roof": null,
    "network": "",
    "recap_url": "",
-   "spread": {
-    "favorite": "Cowboys",
-    "favorite_code": "DAL",
-    "line": 2.5,
-    "display": "DAL -2.5"
-   },
-   "total": 52.5,
+   "spread": null,
+   "total": null,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -18035,7 +18045,7 @@
     "line": 4.5,
     "display": "MIN -4.5"
    },
-   "total": 39.5,
+   "total": 38.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -18095,8 +18105,8 @@
    "spread": {
     "favorite": "Rams",
     "favorite_code": "LA",
-    "line": 3.5,
-    "display": "LA -3.5"
+    "line": 4.5,
+    "display": "LA -4.5"
    },
    "total": 40.5,
    "overtime": false,
@@ -18158,8 +18168,8 @@
    "spread": {
     "favorite": "Steelers",
     "favorite_code": "PIT",
-    "line": 2.5,
-    "display": "PIT -2.5"
+    "line": 1.5,
+    "display": "PIT -1.5"
    },
    "total": 38.5,
    "overtime": false,
@@ -18189,7 +18199,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": null,
-    "record": "3-11",
+    "record": "3-12",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18221,8 +18231,8 @@
    "spread": {
     "favorite": "Raiders",
     "favorite_code": "LV",
-    "line": 4.5,
-    "display": "LV -4.5"
+    "line": 5.5,
+    "display": "LV -5.5"
    },
    "total": 46.5,
    "overtime": false,
@@ -18231,7 +18241,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": null,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18284,8 +18294,8 @@
    "spread": {
     "favorite": "Bears",
     "favorite_code": "CHI",
-    "line": 3.5,
-    "display": "CHI -3.5"
+    "line": 4.5,
+    "display": "CHI -4.5"
    },
    "total": 51.5,
    "overtime": false,
@@ -18378,7 +18388,7 @@
     "code": "SF",
     "name": "49ers",
     "score": null,
-    "record": "13-1",
+    "record": "13-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18541,7 +18551,7 @@
     "code": "SF",
     "name": "49ers",
     "score": null,
-    "record": "13-1",
+    "record": "13-2",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18947,7 +18957,7 @@
     "code": "TEN",
     "name": "Titans",
     "score": null,
-    "record": "3-11",
+    "record": "3-12",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19063,7 +19073,7 @@
     "code": "LV",
     "name": "Raiders",
     "score": null,
-    "record": "5-9",
+    "record": "6-9",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19084,7 +19094,7 @@
     "code": "KC",
     "name": "Chiefs",
     "score": null,
-    "record": "9-5",
+    "record": "10-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19518,18 +19528,18 @@
    "conference": "NFC",
    "division": "NFC West",
    "wins": 13,
-   "losses": 1,
+   "losses": 2,
    "ties": 0,
-   "pct": 0.929,
-   "pf": 427,
-   "pa": 279,
-   "net": 148,
+   "pct": 0.867,
+   "pf": 436,
+   "pa": 299,
+   "net": 137,
    "home": "8-0",
-   "road": "5-1",
+   "road": "5-2",
    "div": "5-0",
    "conf": "9-1",
-   "streak": "W7",
-   "record": "13-1",
+   "streak": "L1",
+   "record": "13-2",
    "rank_div": 1
   },
   {
@@ -19818,18 +19828,18 @@
    "conference": "AFC",
    "division": "AFC South",
    "wins": 3,
-   "losses": 11,
+   "losses": 12,
    "ties": 0,
-   "pct": 0.214,
-   "pf": 288,
-   "pa": 392,
-   "net": -104,
+   "pct": 0.2,
+   "pf": 298,
+   "pa": 408,
+   "net": -110,
    "home": "2-5",
-   "road": "1-6",
+   "road": "1-7",
    "div": "2-3",
-   "conf": "2-7",
-   "streak": "W1",
-   "record": "3-11",
+   "conf": "2-8",
+   "streak": "L1",
+   "record": "3-12",
    "rank_div": 4
   },
   {
@@ -19897,19 +19907,19 @@
    "name": "Raiders",
    "conference": "AFC",
    "division": "AFC West",
-   "wins": 5,
+   "wins": 6,
    "losses": 9,
    "ties": 0,
-   "pct": 0.357,
-   "pf": 339,
-   "pa": 412,
-   "net": -73,
-   "home": "1-6",
+   "pct": 0.4,
+   "pf": 355,
+   "pa": 422,
+   "net": -67,
+   "home": "2-6",
    "road": "4-3",
    "div": "1-4",
-   "conf": "4-6",
-   "streak": "L2",
-   "record": "5-9",
+   "conf": "5-6",
+   "streak": "W1",
+   "record": "6-9",
    "rank_div": 3
   },
   {
@@ -20057,19 +20067,19 @@
    "name": "Chiefs",
    "conference": "AFC",
    "division": "AFC West",
-   "wins": 9,
+   "wins": 10,
    "losses": 5,
    "ties": 0,
-   "pct": 0.643,
-   "pf": 338,
-   "pa": 239,
-   "net": 99,
-   "home": "5-1",
+   "pct": 0.667,
+   "pf": 358,
+   "pa": 248,
+   "net": 110,
+   "home": "6-1",
    "road": "4-4",
    "div": "3-1",
    "conf": "6-4",
-   "streak": "L2",
-   "record": "9-5",
+   "streak": "W1",
+   "record": "10-5",
    "rank_div": 2
   },
   {
