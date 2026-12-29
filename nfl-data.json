@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T23:36:15Z",
+  "updated": "2026-12-29T16:40:03Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 16
@@ -349,7 +349,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 31,
-    "record": "11-3",
+    "record": "12-3",
     "linescore": [
      7,
      0,
@@ -1080,7 +1080,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 28,
-    "record": "8-5-1",
+    "record": "8-6-1",
     "linescore": [
      7,
      7,
@@ -1200,7 +1200,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 31,
-    "record": "11-3",
+    "record": "12-3",
     "linescore": [
      0,
      10,
@@ -2299,7 +2299,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 6,
-    "record": "8-5-1",
+    "record": "8-6-1",
     "linescore": [
      0,
      3,
@@ -2617,7 +2617,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 31,
-    "record": "11-3",
+    "record": "12-3",
     "linescore": [
      0,
      10,
@@ -2909,7 +2909,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 12,
-    "record": "8-5-1",
+    "record": "8-6-1",
     "linescore": [
      3,
      6,
@@ -4077,7 +4077,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 36,
-    "record": "8-5-1",
+    "record": "8-6-1",
     "linescore": [
      3,
      16,
@@ -4562,7 +4562,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 26,
-    "record": "11-3",
+    "record": "12-3",
     "linescore": [
      3,
      13,
@@ -5365,7 +5365,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 27,
-    "record": "8-5-1",
+    "record": "8-6-1",
     "linescore": [
      3,
      0,
@@ -5511,7 +5511,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 45,
-    "record": "11-3",
+    "record": "12-3",
     "linescore": [
      0,
      24,
@@ -6273,7 +6273,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 27,
-    "record": "8-5-1",
+    "record": "8-6-1",
     "linescore": [
      7,
      3,
@@ -7198,7 +7198,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 27,
-    "record": "8-5-1",
+    "record": "8-6-1",
     "linescore": [
      7,
      7,
@@ -7591,7 +7591,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 20,
-    "record": "11-3",
+    "record": "12-3",
     "linescore": [
      7,
      3,
@@ -8179,7 +8179,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 19,
-    "record": "11-3",
+    "record": "12-3",
     "linescore": [
      3,
      3,
@@ -9248,7 +9248,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 19,
-    "record": "11-3",
+    "record": "12-3",
     "linescore": [
      3,
      3,
@@ -9396,7 +9396,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 19,
-    "record": "8-5-1",
+    "record": "8-6-1",
     "linescore": [
      6,
      0,
@@ -10006,7 +10006,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 21,
-    "record": "8-5-1",
+    "record": "8-6-1",
     "linescore": [
      0,
      7,
@@ -10079,7 +10079,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 35,
-    "record": "11-3",
+    "record": "12-3",
     "linescore": [
      7,
      14,
@@ -11393,7 +11393,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 31,
-    "record": "11-3",
+    "record": "12-3",
     "linescore": [
      0,
      10,
@@ -11758,7 +11758,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 23,
-    "record": "8-5-1",
+    "record": "8-6-1",
     "linescore": [
      10,
      10,
@@ -12050,7 +12050,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 35,
-    "record": "11-3",
+    "record": "12-3",
     "linescore": [
      3,
      16,
@@ -12464,7 +12464,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 34,
-    "record": "8-5-1",
+    "record": "8-6-1",
     "linescore": [
      6,
      14,
@@ -13194,7 +13194,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 20,
-    "record": "11-3",
+    "record": "12-3",
     "linescore": [
      7,
      0,
@@ -13512,7 +13512,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 23,
-    "record": "8-5-1",
+    "record": "8-6-1",
     "linescore": [
      10,
      6,
@@ -14534,7 +14534,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 31,
-    "record": "11-3",
+    "record": "12-3",
     "linescore": [
      7,
      10,
@@ -14948,7 +14948,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 10,
-    "record": "8-5-1",
+    "record": "8-6-1",
     "linescore": [
      7,
      3,
@@ -15704,7 +15704,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": 21,
-    "record": "8-5-1",
+    "record": "8-6-1",
     "linescore": [
      0,
      0,
@@ -16262,7 +16262,7 @@
     "code": "DET",
     "name": "Lions",
     "score": 27,
-    "record": "11-3",
+    "record": "12-3",
     "linescore": [
      3,
      7,
@@ -17485,7 +17485,7 @@
    "game_id": "2026_16_NYG_DET",
    "season": 2026,
    "week": 16,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-28T20:15:00-05:00",
    "weekday": "Monday",
    "venue": "Ford Field",
@@ -17504,42 +17504,52 @@
    "away": {
     "code": "NYG",
     "name": "Giants",
-    "score": null,
-    "record": "8-5-1",
-    "linescore": null,
+    "score": 10,
+    "record": "8-6-1",
+    "linescore": [
+     0,
+     0,
+     0,
+     10
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. McCarthy",
+      "line": "182 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "T. Jr.",
+      "line": "34 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "I. Likely",
+      "line": "7 rec, 96 yds"
      }
     }
    },
    "home": {
     "code": "DET",
     "name": "Lions",
-    "score": null,
-    "record": "11-3",
-    "linescore": null,
+    "score": 17,
+    "record": "12-3",
+    "linescore": [
+     0,
+     14,
+     0,
+     3
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Goff",
+      "line": "275 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "J. Gibbs",
+      "line": "94 yds, 1 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "A. Brown",
+      "line": "5 rec, 104 yds"
      }
     }
    }
@@ -17558,8 +17568,8 @@
    "spread": {
     "favorite": "Bengals",
     "favorite_code": "CIN",
-    "line": 7.5,
-    "display": "CIN -7.5"
+    "line": 8.5,
+    "display": "CIN -8.5"
    },
    "total": 51.5,
    "overtime": false,
@@ -17621,8 +17631,8 @@
    "spread": {
     "favorite": "Jaguars",
     "favorite_code": "JAX",
-    "line": 7.0,
-    "display": "JAX -7"
+    "line": 6.5,
+    "display": "JAX -6.5"
    },
    "total": 45.5,
    "overtime": false,
@@ -17946,7 +17956,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": null,
-    "record": "8-5-1",
+    "record": "8-6-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17999,8 +18009,8 @@
    "spread": {
     "favorite": "Bills",
     "favorite_code": "BUF",
-    "line": 16.5,
-    "display": "BUF -16.5"
+    "line": 17.5,
+    "display": "BUF -17.5"
    },
    "total": 43.5,
    "overtime": false,
@@ -18317,14 +18327,14 @@
     "line": 4.5,
     "display": "CHI -4.5"
    },
-   "total": 51.5,
+   "total": 50.5,
    "overtime": false,
    "div_game": true,
    "away": {
     "code": "DET",
     "name": "Lions",
     "score": null,
-    "record": "11-3",
+    "record": "12-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18380,7 +18390,7 @@
     "line": 17.5,
     "display": "SF -17.5"
    },
-   "total": 42.5,
+   "total": 40.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -18919,7 +18929,7 @@
     "code": "DET",
     "name": "Lions",
     "score": null,
-    "record": "11-3",
+    "record": "12-3",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19404,7 +19414,7 @@
     "code": "NYG",
     "name": "Giants",
     "score": null,
-    "record": "8-5-1",
+    "record": "8-6-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19647,19 +19657,19 @@
    "name": "Lions",
    "conference": "NFC",
    "division": "NFC North",
-   "wins": 11,
+   "wins": 12,
    "losses": 3,
    "ties": 0,
-   "pct": 0.786,
-   "pf": 401,
-   "pa": 319,
-   "net": 82,
-   "home": "7-1",
+   "pct": 0.8,
+   "pf": 418,
+   "pa": 329,
+   "net": 89,
+   "home": "8-1",
    "road": "4-2",
    "div": "3-1",
-   "conf": "7-2",
-   "streak": "W3",
-   "record": "11-3",
+   "conf": "8-2",
+   "streak": "W4",
+   "record": "12-3",
    "rank_div": 2
   },
   {
@@ -20048,18 +20058,18 @@
    "conference": "NFC",
    "division": "NFC East",
    "wins": 8,
-   "losses": 5,
+   "losses": 6,
    "ties": 1,
-   "pct": 0.607,
-   "pf": 314,
-   "pa": 328,
-   "net": -14,
+   "pct": 0.567,
+   "pf": 324,
+   "pa": 345,
+   "net": -21,
    "home": "5-3",
-   "road": "3-2-1",
+   "road": "3-3-1",
    "div": "2-1-1",
-   "conf": "3-5-1",
-   "streak": "W1",
-   "record": "8-5-1",
+   "conf": "3-6-1",
+   "streak": "L1",
+   "record": "8-6-1",
    "rank_div": 1
   },
   {
