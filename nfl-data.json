@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-29T16:40:03Z",
+  "updated": "2027-01-01T04:50:14Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
-  "current_week": 16
+  "current_week": 17
  },
  "games": [
   {
@@ -275,7 +275,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 33,
-    "record": "10-5",
+    "record": "11-5",
     "linescore": [
      14,
      10,
@@ -470,7 +470,7 @@
     "code": "BAL",
     "name": "Ravens",
     "score": 41,
-    "record": "5-9-1",
+    "record": "5-10-1",
     "linescore": [
      14,
      17,
@@ -1372,7 +1372,7 @@
     "code": "BAL",
     "name": "Ravens",
     "score": 17,
-    "record": "5-9-1",
+    "record": "5-10-1",
     "linescore": [
      7,
      7,
@@ -1492,7 +1492,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 20,
-    "record": "10-5",
+    "record": "11-5",
     "linescore": [
      0,
      7,
@@ -2956,7 +2956,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 27,
-    "record": "10-5",
+    "record": "11-5",
     "linescore": [
      7,
      10,
@@ -3248,7 +3248,7 @@
     "code": "BAL",
     "name": "Ravens",
     "score": 34,
-    "record": "5-9-1",
+    "record": "5-10-1",
     "linescore": [
      7,
      10,
@@ -3712,7 +3712,7 @@
     "code": "BAL",
     "name": "Ravens",
     "score": 24,
-    "record": "5-9-1",
+    "record": "5-10-1",
     "linescore": [
      7,
      17,
@@ -3931,7 +3931,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 17,
-    "record": "10-5",
+    "record": "11-5",
     "linescore": [
      0,
      3,
@@ -4927,7 +4927,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 31,
-    "record": "10-5",
+    "record": "11-5",
     "linescore": [
      7,
      14,
@@ -5657,7 +5657,7 @@
     "code": "BAL",
     "name": "Ravens",
     "score": 30,
-    "record": "5-9-1",
+    "record": "5-10-1",
     "linescore": [
      3,
      6,
@@ -6028,7 +6028,7 @@
     "code": "BAL",
     "name": "Ravens",
     "score": 10,
-    "record": "5-9-1",
+    "record": "5-10-1",
     "linescore": [
      10,
      0,
@@ -7052,7 +7052,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 35,
-    "record": "10-5",
+    "record": "11-5",
     "linescore": [
      0,
      0,
@@ -7078,7 +7078,7 @@
     "code": "BAL",
     "name": "Ravens",
     "score": 13,
-    "record": "5-9-1",
+    "record": "5-10-1",
     "linescore": [
      7,
      6,
@@ -7930,7 +7930,7 @@
     "code": "BAL",
     "name": "Ravens",
     "score": 10,
-    "record": "5-9-1",
+    "record": "5-10-1",
     "linescore": [
      7,
      0,
@@ -8030,7 +8030,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 43,
-    "record": "10-5",
+    "record": "11-5",
     "linescore": [
      0,
      14,
@@ -8909,7 +8909,7 @@
     "code": "BAL",
     "name": "Ravens",
     "score": 10,
-    "record": "5-9-1",
+    "record": "5-10-1",
     "linescore": [
      3,
      0,
@@ -8956,7 +8956,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 34,
-    "record": "10-5",
+    "record": "11-5",
     "linescore": [
      7,
      17,
@@ -10882,7 +10882,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 38,
-    "record": "10-5",
+    "record": "11-5",
     "linescore": [
      3,
      21,
@@ -10955,7 +10955,7 @@
     "code": "BAL",
     "name": "Ravens",
     "score": 20,
-    "record": "5-9-1",
+    "record": "5-10-1",
     "linescore": [
      0,
      10,
@@ -11148,7 +11148,7 @@
     "code": "BAL",
     "name": "Ravens",
     "score": 33,
-    "record": "5-9-1",
+    "record": "5-10-1",
     "linescore": [
      12,
      14,
@@ -11878,7 +11878,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 20,
-    "record": "10-5",
+    "record": "11-5",
     "linescore": [
      0,
      10,
@@ -12342,7 +12342,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 19,
-    "record": "10-5",
+    "record": "11-5",
     "linescore": [
      6,
      3,
@@ -12389,7 +12389,7 @@
     "code": "BAL",
     "name": "Ravens",
     "score": 23,
-    "record": "5-9-1",
+    "record": "5-10-1",
     "linescore": [
      7,
      6,
@@ -13340,7 +13340,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 10,
-    "record": "10-5",
+    "record": "11-5",
     "linescore": [
      7,
      3,
@@ -14242,7 +14242,7 @@
     "code": "BAL",
     "name": "Ravens",
     "score": 32,
-    "record": "5-9-1",
+    "record": "5-10-1",
     "linescore": [
      9,
      7,
@@ -14388,7 +14388,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 30,
-    "record": "10-5",
+    "record": "11-5",
     "linescore": [
      3,
      10,
@@ -15459,7 +15459,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 20,
-    "record": "10-5",
+    "record": "11-5",
     "linescore": [
      7,
      6,
@@ -15751,7 +15751,7 @@
     "code": "BAL",
     "name": "Ravens",
     "score": 13,
-    "record": "5-9-1",
+    "record": "5-10-1",
     "linescore": [
      0,
      7,
@@ -16700,7 +16700,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": 41,
-    "record": "10-5",
+    "record": "11-5",
     "linescore": [
      7,
      13,
@@ -16946,7 +16946,7 @@
     "code": "BAL",
     "name": "Ravens",
     "score": 23,
-    "record": "5-9-1",
+    "record": "5-10-1",
     "linescore": [
      7,
      6,
@@ -17558,7 +17558,7 @@
    "game_id": "2026_17_BAL_CIN",
    "season": 2026,
    "week": 17,
-   "status": "scheduled",
+   "status": "final",
    "kickoff": "2026-12-31T20:15:00-05:00",
    "weekday": "Thursday",
    "venue": "Paycor Stadium",
@@ -17568,17 +17568,17 @@
    "spread": {
     "favorite": "Bengals",
     "favorite_code": "CIN",
-    "line": 8.5,
-    "display": "CIN -8.5"
+    "line": 10.5,
+    "display": "CIN -10.5"
    },
-   "total": 51.5,
-   "overtime": false,
+   "total": 52.5,
+   "overtime": true,
    "div_game": true,
    "away": {
     "code": "BAL",
     "name": "Ravens",
-    "score": null,
-    "record": "5-9-1",
+    "score": 30,
+    "record": "5-10-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17598,8 +17598,8 @@
    "home": {
     "code": "CIN",
     "name": "Bengals",
-    "score": null,
-    "record": "10-5",
+    "score": 37,
+    "record": "11-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -17634,7 +17634,7 @@
     "line": 6.5,
     "display": "JAX -6.5"
    },
-   "total": 45.5,
+   "total": 43.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -17694,8 +17694,8 @@
    "spread": {
     "favorite": "Chiefs",
     "favorite_code": "KC",
-    "line": 7.0,
-    "display": "KC -7"
+    "line": 7.5,
+    "display": "KC -7.5"
    },
    "total": 43.5,
    "overtime": false,
@@ -17757,10 +17757,10 @@
    "spread": {
     "favorite": "Saints",
     "favorite_code": "NO",
-    "line": 3.0,
-    "display": "NO -3"
+    "line": 2.5,
+    "display": "NO -2.5"
    },
-   "total": 44.5,
+   "total": 45.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -17820,8 +17820,8 @@
    "spread": {
     "favorite": "Seahawks",
     "favorite_code": "SEA",
-    "line": 3.0,
-    "display": "SEA -3"
+    "line": 3.5,
+    "display": "SEA -3.5"
    },
    "total": 45.5,
    "overtime": false,
@@ -17883,10 +17883,10 @@
    "spread": {
     "favorite": "Browns",
     "favorite_code": "CLE",
-    "line": 4.5,
-    "display": "CLE -4.5"
+    "line": 6.5,
+    "display": "CLE -6.5"
    },
-   "total": 40.5,
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -18009,10 +18009,10 @@
    "spread": {
     "favorite": "Bills",
     "favorite_code": "BUF",
-    "line": 17.5,
-    "display": "BUF -17.5"
+    "line": 16.5,
+    "display": "BUF -16.5"
    },
-   "total": 43.5,
+   "total": 44.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -18072,10 +18072,10 @@
    "spread": {
     "favorite": "Vikings",
     "favorite_code": "MIN",
-    "line": 4.5,
-    "display": "MIN -4.5"
+    "line": 3.5,
+    "display": "MIN -3.5"
    },
-   "total": 37.5,
+   "total": 38.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -18198,10 +18198,10 @@
    "spread": {
     "favorite": "Steelers",
     "favorite_code": "PIT",
-    "line": 1.5,
-    "display": "PIT -1.5"
+    "line": 3.0,
+    "display": "PIT -3"
    },
-   "total": 37.5,
+   "total": 38.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -18261,8 +18261,8 @@
    "spread": {
     "favorite": "Raiders",
     "favorite_code": "LV",
-    "line": 5.5,
-    "display": "LV -5.5"
+    "line": 4.5,
+    "display": "LV -4.5"
    },
    "total": 46.5,
    "overtime": false,
@@ -18324,10 +18324,10 @@
    "spread": {
     "favorite": "Bears",
     "favorite_code": "CHI",
-    "line": 4.5,
-    "display": "CHI -4.5"
+    "line": 5.5,
+    "display": "CHI -5.5"
    },
-   "total": 50.5,
+   "total": 49.5,
    "overtime": false,
    "div_game": true,
    "away": {
@@ -18387,10 +18387,10 @@
    "spread": {
     "favorite": "49ers",
     "favorite_code": "SF",
-    "line": 17.5,
-    "display": "SF -17.5"
+    "line": 15.5,
+    "display": "SF -15.5"
    },
-   "total": 40.5,
+   "total": 38.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -18450,8 +18450,8 @@
    "spread": {
     "favorite": "Broncos",
     "favorite_code": "DEN",
-    "line": 3.0,
-    "display": "DEN -3"
+    "line": 2.5,
+    "display": "DEN -2.5"
    },
    "total": 38.5,
    "overtime": false,
@@ -18516,7 +18516,7 @@
     "line": 3.5,
     "display": "GB -3.5"
    },
-   "total": 42.5,
+   "total": 40.5,
    "overtime": false,
    "div_game": false,
    "away": {
@@ -18660,7 +18660,7 @@
     "code": "BAL",
     "name": "Ravens",
     "score": null,
-    "record": "5-9-1",
+    "record": "5-10-1",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -18834,7 +18834,7 @@
     "code": "CIN",
     "name": "Bengals",
     "score": null,
-    "record": "10-5",
+    "record": "11-5",
     "linescore": null,
     "leaders": {
      "passing": {
@@ -19617,19 +19617,19 @@
    "name": "Bengals",
    "conference": "AFC",
    "division": "AFC North",
-   "wins": 10,
+   "wins": 11,
    "losses": 5,
    "ties": 0,
-   "pct": 0.667,
-   "pf": 418,
-   "pa": 339,
-   "net": 79,
-   "home": "5-1",
+   "pct": 0.688,
+   "pf": 455,
+   "pa": 369,
+   "net": 86,
+   "home": "6-1",
    "road": "5-4",
-   "div": "2-2",
-   "conf": "7-3",
-   "streak": "W1",
-   "record": "10-5",
+   "div": "3-2",
+   "conf": "8-3",
+   "streak": "W2",
+   "record": "11-5",
    "rank_div": 1
   },
   {
@@ -19758,18 +19758,18 @@
    "conference": "AFC",
    "division": "AFC North",
    "wins": 5,
-   "losses": 9,
+   "losses": 10,
    "ties": 1,
-   "pct": 0.367,
-   "pf": 333,
-   "pa": 386,
-   "net": -53,
+   "pct": 0.344,
+   "pf": 363,
+   "pa": 423,
+   "net": -60,
    "home": "2-5",
-   "road": "3-4-1",
-   "div": "1-2-1",
-   "conf": "3-6-1",
-   "streak": "W1",
-   "record": "5-9-1",
+   "road": "3-5-1",
+   "div": "1-3-1",
+   "conf": "3-7-1",
+   "streak": "L1",
+   "record": "5-10-1",
    "rank_div": 4
   },
   {
