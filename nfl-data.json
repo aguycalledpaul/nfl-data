@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T13:20:11Z",
+  "updated": "2027-01-01T21:06:21Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 17
@@ -17706,8 +17706,8 @@
    "spread": {
     "favorite": "Chiefs",
     "favorite_code": "KC",
-    "line": 7.5,
-    "display": "KC -7.5"
+    "line": 7.0,
+    "display": "KC -7"
    },
    "total": 43.5,
    "overtime": false,
@@ -18336,8 +18336,8 @@
    "spread": {
     "favorite": "Bears",
     "favorite_code": "CHI",
-    "line": 5.5,
-    "display": "CHI -5.5"
+    "line": 6.0,
+    "display": "CHI -6"
    },
    "total": 49.5,
    "overtime": false,
@@ -18528,7 +18528,7 @@
     "line": 3.5,
     "display": "GB -3.5"
    },
-   "total": 40.5,
+   "total": 41.5,
    "overtime": false,
    "div_game": false,
    "away": {
