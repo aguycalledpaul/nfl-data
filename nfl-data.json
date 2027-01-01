@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T04:50:14Z",
+  "updated": "2027-01-01T13:20:11Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 17
@@ -17579,19 +17579,25 @@
     "name": "Ravens",
     "score": 30,
     "record": "5-10-1",
-    "linescore": null,
+    "linescore": [
+     0,
+     17,
+     7,
+     6,
+     0
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Brissett",
+      "line": "328 yds, 1 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "D. Henry",
+      "line": "109 yds, 2 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "Z. Flowers",
+      "line": "7 rec, 120 yds"
      }
     }
    },
@@ -17600,19 +17606,25 @@
     "name": "Bengals",
     "score": 37,
     "record": "11-5",
-    "linescore": null,
+    "linescore": [
+     7,
+     10,
+     6,
+     7,
+     7
+    ],
     "leaders": {
      "passing": {
-      "player": "",
-      "line": ""
+      "player": "J. Burrow",
+      "line": "410 yds, 4 TD"
      },
      "rushing": {
-      "player": "",
-      "line": ""
+      "player": "S. Perine",
+      "line": "22 yds, 0 TD"
      },
      "receiving": {
-      "player": "",
-      "line": ""
+      "player": "J. Chase",
+      "line": "12 rec, 185 yds"
      }
     }
    }
@@ -18198,8 +18210,8 @@
    "spread": {
     "favorite": "Steelers",
     "favorite_code": "PIT",
-    "line": 3.0,
-    "display": "PIT -3"
+    "line": 2.5,
+    "display": "PIT -2.5"
    },
    "total": 38.5,
    "overtime": false,
