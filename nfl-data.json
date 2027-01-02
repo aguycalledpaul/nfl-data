@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T21:06:21Z",
+  "updated": "2027-01-02T02:21:12Z",
   "source": "nflverse (open data) + manual overrides",
   "season": 2026,
   "current_week": 17
@@ -18021,8 +18021,8 @@
    "spread": {
     "favorite": "Bills",
     "favorite_code": "BUF",
-    "line": 16.5,
-    "display": "BUF -16.5"
+    "line": 15.5,
+    "display": "BUF -15.5"
    },
    "total": 44.5,
    "overtime": false,
@@ -18336,8 +18336,8 @@
    "spread": {
     "favorite": "Bears",
     "favorite_code": "CHI",
-    "line": 6.0,
-    "display": "CHI -6"
+    "line": 5.5,
+    "display": "CHI -5.5"
    },
    "total": 49.5,
    "overtime": false,
@@ -18399,8 +18399,8 @@
    "spread": {
     "favorite": "49ers",
     "favorite_code": "SF",
-    "line": 15.5,
-    "display": "SF -15.5"
+    "line": 16.5,
+    "display": "SF -16.5"
    },
    "total": 38.5,
    "overtime": false,
